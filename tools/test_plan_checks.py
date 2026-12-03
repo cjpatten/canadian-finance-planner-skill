@@ -445,6 +445,133 @@ class ReviewFindings(unittest.TestCase):
         self.assertIn("CPP/EI still due", flags)
 
 
+class CashTiming(unittest.TestCase):
+    """Chronology: the balance on each date decides, not the end-of-period total. Amounts are
+    fictional and unrelated to the personas and to the example in plan_checks.py."""
+
+    WEEKDAYS = ("Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday")
+
+    def base(self, **over):
+        d = {"as_of": "2026-08-10", "through": "2026-08-24", "cash": 210, "cash_reconciled": True,
+             "no_other_payments_through": "2026-08-24",
+             "items": [{"label": "car insurance", "kind": "debit", "amount": 185, "when": "2026-08-12"},
+                       {"label": "rent", "kind": "essential", "amount": 1340, "when": "2026-08-14"},
+                       {"label": "pay", "kind": "deposit", "amount": 1610, "when": "2026-08-21", "confirmed": True},
+                       {"label": "groceries", "kind": "essential", "amount": 120, "when": "2026-08-22"}]}
+        d.update(over)
+        return d
+
+    def assertNotReassuring(self, out):
+        for word in ("Confirmed", "covered", "afford"):
+            self.assertNotIn(word, out)
+
+    def test_positive_end_total_with_an_earlier_shortfall(self):
+        # 210 - 185 = 25; 25 - 1,340 = -1,315; -1,315 + 1,610 = 295; 295 - 120 = 175.
+        out, flags = text(pc.cash(self.base()))
+        self.assertIn("2026-08-14   rent (essential) -$1,340, balance -$1,315", out)
+        self.assertIn("First date money is needed: 2026-08-12 (car insurance, $185)", out)
+        self.assertIn("Short: $1,315 is missing on 2026-08-14 (rent), even though the balance at the end is $175", out)
+        self.assertIn("end-of-period total is positive but an earlier date is short", flags)
+        self.assertNotReassuring(out)
+
+    def test_first_short_date_is_not_the_lowest_point(self):
+        d = self.base(cash=1300)
+        d["items"] = [{"label": "rent", "kind": "essential", "amount": 1340, "when": "2026-08-14"},
+                      {"label": "loan", "kind": "debit", "amount": 260, "when": "2026-08-18"},
+                      {"label": "pay", "kind": "deposit", "amount": 1610, "when": "2026-08-21", "confirmed": True}]
+        out, _ = text(pc.cash(d))  # -40 on Aug 14, -300 on Aug 18, 1,310 at the end
+        self.assertIn("Short: $40 is missing on 2026-08-14 (rent), even though the balance at the end is $1,310. "
+                      "Lowest running balance -$300 on 2026-08-18 (loan).", out)
+
+    def test_missing_debit_timing_gives_only_a_conditional_subtotal(self):
+        d = self.base(cash=1500)
+        d["items"].append({"label": "phone", "kind": "debit", "amount": 70, "when": None})
+        out, flags = text(pc.cash(d))
+        self.assertIn("Conditional subtotal, not a confirmed result", out)
+        self.assertIn("phone (debit): date unknown", out)
+        self.assertIn("(car insurance, $185) (earliest dated item; some dates are unknown)", out)
+        self.assertIn("balance at 2026-08-24 $1,465", out)  # 1,500 - 185 - 1,340 + 1,610 - 120; phone left out
+        self.assertIn("Do not say an amount is covered or affordable", flags)
+        self.assertNotReassuring(out)
+
+    def test_unknown_amount_is_not_zero(self):
+        d = self.base(cash=1500)
+        d["items"].append({"label": "gym", "kind": "debit", "amount": None, "when": "2026-08-15"})
+        out, _ = text(pc.cash(d))
+        self.assertIn("gym (debit): amount unknown", out)
+        self.assertNotIn("gym (debit) -$0", out)
+        self.assertNotReassuring(out)
+
+    def test_unreconciled_balance_gives_only_a_conditional_subtotal(self):
+        out, _ = text(pc.cash(self.base(cash=1500, cash_reconciled=False)))
+        self.assertIn("NOT yet checked against pending or held items", out)
+        self.assertIn("Leaves out: pending or held items not yet checked against the cash figure.", out)
+        self.assertNotReassuring(out)
+
+    def test_unanswered_question_about_other_payments_is_unknown(self):
+        out, _ = text(pc.cash(self.base(cash=1500, no_other_payments_through=None)))
+        self.assertIn("any other payments: the person has not said there are none", out)
+        self.assertNotReassuring(out)
+
+    def test_figures_for_a_shorter_period_do_not_reach_the_end_date(self):
+        out, _ = text(pc.cash(self.base(cash=1500, no_other_payments_through="2026-08-17")))
+        self.assertIn("other payments after 2026-08-17: none confirmed only up to then", out)
+        self.assertNotReassuring(out)
+
+    def test_unknown_cash_shows_no_balance(self):
+        out, _ = text(pc.cash(self.base(cash=None)))
+        self.assertIn("Accessible cash now: unknown", out)
+        self.assertNotIn("balance $", out)
+        self.assertNotIn("balance -$", out)
+        self.assertIn("the balance cannot be worked out", out)
+        self.assertNotReassuring(out)
+
+    def test_unconfirmed_deposit_stays_outside_the_balance(self):
+        d = self.base(cash=300)
+        d["items"][2]["confirmed"] = False
+        out, _ = text(pc.cash(d))
+        self.assertIn("unconfirmed deposit pay $1,610 on 2026-08-21", out)
+        self.assertIn("balance at 2026-08-24 -$1,345", out)  # 300 - 185 - 1,340 - 120
+        self.assertIn("Even on the known figures, money runs short on 2026-08-14 (rent)", out)
+        self.assertIn("lowest running balance -$1,345 on 2026-08-22 (groceries)", out)
+        self.assertNotReassuring(out)
+
+    def test_confirmed_positive_result_with_day_relative_timing(self):
+        # 640 + 900 = 1,540; - 1,100 = 440; - 45 = 395. No weekday is named or needed.
+        d = {"through": 14, "cash": 640, "cash_reconciled": True, "no_other_payments_through": 14,
+             "items": [{"label": "transit", "kind": "debit", "amount": 45, "when": 8},
+                       {"label": "rent", "kind": "essential", "amount": 1100, "when": 5},
+                       {"label": "pay", "kind": "deposit", "amount": 900, "when": 3, "confirmed": True},
+                       {"label": "bonus", "kind": "deposit", "amount": 300, "when": 20, "confirmed": True}]}
+        out, flags = text(pc.cash(d))
+        self.assertIn("First date money is needed: day 5 (rent, $1,100)", out)
+        self.assertIn("Confirmed for the period: each listed amount is paid in date order through day 14. "
+                      "Lowest running balance $395 on day 8 (transit); balance at the end $395.", out)
+        self.assertIn("After the period, not counted: bonus $300 on day 20.", out)
+        self.assertEqual(flags, "")
+        for w in self.WEEKDAYS:
+            self.assertNotIn(w, out)
+
+    def test_same_day_payment_counts_before_deposit(self):
+        d = self.base(cash=50)
+        d["items"] = [{"label": "hydro", "kind": "debit", "amount": 90, "when": "2026-08-13"},
+                      {"label": "pay", "kind": "deposit", "amount": 400, "when": "2026-08-13", "confirmed": True}]
+        out, _ = text(pc.cash(d))
+        self.assertIn("Short: $40 is missing on 2026-08-13 (hydro)", out)
+        self.assertIn("Same-day deposit and payment on 2026-08-13", out)
+
+    def test_bad_inputs_fail_closed(self):
+        for bad in (self.base(through=None), self.base(as_of=None),
+                    self.base(through="2026-02-30"), self.base(through="2026-08-01"),
+                    self.base(items=[{"label": "x", "kind": "loan", "amount": 5, "when": 1}]),
+                    self.base(cash=-5)):
+            with self.assertRaises(pc.InputError):
+                pc.cash(bad)
+        self.assertEqual(pc.date_number("2026-03-01", "d") - pc.date_number("2026-02-28", "d"), 1)
+        self.assertEqual(pc.date_number("2028-03-01", "d") - pc.date_number("2028-02-28", "d"), 2)
+        self.assertEqual(pc.date_number("2027-01-01", "d") - pc.date_number("2026-12-31", "d"), 1)
+
+
 class ValidationCases(unittest.TestCase):
     """test-scenarios/working-checks-cases.md: every JSON block and its expect lines."""
 
@@ -478,7 +605,7 @@ class Portability(unittest.TestCase):
     def test_cli_reads_stdin_and_writes_nothing(self):
         with tempfile.TemporaryDirectory() as tmp:
             before = set(os.listdir(os.path.dirname(SCRIPT)))
-            for cmd in ("rrsp", "tfsa", "tax", "cover"):
+            for cmd in ("rrsp", "tfsa", "tax", "cover", "cash"):
                 ex = subprocess.run([sys.executable, "-I", SCRIPT, "example", cmd], cwd=tmp,
                                     capture_output=True, text=True, check=True).stdout
                 r = subprocess.run([sys.executable, "-I", SCRIPT, cmd], input=ex, cwd=tmp,

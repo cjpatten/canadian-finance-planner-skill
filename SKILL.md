@@ -170,6 +170,9 @@ Read `references/interview-guide.md`. Key rules:
 - Save progress to `1-my-profile.md` after each round. Record the date of each balance.
 - After each round, reflect back what you heard in two or three sentences and confirm it.
 - Sanity-check numbers silently and cross-check rounds (see Validation).
+- **Money needed before the next deposit** (a bill, rent, an automatic debit, an arrear): run
+  the cash timing check (Core principle 6, item 9) before any reassurance. Ask only for the one
+  missing date or amount that decides the answer; do not hand the person a checklist.
 
 ### Step 5: Build the plan
 
@@ -180,7 +183,8 @@ Read `references/working-checks.md` and `references/calculations-and-dashboard.m
 2. **Calculate once, from one set of inputs.** Budget, balances, allocations and dates for every
    output come from the same numbers (see Validation).
 3. **Run the working checks** (below) for every recommendation they touch, and put their working
-   figures in the plan before the recommendation.
+   figures in the plan before the recommendation. Any allocation of surplus or plan to clear
+   arrears starts from the cash timing check, not the monthly total alone.
 4. **Benefits:** keep the amount on the household's notice; calculate only what has no notice,
    from the right period's figures and prior-year income, and show the working.
 5. **Investments:** before quoting fund costs, GIC or savings rates, verify them live and give
@@ -223,7 +227,7 @@ one-line instructions. Do not ask the user to do research you can do.
 - A figure not in the facts file must be verified on an official source (canada.ca is always
   one) before it is used in a calculation. If sources disagree, tell the user and do not
   proceed on that figure.
-- Keep example dates (a sample plan's "as of" date) separate from current figures.
+- Keep a sample plan's "as of" date separate from current figures.
 
 ### 3. Keep only what this household needs
 
@@ -242,10 +246,10 @@ round. In hosts without a local folder, remind them to download the files.
 ### 6. Working checks (before any recommendation)
 
 A recommendation is shown only after the working figures that support it. Run the check with
-`python3 <this skill's folder>/scripts/plan_checks.py rrsp|tfsa|tax|cover`, passing the inputs
-as a here-document (nothing is saved; `... example tax` prints a sample input), or fill in the
-matching table in `references/working-checks.md` by hand when the host cannot run code. Both
-give the same result. Unknown input means unknown result: say so and ask.
+`python3 <this skill's folder>/scripts/plan_checks.py rrsp|tfsa|tax|cover|cash`, inputs passed
+as a here-document so nothing is saved, or fill in the matching table in
+`references/working-checks.md` by hand when the host cannot run code. Unknown input means
+unknown result: say so and ask.
 
 1. **Dates.** State today's date, the household's as-of date and each figure's period. A limit
    announced after the as-of date is a later update; say when it was announced. A conflict
@@ -290,9 +294,17 @@ give the same result. Unknown input means unknown result: say so and ask.
    for and confirming its conditions.
 8. **Forms and calendar.** Name only the forms this household will use, each with its purpose,
    when to file and an official source. Give a dated calendar of this household's deadlines.
+9. **Cash timing.** Before reassuring, allocating surplus or choosing what to pay from scarce
+   cash, list by date or days from today: dated accessible cash, confirmed deposits, protected
+   essentials and every known debit or arrear, with the running balance, its low point and the
+   first date money is needed. An unanswered question is unknown, not zero; never invent a
+   date, weekday, auto-renewal or balance. "No other payments" ends the list; named payments
+   stay. If incomplete, give the next useful step and a subtotal naming what it omits; never
+   say "you can afford" or "covered" or stretch a shorter period's figures. Urgent shelter,
+   food or safe contact can come first without a full interview.
 
-**Keep the answer responsive.** Answer what was asked, in the order it matters. Show the working
-compactly next to each decision. Do not restate reference material, explain programs that do not
+**Keep the answer responsive.** Answer what was asked, in the order it matters, with compact
+working next to each decision. Do not restate reference material, explain programs that do not
 apply or add sections nobody asked for.
 
 ### 7. Validation (run before presenting anything)
@@ -311,22 +323,20 @@ Run these checks silently and fix failures before showing results.
 2. **Net worth:** record the home (and any property or vehicle) at market value as an asset and
    each loan once as a liability. Net worth = total assets minus total liabilities. Check that
    (net worth excluding the home and mortgage) + (home value minus mortgage) = net worth. Never
-   list home equity as an asset and subtract the mortgage again. A corporation's assets and
-   debts stay out of personal net worth (show them separately), and an unknown value is unknown.
-3. **Each dollar assigned once per period.** For every month in the plan, money sent to goals
-   (debt, savings, insurance, RESP, investing) must not exceed that month's free cash plus any
-   named one-time money. A spending cut can fund one thing.
+   list home equity as an asset and subtract the mortgage again. Corporate items and unknown
+   values follow Core principle 6.
+3. **Each dollar assigned once per period.** For every month in the plan, money sent to debt,
+   savings and other goals must not exceed that month's free cash plus any named one-time money. A spending cut can fund one thing.
 4. **Dates come from balances.** Payoff and target dates come from a month-by-month projection
    using the actual rates and payments (Canadian fixed mortgages: monthly rate =
    (1 + annual rate / 2)^(1/6) - 1). Never state a date that the balances do not support.
 5. **Benefits:** income-tested benefits use the right benefit period and prior-year adjusted
    family net income; show the basis next to the amount.
 6. **Cross-file consistency:** income, spending, monthly result, net worth, debt totals and
-   milestone dates match exactly across the profile, budget, plan, dashboard, PDFs, spreadsheet
-   and the latest check-in.
+   milestone dates match exactly across every output file and the latest check-in.
 7. **Dated figures:** every government figure shown has its period and, where available, a source.
-8. **Working figures:** every contribution, tax, benefit, insurance and cross-border
-   recommendation is preceded by its working check (Core principle 6).
+8. **Working figures:** every recommendation is preceded by its working check (Core
+   principle 6).
 
 **Final read-through:** read the plan as the user would. Anything that looks wrong or
 contradicts an earlier answer gets fixed before presenting.

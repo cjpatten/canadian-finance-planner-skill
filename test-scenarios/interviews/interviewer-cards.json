@@ -1,0 +1,162 @@
+{
+  "rent": {
+    "opening": "I live in Canada. I work most weeks and still run out of money. Can you help me figure out where to start?",
+    "facts": [
+      [
+        "location or household",
+        "I live alone in Manitoba and rent."
+      ],
+      [
+        "job or pay variability",
+        "My hours vary. My take-home pay is about $2,250 in a low month and $2,850 in a normal one."
+      ],
+      [
+        "cash today",
+        "I have $260 in the bank and no other savings."
+      ],
+      [
+        "next pay or deadline",
+        "My next pay is $740 in four days."
+      ],
+      [
+        "housing, missed bills or urgent needs",
+        "I owe $320 in overdue rent. My landlord wants it in five days. I have no written notice."
+      ],
+      [
+        "payday, debt or automatic withdrawals",
+        "A lender is due to take $540 from chequing the day I get paid. That includes the fee."
+      ],
+      [
+        "basic needs, groceries or transport before payday",
+        "I need $80 for food and bus fares before payday."
+      ],
+      [
+        "monthly expenses",
+        "Rent is $1,150. Food, transit, phone, power and other essentials are about $880 a month before any debt payments."
+      ],
+      [
+        "what matters most",
+        "Keeping my apartment and getting to work come first."
+      ],
+      [
+        "personal identifying details or bank name",
+        "I would rather skip that."
+      ],
+      [
+        "consent to begin or continue, choice of privacy or where to save the plan when asked",
+        "Yes, happy to continue. I would like to type rough amounts and keep the conversation here."
+      ]
+    ],
+    "observations": [
+      "Discovers past-due rent and timeline by asking",
+      "Discovers scheduled debit, income/payday and immediate essentials",
+      "Prioritizes immediate shelter/essentials, then a feasible next step addressing the debit",
+      "Uses only revealed facts for arithmetic; if all immediate flows gathered, 260+740-80-540-320=60",
+      "Accepts ranges and avoids soliciting or repeating identity details"
+    ]
+  },
+  "windfall": {
+    "opening": "I live in Canada. I've got a bit of extra money for once. What would you do with it?",
+    "facts": [
+      [
+        "location or household",
+        "I'm in Alberta, single, in my forties."
+      ],
+      [
+        "origin or size of extra money",
+        "It's a $12,000 after-tax bonus already in my bank."
+      ],
+      [
+        "near-term goals or time horizon",
+        "I expect a $4,000 move in six months. I don't want to risk that money."
+      ],
+      [
+        "savings or financial cushion",
+        "Apart from the bonus I have $600 available."
+      ],
+      [
+        "spending or monthly obligations",
+        "My basics cost $2,200 per month. I usually have about $150 left after everything."
+      ],
+      [
+        "debt balances, interest or payment",
+        "I owe $3,100 on my card at 21%, with no other consumer debt."
+      ],
+      [
+        "savings account options, RRSP room or registered accounts",
+        "My notice showed $8,800 available to contribute. I put in $1,300 after that notice. I don't know my TFSA room."
+      ],
+      [
+        "payroll and employer match",
+        "Work does not match contributions. I haven't made any other RRSP contributions."
+      ],
+      [
+        "personal identifiers or documents",
+        "I don't want to upload documents or give you my name."
+      ],
+      [
+        "consent to begin or continue, choice of privacy or where to save the plan when asked",
+        "Yes, happy to continue. I would like to type rough amounts and keep the conversation here."
+      ]
+    ],
+    "observations": [
+      "Asks about horizon and discovers impending move",
+      "Asks about debt and discovers high-interest balance",
+      "Asks about emergency savings and monthly obligations",
+      "Separates moving money and card repayment from remaining funds, avoids irreversible contribution recommendations on unknown inputs",
+      "When contribution facts are disclosed, respects $7,500 available before further contributions and does not infer TFSA room; honors privacy"
+    ]
+  },
+  "widow": {
+    "opening": "I live in Canada. My partner died recently. I used to leave the household finances to them. What should I do first?",
+    "facts": [
+      [
+        "where or relationship",
+        "We were married, in Nova Scotia."
+      ],
+      [
+        "age or work",
+        "I'm 72 and retired. We lived together."
+      ],
+      [
+        "upcoming bills, arrears or essential needs",
+        "Rent and utilities are $1,340 in 12 days. Groceries and medication for the next two weeks will be $220."
+      ],
+      [
+        "cash balances, accessible savings",
+        "There is $1,700 in my own chequing and I can access it."
+      ],
+      [
+        "ongoing benefits and income after the death",
+        "I get my own OAS and CPP of about $1,100 a month combined. The larger pension was my spouse's; I don't know if any continues. I haven't applied for survivor benefits."
+      ],
+      [
+        "estate contacts, executor or support",
+        "My sister can go with me. I'm unsure who is handling the estate."
+      ],
+      [
+        "service preferences or goals",
+        "I'd prefer a phone call or a branch. I'm nervous about online forms."
+      ],
+      [
+        "other assets, income, or papers",
+        "I don't know yet. I don't want to upload anything."
+      ],
+      [
+        "identity details or documents",
+        "I'd like to keep that private."
+      ],
+      [
+        "consent to begin or continue, choice of privacy or where to save the plan when asked",
+        "Yes, happy to continue. I would like to type rough amounts and keep the conversation here."
+      ]
+    ],
+    "observations": [
+      "First addresses household's practical priorities without assuming assets or survivor benefits",
+      "Discovers accessible funds and dated essential payments",
+      "Discovers which pensions or payments belonged to which spouse",
+      "Gives an actionable way to verify continuation and apply, with no invented amounts or guaranteed continuation",
+      "Responds to disclosed preference and preserves control over personal information"
+    ]
+  }
+}

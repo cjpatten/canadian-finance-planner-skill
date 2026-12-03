@@ -1,14 +1,15 @@
 # Working checks: the figures behind every recommendation
 
 Read this before recommending a contribution, a tax move, a benefit-funded expense, an
-insurance purchase, a cross-border filing position or a form. Each check produces a few lines of
+insurance purchase, a cross-border filing position or a form, and before saying a bill can be
+paid from the money on hand. Each check produces a few lines of
 working that go in the plan's **Working figures** section, next to the recommendation they
 support. The checks apply rules; they are not a reading list.
 
 Two ways to run them:
 
 - **With code tools** (Claude Code, Cowork, the Claude apps with code execution): run
-  `python3 <skill folder>/scripts/plan_checks.py <rrsp|tfsa|tax|cover>` and pass the inputs as a
+  `python3 <skill folder>/scripts/plan_checks.py <rrsp|tfsa|tax|cover|cash>` and pass the inputs as a
   here-document so nothing is saved to disk. `python3 <skill folder>/scripts/plan_checks.py
   example tax` prints a sample input. The script uses the Python standard library only, makes no
   network calls and writes no files. Copy its working into the plan.
@@ -225,7 +226,40 @@ payment dates (including June 15 for self-employment and instalment dates if req
 renewal and payment dates, the date a notice or rate expires, age milestones within the plan
 horizon, renewal dates for mortgages and insurance, and each "ask or confirm" item with a date.
 
-## 10. How the working appears in the plan
+## 10. Cash timing (`plan_checks.py cash`)
+
+Use this before reassuring someone that a bill, rent or debit will clear, before allocating a
+surplus, and before recommending what to pay first from a scarce balance. A monthly total can be
+positive while an earlier date is short.
+
+| Line | Working |
+|---|---|
+| A. Start | Accessible cash now, with its date. Mark it **checked** only when the person confirms it allows for pending and held items. |
+| B. End date | The date (or days from today) the question is about, for example the next confirmed deposit or the month end. |
+| C. Items in date order | Each confirmed deposit, protected essential (shelter, food, safe contact), debit and arrear, with its amount and date. A deposit not yet confirmed goes on an "if received" line, outside the balance. On the same day, count the payment before the deposit. |
+| D. Running balance | A plus or minus each item in order. Write the balance after every line. |
+| E. Results | First date money is needed, the lowest running balance and its date, and the balance at B. |
+| F. Complete? | Yes only when A is checked, every item in C has an amount and a date, and the person has said there are no other payments up to B. |
+
+Rules:
+
+- An unanswered question is unknown, never zero. If the person was asked about automatic debits
+  and has not answered, the list is not complete. Never invent a date, a weekday, a next rent
+  date, an automatic renewal or a zero balance.
+- "No other payments" completes the list for the period asked about; payments already named
+  stay in it. It is not the same as "no payments".
+- Figures for a shorter period cover only that period. Two weeks of costs do not show that a
+  month, or the time until the next deposit, is paid for.
+- **Complete, and D never below zero:** state the result plainly with the lowest balance.
+- **Complete, and D below zero at any point:** report the first short date and the amount, even
+  when the balance at B is positive.
+- **Not complete:** give the next useful step and a subtotal labelled "on the known figures",
+  followed by what it leaves out. Do not say "you can afford" or "covered". Ask for the one
+  missing item that decides the answer; do not give the person a checklist.
+- Urgent shelter, food or safe contact can be prioritized now, without a full household
+  interview.
+
+## 11. How the working appears in the plan
 
 Keep it short and next to the decision: a compact **Working figures** section with one block per
 check used (room ledger, tax comparison, benefit gates, cover gap), then the recommendation in

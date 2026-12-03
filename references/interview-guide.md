@@ -21,6 +21,12 @@ an interview with a new user.
   Lily's 4 and Owen just turned 1. Sound right?"
 - Silently sanity-check every number before moving on. If something looks off (expenses > income,
   interest rate outside normal range, timeline inconsistency), ask about it casually.
+- **Money needed before the next deposit** (rent, a bill, an automatic debit, an arrear): do not
+  reassure until the cash timing check is done (SKILL.md Core principle 6, item 9;
+  `references/working-checks.md` section 10). If you asked about other debits or bills and the
+  person has not answered, treat them as unknown, not zero. Meanwhile give one useful step and a
+  subtotal that names what it leaves out. Urgent shelter, food or safe contact comes first and
+  needs no full interview.
 - Starting from Round 3, cross-reference against earlier rounds. Numbers should tell a consistent
   story. If they don't, clarify — don't assume.
 

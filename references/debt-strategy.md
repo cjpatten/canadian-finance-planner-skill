@@ -48,7 +48,10 @@ payoff (avalanche/snowball). This file handles the harder situations.
 
 ## 2. Debt Triage: Assessing the Situation
 
-Use this decision tree to determine the right path:
+Use this decision tree to determine the right path. First run the cash timing check
+(`working-checks.md` section 10, Core principle 6 item 9): money due before the next confirmed
+deposit is judged by its date, not the monthly total, and an unanswered question about another
+debit is unknown, not zero.
 
 ### Can they make all minimum payments?
 **YES** → Standard debt payoff (avalanche or snowball from calculations-and-dashboard.md).

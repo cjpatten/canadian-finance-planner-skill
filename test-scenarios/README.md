@@ -8,6 +8,8 @@ A high score shows that the assistant used the supplied facts well. Someone star
 
 The answering models receive the [prompt](./prompt-template.md) and one [household](./personas/). Only the grader receives the scoring criteria, [reference answers](./expected-results.md) and the completed responses.
 
+For the ordinary first question and the partial-information checks, see [Testing the interview](./interviews/README.md).
+
 ## How to Run the Tests
 
 Each persona is run twice: once with the skill available and once without it. The two runs must

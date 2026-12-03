@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Working checks for the financial-planner skill.
 
-Four deterministic worksheets. Each reads one JSON object from standard input (or from a file
+Five deterministic worksheets. Each reads one JSON object from standard input (or from a file
 named on the command line), prints its working and exits. Nothing is saved, nothing is fetched.
 
     python3 scripts/plan_checks.py rrsp   < input.json   # RRSP room ledger
     python3 scripts/plan_checks.py tfsa   < input.json   # TFSA room ledger
     python3 scripts/plan_checks.py tax    < input.json   # household tax, baseline vs proposal
     python3 scripts/plan_checks.py cover  < input.json   # life cover gap, minimum and target
+    python3 scripts/plan_checks.py cash   < input.json   # cash timing: running balance to a date
     python3 scripts/plan_checks.py example rrsp          # print a sample input
 
 Prefer a here-document so personal figures never land in a file:
@@ -662,6 +663,158 @@ def cover(d):
     return out, flags
 
 
+# ---------------------------------------------------------------- cash timing
+
+def date_number(value, key):
+    """Days since a fixed epoch for a YYYY-MM-DD date (proleptic Gregorian). No weekday is derived."""
+    m = re.match(r"^(\d{4})-(\d{2})-(\d{2})$", str(value))
+    if not m:
+        raise InputError(f"'{key}' must be YYYY-MM-DD or a whole number of days")
+    y, mo, d = (int(g) for g in m.groups())
+    leap = y % 4 == 0 and (y % 100 != 0 or y % 400 == 0)
+    if not 1 <= mo <= 12 or not 1 <= d <= (31, 29 if leap else 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31)[mo - 1]:
+        raise InputError(f"'{key}' is not a calendar date")
+    y2, m2 = (y - 1, mo + 12) if mo <= 2 else (y, mo)
+    return 365 * y2 + y2 // 4 - y2 // 100 + y2 // 400 + (153 * (m2 - 3) + 2) // 5 + d
+
+
+def day_of(value, start, key):
+    """Days after the cash figure's date: an ISO date, or a whole number of days from today.
+    None stays None (unknown)."""
+    if value is None:
+        return None
+    if isinstance(value, bool):
+        raise InputError(f"'{key}' must be a date or a whole number of days")
+    if isinstance(value, (int, float)):
+        if value != int(value) or value < 0:
+            raise InputError(f"'{key}' must be a whole number of days from today, 0 or more")
+        return int(value)
+    if start is None:
+        raise InputError("dates need 'as_of' (the date of the cash figure); or give every timing in days")
+    n = date_number(value, key) - start
+    if n < 0:
+        raise InputError(f"'{key}' is before 'as_of'; enter an overdue amount as an arrear on the date it must be paid")
+    return n
+
+
+def cash(d):
+    """Running balance in date order. Every item is a deposit or something that must be paid (a
+    debit, an essential or an arrear). Unknown amounts and dates stay unknown: they are left out
+    of the arithmetic and named, and the result is then only a conditional subtotal."""
+    out, flags = [], []
+    as_of = d.get("as_of")
+    start = None if as_of is None else date_number(as_of, "as_of")
+    def show(raw, n):
+        return str(raw) if isinstance(raw, str) else f"day {n}"
+    through_raw = d.get("through")
+    through = day_of(through_raw, start, "through")
+    if through is None:
+        raise InputError("'through' is required: the date (or day) the question is about")
+    if isinstance(d.get("cash"), (int, float)) and not isinstance(d.get("cash"), bool) and d["cash"] < 0:
+        raise InputError("'cash' is the money that can be spent now, 0 or more; enter an overdraft or "
+                         "overdue amount as an arrear with the date it must be paid")
+    cash_now = num(d, "cash")
+    reconciled = flag(d, "cash_reconciled")
+    none_raw = d.get("no_other_payments_through")
+    none_through = day_of(none_raw, start, "no_other_payments_through")
+
+    missing, known, later, if_received = [], [], [], []
+    for i, it in enumerate(as_list(d.get("items"), "items")):
+        if not isinstance(it, dict):
+            raise InputError("each item must be an object")
+        label = str(it.get("label") or f"item {i + 1}")
+        kind = it.get("kind")
+        if kind not in ("deposit", "debit", "essential", "arrear"):
+            raise InputError(f"'{label}': kind must be deposit, debit, essential or arrear")
+        amount = num(it, "amount")
+        when = day_of(it.get("when"), start, f"{label} when")
+        if amount is None or when is None:
+            gap = "amount" if amount is None else "date"
+            if amount is None and when is None:
+                gap = "amount and date"
+            missing.append(f"{label} ({kind}): {gap} unknown")
+            continue
+        if when > through:
+            later.append(f"{label} {money(amount)} on {show(it.get('when'), when)}")
+            continue
+        if kind == "deposit" and not flag(it, "confirmed"):
+            if_received.append(f"{label} {money(amount)} on {show(it.get('when'), when)}")
+            continue
+        sign = 1 if kind == "deposit" else -1
+        # Same day: payments before deposits, because a deposit can post after a debit.
+        known.append((when, 0 if sign < 0 else 1, i, label, kind, sign * amount, show(it.get("when"), when)))
+    known.sort()
+
+    head = f"Cash timing from {as_of if as_of else 'day 0 (today)'} to {show(through_raw, through)}"
+    out.append(head)
+    if cash_now is None:
+        out.append("Accessible cash now: unknown. The lines below show only the change from known items, not a balance.")
+    else:
+        basis = "checked against pending and held items" if reconciled else "NOT yet checked against pending or held items"
+        out.append(f"Accessible cash now: {money(cash_now)} ({basis})")
+    bal = cash_now if cash_now is not None else 0.0
+    low, low_at, first_need, first_short = bal, None, None, None
+    for when, _, _, label, kind, amt, shown in known:
+        bal += amt
+        tag = "" if kind == "deposit" else f" ({kind})"
+        word = "balance" if cash_now is not None else "change so far"
+        out.append(f"  {shown:<12} {label}{tag} {'+' if amt >= 0 else '-'}{money(abs(amt))}, {word} {money(bal)}")
+        if amt < 0 and first_need is None:
+            first_need = (shown, label, -amt)
+        if bal < low:
+            low, low_at = bal, (shown, label)
+        if bal < 0 and first_short is None:
+            first_short = (shown, label, -bal)
+    if first_need:
+        undated = " (earliest dated item; some dates are unknown)" if any("date unknown" in m or "and date" in m for m in missing) else ""
+        out.append(f"First date money is needed: {first_need[0]} ({first_need[1]}, {money(first_need[2])}){undated}")
+    else:
+        out.append("First date money is needed: none among the dated payments listed")
+
+    exclusions = []
+    if cash_now is None:
+        exclusions.append("the accessible cash figure")
+    elif not reconciled:
+        exclusions.append("pending or held items not yet checked against the cash figure")
+    exclusions += missing
+    exclusions += [f"unconfirmed deposit {x}" for x in if_received]
+    if none_through is None:
+        exclusions.append("any other payments: the person has not said there are none")
+    elif none_through < through:
+        exclusions.append(f"other payments after {show(none_raw, none_through)}: none confirmed only up to then")
+    complete = not exclusions
+
+    low_txt = f"{money(low)} on {low_at[0]} ({low_at[1]})" if low_at else f"{money(low)} at the start"
+    if cash_now is None:
+        out.append(f"Largest net draw on known items: {money(min(0.0, low))}; the balance cannot be worked out.")
+    elif complete and low >= 0:
+        out.append(f"Confirmed for the period: each listed amount is paid in date order through "
+                   f"{show(through_raw, through)}. Lowest running balance {low_txt}; balance at the end {money(bal)}.")
+    elif complete:
+        end = f"even though the balance at the end is {money(bal)}" if bal >= 0 else f"and {money(-bal)} is still missing at the end"
+        out.append(f"Short: {money(first_short[2])} is missing on {first_short[0]} ({first_short[1]}), {end}. "
+                   f"Lowest running balance {low_txt}.")
+    else:
+        out.append("Conditional subtotal, not a confirmed result. On the known figures only: lowest running "
+                   f"balance {low_txt}; balance at {show(through_raw, through)} {money(bal)}.")
+        if low < 0:
+            out.append(f"  Even on the known figures, money runs short on {first_short[0]} ({first_short[1]}).")
+    if exclusions:
+        out.append("Leaves out: " + "; ".join(exclusions) + ".")
+        flags.append("Do not say an amount is covered or affordable from this subtotal. Give the next useful step "
+                     "and ask for the one missing item that decides the answer.")
+    if later:
+        out.append("After the period, not counted: " + "; ".join(later) + ".")
+    same_day = sorted({k[6] for k in known if k[5] > 0} & {k[6] for k in known if k[5] < 0})
+    if same_day:
+        out.append(f"Same-day deposit and payment on {', '.join(same_day)}: the payment is counted first, "
+                   "because a deposit can post later in the day.")
+    if cash_now is not None and complete and bal >= 0 and low < 0:
+        flags.append("The end-of-period total is positive but an earlier date is short: plan for that date, "
+                     "not the total.")
+    return out, flags
+
+
 EXAMPLES = {
     "rrsp": {"as_of": "2026-05-15", "figure_basis": "notice", "room": 14500, "room_kind": "deduction_limit",
              "unused_contributions": 1500, "room_source": "2025 notice of assessment",
@@ -685,8 +838,14 @@ EXAMPLES = {
     "cover": {"annual_spending_gap": 21000, "years": 12, "debts_to_repay": 9000, "mortgage_to_repay": 0,
               "final_expenses": 15000, "education_goal_unfunded": 30000, "existing_cover": 100000,
               "existing_premiums_monthly": 38, "budget_allowances_monthly": [40, 80], "monthly_surplus": 450},
+    "cash": {"as_of": "2026-03-02", "through": "2026-03-13", "cash": 380, "cash_reconciled": True,
+             "no_other_payments_through": "2026-03-13",
+             "items": [{"label": "rent", "kind": "essential", "amount": 950, "when": "2026-03-06"},
+                       {"label": "pay", "kind": "deposit", "amount": 1240, "when": "2026-03-05", "confirmed": True},
+                       {"label": "phone", "kind": "debit", "amount": 55, "when": "2026-03-09"},
+                       {"label": "groceries to next pay", "kind": "essential", "amount": 160, "when": "2026-03-07"}]},
 }
-COMMANDS = {"rrsp": rrsp, "tfsa": tfsa, "tax": tax, "cover": cover}
+COMMANDS = {"rrsp": rrsp, "tfsa": tfsa, "tax": tax, "cover": cover, "cash": cash}
 
 
 def main(argv):
@@ -696,12 +855,12 @@ def main(argv):
     cmd = argv[1]
     if cmd == "example":
         if len(argv) < 3 or argv[2] not in EXAMPLES:
-            print("usage: plan_checks.py example rrsp|tfsa|tax|cover", file=sys.stderr)
+            print("usage: plan_checks.py example rrsp|tfsa|tax|cover|cash", file=sys.stderr)
             return 2
         print(json.dumps(EXAMPLES[argv[2]], indent=2))
         return 0
     if cmd not in COMMANDS:
-        print(f"unknown command {cmd!r}; use rrsp, tfsa, tax, cover or example", file=sys.stderr)
+        print(f"unknown command {cmd!r}; use rrsp, tfsa, tax, cover, cash or example", file=sys.stderr)
         return 2
     try:
         if len(argv) > 2:

@@ -140,13 +140,25 @@ def main():
 
     # 4e. Working checks: script regression tests, entry points and the manual path.
     r = subprocess.run([sys.executable, os.path.join(HERE, "test_plan_checks.py")], capture_output=True, text=True)
-    check(r.returncode == 0, "test_plan_checks.py passes (room ledgers, tax comparison, cover gap, facts-file match)")
+    check(r.returncode == 0, "test_plan_checks.py passes (room ledgers, tax comparison, cover gap, cash timing, facts-file match)")
     wc = read("references/working-checks.md")
     check("scripts/plan_checks.py" in skill and "references/working-checks.md" in skill and "### 6. Working checks" in skill,
           "SKILL.md names the working checks, the script and the manual worksheet")
     for heading in ("RRSP room ledger", "Tax comparison", "Benefits: notices before estimates", "What belongs to the household",
-                    "Insurance gap", "Cross-border: default first", "Forms: only what this household needs", "Calendar"):
+                    "Insurance gap", "Cross-border: default first", "Forms: only what this household needs", "Calendar",
+                    "Cash timing (`plan_checks.py cash`)"):
         check(heading in wc, f"working-checks.md has the '{heading}' worksheet")
+    # The hosted interview loads Core principle 6 verbatim, up to the next heading of level 3 or
+    # higher, so the cash timing rule must sit inside that section, not in a sub-heading or file.
+    p6 = re.search(r"^### 6\. Working checks \(before any recommendation\)\n(.*?)(?=^#{1,3} )", skill, re.S | re.M)
+    p6 = p6.group(1) if p6 else ""
+    check(all(k in p6 for k in ("**Cash timing.**", "first date money is needed", "unknown, not zero",
+                                "\"No other payments\" ends the list", "\"you can afford\"", "shorter period's figures",
+                                "shelter,\n   food or safe contact")),
+          "Core principle 6 (loaded by the hosted interview) carries the whole cash timing rule")
+    check("cash timing check" in read("references/interview-guide.md") and "cash timing check" in read("references/debt-strategy.md")
+          and "cash timing check" in skill.split("## Core principles")[0],
+          "interview guide, debt triage and the core workflow point to the cash timing check")
 
     # 5. Getting Started guide
     guide = docx_text(os.path.join(ROOT, "Getting-Started-Guide.docx"))
