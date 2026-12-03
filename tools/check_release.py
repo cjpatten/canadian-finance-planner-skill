@@ -69,7 +69,8 @@ def main():
         with zipfile.ZipFile(published) as z:
             names = sorted(n for n in z.namelist() if not n.endswith("/"))
             expected = sorted("financial-planner/" + f for f in pkg.package_files())
-            check(names == expected, f"package holds exactly SKILL.md and {len(expected) - 1} reference files under financial-planner/")
+            check(names == expected, f"package holds exactly SKILL.md, the reference files and the checks script ({len(expected)} files) under financial-planner/")
+            check("financial-planner/scripts/plan_checks.py" in names, "package ships scripts/plan_checks.py")
             for n in names:
                 rel = n[len("financial-planner/"):]
                 if z.read(n) != open(os.path.join(ROOT, rel), "rb").read():
@@ -137,6 +138,16 @@ def main():
     r = subprocess.run([sys.executable, os.path.join(HERE, "check_fixtures.py")], capture_output=True, text=True)
     check(r.returncode == 0, "check_fixtures.py passes (persona subtotals, answer key, no evaluator text in personas)")
 
+    # 4e. Working checks: script regression tests, entry points and the manual path.
+    r = subprocess.run([sys.executable, os.path.join(HERE, "test_plan_checks.py")], capture_output=True, text=True)
+    check(r.returncode == 0, "test_plan_checks.py passes (room ledgers, tax comparison, cover gap, facts-file match)")
+    wc = read("references/working-checks.md")
+    check("scripts/plan_checks.py" in skill and "references/working-checks.md" in skill and "### 6. Working checks" in skill,
+          "SKILL.md names the working checks, the script and the manual worksheet")
+    for heading in ("RRSP room ledger", "Tax comparison", "Benefits: notices before estimates", "What belongs to the household",
+                    "Insurance gap", "Cross-border: default first", "Forms: only what this household needs", "Calendar"):
+        check(heading in wc, f"working-checks.md has the '{heading}' worksheet")
+
     # 5. Getting Started guide
     guide = docx_text(os.path.join(ROOT, "Getting-Started-Guide.docx"))
     check(VERSION in guide, "guide states the version")
@@ -163,6 +174,9 @@ def main():
         r"Sarah's RRSP comes first": "RRSP-first rationale for the lower-rate spouse in the demo",
         r"ChatGPT": "test protocol comparing different models",
         r"upload `1-my-profile\.md` next time to (resume|continue)\b(?! *,)": "web users told to re-upload only the profile",
+        r"CMHC GDS[^\n]{0,40}≤32%|CMHC TDS[^\n]{0,40}≤40%|CMHC GDS guideline \(32%\)": "32%/40% presented as the CMHC limits",
+        r"Estimate cost of term life to fill the gap": "invented insurance premium instruction",
+        r"splitting pension income TO them increases their\s+income and reduces their GIS": "pension splitting said to change a couple's GIS",
     }
     for rel in shipped:
         text = read(rel)

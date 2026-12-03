@@ -42,6 +42,15 @@ figure carries the period it applies to and an official source. When a figure's 
 ended, or a rule is not in the facts file, the skill tells Claude to look it up on the
 official page, or to say it is unknown, instead of guessing.
 
+Before recommending a contribution, a tax move, a benefit-funded expense, insurance or a
+cross-border filing position, the skill shows its working: RRSP and TFSA room ledgers, a
+before-and-after household tax comparison for each taxpayer, benefit eligibility gates, the
+household and corporate balance sheets kept apart, and the insurance gap with known and unknown
+costs. [`references/working-checks.md`](./references/working-checks.md) has the worksheets. Where
+Claude can run code, it uses the same steps in `scripts/plan_checks.py`, a small calculator that
+uses only the Python standard library, makes no network calls and saves nothing. You can run it
+yourself, for example `python3 scripts/plan_checks.py example tax`.
+
 ## Before you start
 
 - **Plan:** Anthropic says skills are available on the Free, Pro, Max, Ultra, Team and
@@ -93,7 +102,8 @@ mkdir -p ~/.claude/skills
 unzip financial-planner.skill -d ~/.claude/skills/
 ```
 
-This creates `~/.claude/skills/financial-planner/SKILL.md` and its `references/` folder. On
+This creates `~/.claude/skills/financial-planner/SKILL.md` with its `references/` and
+`scripts/` folders. On
 Windows with WSL, the download is usually under `/mnt/c/Users/<your Windows user name>/Downloads/`.
 
 Next, make a folder for your plan and start Claude Code there:
@@ -175,6 +185,8 @@ Read the date beside a figure, then open the issuing agency's source. A tax year
 
 ## Test scenarios
 
+[Read the 12-household comparison and its limitations](./test-scenarios/2026-12-03-results.md).
+
 [`test-scenarios/`](./test-scenarios/) holds 12 fictional personas, from a newcomer and a
 snowbird to a debt crisis and a widow with an inheritance. Each includes interview answers
 you can paste into a conversation. A scoring rubric compares one response with the skill and
@@ -207,8 +219,10 @@ Each release follows the same steps:
    with `pdftotext`.
 6. Rebuild the guide: `python3 tools/build_guide.py`.
 7. Build the skill package: `python3 tools/build_skill_package.py`. The package contains only
-   `SKILL.md` and `references/`.
-8. Check the release: `python3 tools/check_release.py`. It checks version numbers, the package
+   `SKILL.md`, `references/` and `scripts/plan_checks.py`.
+8. Check the release: `python3 tools/check_release.py`. It runs the working-checks tests
+   (`python3 tools/test_plan_checks.py`, which also executes every case in
+   `test-scenarios/working-checks-cases.md`) and checks version numbers, the package
    contents and install layout, the plugin manifests, the Getting Started guide and known stale
    statements. It runs `claude plugin validate` when Claude Code is installed and otherwise
    checks the manifests itself and says so.
@@ -223,12 +237,13 @@ runs the fixture, demo and release checks on every push and pull request.
 
 ```
 SKILL.md                     The skill: conversation flow, consent and validation rules
-references/                  Topic guides loaded when needed, plus current-figures.md
-financial-planner.skill      The packaged skill (SKILL.md and references/ only)
+references/                  Topic guides loaded when needed, current-figures.md and working-checks.md
+scripts/plan_checks.py       Standard-library calculator for the working checks (shipped)
+financial-planner.skill      The packaged skill (SKILL.md, references/ and scripts/ only)
 .claude-plugin/              Plugin and marketplace manifests for Claude Code
 demo-sample-plan/            Fictional example plan in every output format
 test-scenarios/              12 personas, test protocol and the evaluator answer key
-tools/                       Demo builder, checks and package builder
+tools/                       Demo builder, checks, script tests and package builder
 Getting-Started-Guide.docx   Step-by-step guide for newcomers
 ```
 

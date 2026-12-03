@@ -56,7 +56,13 @@ still has five brackets plus a surtax — verify the current thresholds; do not 
 ## 2. Registered Account Limits
 
 ### RRSP
-- Annual limit = 18% of prior-year earned income, capped at the year's dollar maximum (current dollar limit in `references/current-figures.md`)
+- New room each year = 18% of prior-year earned income, capped at the year's dollar maximum
+  (current dollar limit in `references/current-figures.md`), minus the prior year's pension
+  adjustment. Earned income excludes dividends, interest and capital gains
+- The notice of assessment shows the deduction limit and any unused contributions; available
+  room = deduction limit - unused contributions - deposits the assessed return does not include
+  (a deposit made before the notice date may not be on it). See the room ledger
+  in `references/working-checks.md`
 - Contribution deadline: 60 days after year-end (typically March 1 or 2)
 - Must convert to RRIF by December 31 of the year you turn 71
 - Spousal RRSP: contributor gets deduction, spouse owns the account
@@ -65,10 +71,11 @@ still has five brackets plus a surtax — verify the current thresholds; do not 
 - LLP: withdraw up to $20,000 for education, repay over 10 years
 
 ### TFSA
-- Annual limit and cumulative room since 2009 (for someone 18+ since 2009): see `references/current-figures.md`
+- Annual limit and the sum of annual limits since 2009 (for someone 18+ since 2009): see `references/current-figures.md`
 - Room accumulates from year you turn 18 AND become a Canadian resident
 - Not subject to attribution rules — give money to spouse for their TFSA freely
-- Withdrawals create new room the following January 1
+- Withdrawals, growth included, create new room the following January 1, so room can exceed the
+  sum of annual limits; CRA's figure is updated once a year, in spring, from prior-year records
 
 ### RESP
 - Lifetime contribution limit: $50,000 per beneficiary
@@ -175,8 +182,10 @@ Never hardcode GIC rates. Always direct users to ratehub.ca or similar compariso
 Online banks (EQ Bank, Oaken, Achieva) consistently offer better rates than big banks.
 
 ### Housing Guidelines
-- CMHC GDS (Gross Debt Service): housing costs ≤32% of gross income
-- CMHC TDS (Total Debt Service): all debt payments ≤40% of gross income
+- GDS (Gross Debt Service): housing costs as a share of gross income. CMHC limit for insured
+  mortgages 39%; 32% is a conservative planning guideline
+- TDS (Total Debt Service): all debt payments as a share of gross income. CMHC limit 44%; 40% is
+  a conservative planning guideline
 - 50/30/20 rule: 50% needs, 30% wants, 20% savings
 
 ### CDIC Coverage

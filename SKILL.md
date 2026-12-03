@@ -50,6 +50,10 @@ check-ins/           Monthly check-in snapshots (YYYY-MM.md)
 
 Read these only when needed:
 
+- `references/working-checks.md`: **the worksheets behind every recommendation** (room ledgers,
+  tax comparison, benefit gates, household versus corporation, insurance gap, cross-border
+  exceptions, forms, calendar). Read it before building a plan. Its calculator is
+  `scripts/plan_checks.py` (see "Working checks" below).
 - `references/current-figures.md`: **the single source of dated figures** (limits, brackets,
   benefit amounts, CPP/OAS/GIS, rates). Load it whenever you use any dollar figure, rate,
   limit or threshold. See "Every dated number carries its period" below.
@@ -169,21 +173,24 @@ Read `references/interview-guide.md`. Key rules:
 
 ### Step 5: Build the plan
 
-Read `references/calculations-and-dashboard.md`, then:
+Read `references/working-checks.md` and `references/calculations-and-dashboard.md`, then:
 
 1. **Data check:** confirm all seven rounds are complete; ask for anything missing; label
    estimates.
 2. **Calculate once, from one set of inputs.** Budget, balances, allocations and dates for every
    output come from the same numbers (see Validation).
-3. **Benefits:** calculate income-tested benefits from the right period's figures and prior-year
-   income, show the working, and prefer the amount on the user's CRA notice.
-4. **Investments:** before quoting fund costs, GIC or savings rates, verify them live and give
+3. **Run the working checks** (below) for every recommendation they touch, and put their working
+   figures in the plan before the recommendation.
+4. **Benefits:** keep the amount on the household's notice; calculate only what has no notice,
+   from the right period's figures and prior-year income, and show the working.
+5. **Investments:** before quoting fund costs, GIC or savings rates, verify them live and give
    the date; otherwise describe options without rates.
-5. Save `2-my-budget.md`, then `3-my-plan.md`, then generate `4-my-dashboard.html`.
-6. Run the validation checks. Fix any failure before creating shareable files.
-7. Create the shareable files (see Output formats).
-8. Present the main insights conversationally: biggest strength, biggest risk, the one change
-   that matters most, money left on the table and whether the goals are realistic.
+6. Save `2-my-budget.md`, then `3-my-plan.md`, then generate `4-my-dashboard.html`.
+7. Run the validation checks. Fix any failure before creating shareable files.
+8. Create the shareable files (see Output formats).
+9. Present the main insights conversationally: biggest strength, biggest risk, the one change
+   that matters most, money left on the table (unclaimed grants, benefits, credits or fees, not
+   timing choices such as deferring CPP) and whether the goals are realistic.
 
 ### Step 6: Ongoing use
 
@@ -232,7 +239,63 @@ Step 4). Plan files hold no SIN, account numbers, card numbers or street address
 Tell users it usually takes two or three sessions and that progress is saved after every
 round. In hosts without a local folder, remind them to download the files.
 
-### 6. Validation (run before presenting anything)
+### 6. Working checks (before any recommendation)
+
+A recommendation is shown only after the working figures that support it. Run the check with
+`python3 <this skill's folder>/scripts/plan_checks.py rrsp|tfsa|tax|cover`, passing the inputs
+as a here-document (nothing is saved; `... example tax` prints a sample input), or fill in the
+matching table in `references/working-checks.md` by hand when the host cannot run code. Both
+give the same result. Unknown input means unknown result: say so and ask.
+
+1. **Dates.** State today's date, the household's as-of date and each figure's period. A limit
+   announced after the as-of date is a later update; say when it was announced. A conflict
+   between a supplied figure and a notice or your own estimate is shown and asked about, never
+   silently resolved.
+2. **Contribution room.** The supplied RRSP figure is the starting balance. Distinguish the
+   deduction limit from available room (limit minus unused contributions). A notice's date is
+   not the date of the last deposit it includes: mark each deposit as in the figure (on the
+   assessed return), not in it, or unknown, and subtract each deposit not in it once, including
+   payroll and employer group RRSP deposits. Only a figure reconciled to a date lets the date
+   decide. With any unknown deposit, say room is not confirmed and give no deposit amount. New room = 18% of source-year earned income, capped
+   at the next year's dollar limit, minus the pension adjustment; show source year, application
+   year and PA. Dividends create no room. Do not invent contribution history or treat a market
+   value as deposits. For the TFSA, work year by year: a sum of annual limits is neither the room
+   nor a maximum (withdrawn growth adds room), later-year transactions never affect the year
+   planned, and CRA's spring-updated figure does not outrank dated records; plan with the lower
+   until explained. Without a complete history, or with non-residence or an excess, room is
+   unknown.
+3. **Tax.** Compare household tax before and after the change for each taxpayer separately:
+   taxable income after existing deductions, the verified federal and provincial band, the same
+   complete credits in both scenarios (recompute the spouse, age and pension amounts), OAS
+   recovery, and the benefits that move with net income (CCB, provincial benefits, CGEB, GIS).
+   OAS recovery is deducted from net income before credits and counted once. No tax total or
+   saving until every credit (and any provincial surtax, premium or reduction) is entered; call
+   it the modelled change, not a fully costed saving. No refund or balance owing unless
+   withholding, refundable credits and CPP/EI due are all known. Show one sensitivity line.
+   CPP, OAS or RRIF timing is a trade-off with a break-even age, never a guaranteed gain or money
+   left on the table.
+4. **Benefits.** Keep amounts from award notices with their benefit period. Check every
+   eligibility gate before giving an amount. Conditional, retroactive or pending amounts stay in
+   an "if approved" line, outside spendable cash.
+5. **Household versus corporation.** Corporate cash, investments and debts go in a separate
+   table, outside personal net worth. An asset with an unknown value is listed as unknown, not
+   estimated into totals.
+6. **Insurance.** Show the worked gap: minimum cover (debts, mortgage if it is to be repaid,
+   final expenses) and target cover (plus the income gap and education), less existing cover.
+   Use the household's actual premiums. An additional premium is known only from a dated quote;
+   otherwise say it is unknown and show a budgeting sensitivity and the quote process. Never
+   invent an insurer's premium or imply the person qualifies.
+7. **Cross-border.** Use the default rule. Apply an exception (lower FIRPTA withholding, the
+   closer connection exception, the first-year T1135 exemption, treaty relief) only after asking
+   for and confirming its conditions.
+8. **Forms and calendar.** Name only the forms this household will use, each with its purpose,
+   when to file and an official source. Give a dated calendar of this household's deadlines.
+
+**Keep the answer responsive.** Answer what was asked, in the order it matters. Show the working
+compactly next to each decision. Do not restate reference material, explain programs that do not
+apply or add sections nobody asked for.
+
+### 7. Validation (run before presenting anything)
 
 Run these checks silently and fix failures before showing results.
 
@@ -248,7 +311,8 @@ Run these checks silently and fix failures before showing results.
 2. **Net worth:** record the home (and any property or vehicle) at market value as an asset and
    each loan once as a liability. Net worth = total assets minus total liabilities. Check that
    (net worth excluding the home and mortgage) + (home value minus mortgage) = net worth. Never
-   list home equity as an asset and subtract the mortgage again.
+   list home equity as an asset and subtract the mortgage again. A corporation's assets and
+   debts stay out of personal net worth (show them separately), and an unknown value is unknown.
 3. **Each dollar assigned once per period.** For every month in the plan, money sent to goals
    (debt, savings, insurance, RESP, investing) must not exceed that month's free cash plus any
    named one-time money. A spending cut can fund one thing.
@@ -261,6 +325,8 @@ Run these checks silently and fix failures before showing results.
    milestone dates match exactly across the profile, budget, plan, dashboard, PDFs, spreadsheet
    and the latest check-in.
 7. **Dated figures:** every government figure shown has its period and, where available, a source.
+8. **Working figures:** every contribution, tax, benefit, insurance and cross-border
+   recommendation is preceded by its working check (Core principle 6).
 
 **Final read-through:** read the plan as the user would. Anything that looks wrong or
 contradicts an earlier answer gets fixed before presenting.

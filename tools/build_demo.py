@@ -309,7 +309,7 @@ def dashboard_html():
         "<section><h2>Key dates</h2>",
         html_table(["Date", "What"], [
             ["November 2026", "Agreed changes start; Sarah submits Form T1213"],
-            ["January 2027", "Wills signed; Owen's RESP rises to $208/month; TFSA room +$7,500 each"],
+            ["January 2027", "Wills signed; Owen's RESP rises to $208/month; 2027 TFSA limit adds $7,500 each"],
             ["March 1, 2027", "RRSP deadline for 2026"],
             ["April 30, 2027", "2026 tax returns due"],
             ["June 2027", "Mortgage term ends"],

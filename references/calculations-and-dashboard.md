@@ -14,7 +14,8 @@ Confirm you have these from the interview (if any are missing, STOP and go back 
 - All income sources with gross AND net amounts
 - Complete expense list (fixed + variable + irregular)
 - Every debt with: balance, interest rate, minimum payment
-- All registered account balances and contribution room
+- All registered account balances and contribution room, with the date or notice each room
+  figure comes from
 - Insurance coverage details
 - At least one financial goal
 
@@ -50,22 +51,24 @@ math — just deliver the results.
 - Categorize all spending (fixed, variable, irregular)
 - Calculate surplus/deficit
 - Compare to 50/30/20 benchmark (needs/wants/savings)
-- Compare housing to CMHC GDS guideline (32%) and TDS (40%) — note these are conservative
-  guidelines; CMHC actually allows up to GDS 39% / TDS 44% for insured mortgages (see
-  references/current-figures.md), so a borderline borrower may still qualify
+- Compare housing with the CMHC limits for insured mortgages, GDS up to 39% and TDS up to 44%
+  (references/current-figures.md). 32% and 40% are conservative planning guidelines, not limits
 - Identify top 5 areas for realistic spending reduction
 - Build suggested budget that funds goals while protecting joy spending
 - Identify "habit spending" vs "joy spending" — redirect, don't cut joy
 
 ### 1.2 Tax Optimization
-- Calculate marginal tax rate (federal + provincial)
+Run the tax comparison and room ledgers in `references/working-checks.md` (or
+`scripts/plan_checks.py`) before any recommendation below.
+- Calculate marginal tax rate (federal + provincial) for each taxpayer from taxable income
 - RRSP vs TFSA priority based on current bracket vs expected retirement bracket
   - Higher bracket now than expected in retirement → RRSP first
   - Lower bracket now → TFSA first
   - Close or uncertain → split or prioritize TFSA for flexibility
   - Use the marginal rate after deductions that already lower taxable income (child care expenses, pension contributions, union dues), and compare spouses: a deduction is worth more to the higher-rate spouse, which may favour a spousal RRSP funded by that spouse
 - If self-employed: flag quarterly installments, HST, business deductions
-- If receiving CCB: model RRSP contribution impact on increasing CCB (lowers net income)
+- If receiving CCB: model RRSP contribution impact on increasing CCB (lowers net income; a
+  deduction for tax year Y changes the CCB paid from July of Y + 1)
 - If receiving GIS: flag clawback implications
 - Spousal RRSP analysis if applicable
 - All applicable credits and deductions they might be missing
@@ -140,14 +143,19 @@ Per child:
 - Milestone markers ($100K, $500K, $1M)
 
 ### 1.10 Insurance Gap Analysis
-- Life: need = mortgage payoff + 10yr income replacement + kids' education + final expenses - existing
-- Disability: 60-70% income covered?
+- Life: minimum cover = debts + mortgage (if it is to be repaid) + final expenses; target cover =
+  minimum + annual spending gap x years + unfunded education; subtract existing cover. Show both
+  shortfalls with the working (`references/working-checks.md`, section 6)
+- Disability: essential spending versus income that continues, waiting period and benefit period
 - If no will/POA → flag as urgent
-- Estimate cost of term life to fill the gap
+- Cost: use the household's actual premiums. An additional premium comes from a dated quote;
+  without one, say it is unknown and show a budgeting sensitivity and the quote process
 
 ### 1.11 Benefits Check
-Cross-reference profile against ALL federal and provincial programs. List every program they
-likely qualify for, estimated value, whether currently receiving, and how to apply.
+Cross-reference the profile against the federal and provincial programs that fit the household.
+For each: the amount on the notice if they receive it; otherwise each eligibility condition (met,
+unknown, not met), the benefit period and the estimated value only when every condition is met,
+and how to apply. Conditional or pending amounts stay out of the spending budget.
 
 ### 1.12 CRA Calendar
 Personalized dates that matter to THIS user only:
@@ -178,7 +186,9 @@ writing any output files:
 4. **Debt payoff:** Use each contract’s compounding and payment frequency. For a nominal annual mortgage rate j compounded twice yearly with monthly payments, the monthly rate is (1+j/2)^(1/6)-1. Use APR/12 only when it matches the contract or clearly label the approximation.
    Minimum payment should exceed monthly interest (if not, flag as mathematically unpayable).
    Payoff timeline should use the EXTRA payment amount from the plan, not just minimums.
-5. **Tax rates:** Verify marginal rate matches the bracket for their income and province.
+5. **Tax rates:** Verify each person's marginal rate matches the bracket for their taxable income
+   (after deductions) and province, and that tax savings were compared with the same credits in
+   both scenarios.
 6. **Retirement projection:** Total retirement income at target age should equal sum of all
    projected income sources. Verify CPP amounts are within the current maximum range.
 7. **RESP projection:** Verify CESG calculated = 20% of contributions (max $500/child/year,
@@ -219,7 +229,7 @@ writing any output files:
 - Debt payoff plan with table and timeline
 - Investment optimization recommendations
 - Retirement projection with income source table
-- CPP timing recommendation with comparison
+- CPP timing recommendation with comparison (a timing trade-off with a break-even age, not a gain)
 - RESP projection per child (if applicable)
 - Benefits being missed (table with value and action)
 - CRA calendar

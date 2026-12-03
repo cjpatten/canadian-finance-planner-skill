@@ -81,7 +81,7 @@ Free cash drops by about $106 from March 2028 because Lily turns 6 in February 2
 | Kitchen renovation fund | 30% | $80 | $260 |
 | **Total** | 100% | **$267** | **$867** |
 
-The amounts in each column add up to the free cash for that month and nothing else is assigned to it. The long-term share goes to Sarah's TFSA, not her RRSP. After her $16,000 child care deduction, Sarah's 2026 taxable income is about $49,000, in the lowest federal (14%) and Ontario (5.05%) brackets, so an RRSP deduction for her is worth about 19% plus the child benefit increase (5.7% of the lower family net income with two children). Marcus's taxable income is in the 20.5% federal and 9.15% Ontario brackets (29.65% combined). If the family wants a deduction now, a spousal RRSP funded by Marcus from his $22,400 room is deducted at his rate and builds savings in Sarah's name; compare it with the TFSA at tax time. Sarah's RRSP room carries forward for years when her income is higher. Tax rates are 2026 rates; confirm them before contributing.
+The amounts in each column add up to the free cash for that month and nothing else is assigned to it. The long-term share goes to Sarah's TFSA, not her RRSP. After her $16,000 child care deduction, Sarah's 2026 taxable income is about $49,000, in the lowest federal (14%) and Ontario (5.05%) brackets, so an RRSP deduction for her is worth about 19% plus the child benefit increase (5.7% of the lower family net income with two children). Marcus's taxable income is in the 20.5% federal and 9.15% Ontario brackets (29.65% combined). If the family wants a deduction now, a spousal RRSP funded by Marcus is deducted at his rate and builds savings in Sarah's name. His notice shows a $22,400 deduction limit; confirm his unused contributions and any 2026 deposits before choosing an amount; compare it with the TFSA at tax time. Sarah's RRSP room carries forward for years when her income is higher. Tax rates are 2026 rates; confirm them before contributing.
 
 ## Debts
 
@@ -161,7 +161,7 @@ Old Age Security is up to $762.50 a month at 65 to 74 for October to December 20
 |---|---|---|
 | November 2026 | Agreed changes start; Form T1213 | Sarah submits T1213 with child care receipts |
 | December 2026 | Marcus's TFSA GIC matures | Reinvest inside the TFSA |
-| January 1, 2027 | New TFSA room ($7,500 each) | No contribution until the reserve is full |
+| January 1, 2027 | 2027 TFSA limit adds $7,500 each | No contribution until the reserve is full |
 | March 1, 2027 | RRSP deadline for the 2026 tax year | None planned this year |
 | March 31, 2027 | Health spending account deadline | Submit receipts |
 | March 2027 | Start mortgage renewal shopping | Three quotes |

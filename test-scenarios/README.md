@@ -1,6 +1,12 @@
-# Test Scenarios — Skill vs No-Skill Comparison
+# Testing the Canadian Personal Finance Planner
 
-This folder contains 12 test personas designed to evaluate the Canadian Personal Finance Manager skill against plain AI (no skill).
+## What the 12 household cases measure
+
+These cases measure the quality of a finished plan. Each answering model gets the same organized household profile, usually about 1,000 words, and the same list of deliverables. The prompt asks it to assume the interview already happened. It names Canadian benefits, registered accounts and housing-debt ratios. The profiles can reveal opportunities directly. For example, the first family says it pays for massages and has never submitted the receipts to its insurer.
+
+A high score shows that the assistant used the supplied facts well. Someone starting with "I keep running short" has supplied none of that detail. To measure discovery, start a separate fresh conversation with that one question, disclose household facts only in response to relevant questions, and record what the assistant uncovered before it recommended an action. Score discovery and the resulting advice separately. Keep the two sets of results separate.
+
+The answering models receive the [prompt](./prompt-template.md) and one [household](./personas/). Only the grader receives the scoring criteria, [reference answers](./expected-results.md) and the completed responses.
 
 ## How to Run the Tests
 

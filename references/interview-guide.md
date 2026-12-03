@@ -180,8 +180,8 @@ This shapes everything — taxes, benefits, insurance, estate.
 - Monthly surplus or deficit
 - Savings rate (% of net income)
 - Expense breakdown by category
-- Compare to benchmarks: CMHC 32% GDS, 40% TDS (conservative guidelines — CMHC actually allows up
-  to GDS 39% / TDS 44% for insured mortgages; see references/current-figures.md), 50/30/20 rule
+- Compare to benchmarks: CMHC limits for insured mortgages, GDS 39% and TDS 44% (32% and 40% are
+  conservative planning guidelines; see references/current-figures.md), 50/30/20 rule
 - Identify "joy spending" vs "habit spending" (ask which categories bring most happiness)
 
 **Validate before moving on:**
@@ -263,8 +263,15 @@ For EACH debt:
 - Property outside Canada? (rental income reporting, FIRPTA if US)
 
 **Key numbers to determine:**
-- RRSP contribution room (CRA My Account or estimate)
-- TFSA contribution room (calculate from age + residency, or ask)
+- RRSP room: the figure and where it comes from (notice of assessment and its year, or CRA My
+  Account and the date checked), unused contributions shown on the notice, and every deposit the
+  assessed return does not include (ask about each recent deposit, including payroll and employer
+  group RRSP deposits, rather than assuming the notice date covers it)
+- TFSA room: the CRA figure and its date, plus contributions and withdrawals by year since then
+  (CRA updates the figure once a year, in spring). The sum of annual limits is not the room and
+  not a maximum: withdrawn growth adds room
+- Workplace pension or DPSP (it creates a pension adjustment that lowers next year's RRSP room)
+- For a business owner: which assets and debts belong to the corporation
 - RESP lifetime room remaining per child
 
 **Calculate after this round:**

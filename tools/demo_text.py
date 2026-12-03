@@ -156,15 +156,18 @@ def profile_md():
         "- **Personal policies:** none.",
         "- **Wills and powers of attorney:** none. No guardian named for the children.",
         "",
-        "## Registered account room (CRA account, 2026)",
+        "## Registered account room (CRA account, viewed October 2026; not yet reconciled)",
         "",
         table(["Item", "Marcus", "Sarah"], [
-            ["RRSP deduction limit", "$22,400", "$38,600"],
-            ["TFSA room remaining", "$48,500", "$53,800"],
+            ["RRSP deduction limit (2025 notice of assessment)", "$22,400", "$38,600"],
+            ["Unused RRSP contributions on that notice", "to confirm", "to confirm"],
+            ["TFSA room at January 1, 2026 (CRA account)", "$48,500", "$53,800"],
             ["Home Buyers' Plan balance", "$0", "$0"],
         ]),
         "",
-        "TFSA room grows by $7,500 each on January 1, 2027 (the 2027 limit published by CRA).",
+        "These are CRA figures, not confirmed room. Before any deposit, confirm the unused contributions on "
+        "each notice, any RRSP or TFSA deposit made in 2026 (CRA's TFSA figure is updated once a year, in "
+        "spring) and any 2026 TFSA withdrawal. The 2027 TFSA limit published by CRA is $7,500 each.",
         "",
         "## Goals",
         "",
@@ -501,8 +504,9 @@ def plan_md():
         "(5.05%) brackets, so an RRSP deduction for her is worth about 19% plus the child benefit increase "
         "(5.7% of the lower family net income with two children). Marcus's taxable income is in the 20.5% "
         "federal and 9.15% Ontario brackets (29.65% combined). If the family wants a deduction now, a "
-        "spousal RRSP funded by Marcus from his $22,400 room is deducted at his rate and builds savings in "
-        "Sarah's name; compare it with the TFSA at tax time. Sarah's RRSP room carries forward for years "
+        "spousal RRSP funded by Marcus is deducted at his rate and builds savings in Sarah's name. His notice "
+        "shows a $22,400 deduction limit; confirm his unused contributions and any 2026 deposits before "
+        "choosing an amount; compare it with the TFSA at tax time. Sarah's RRSP room carries forward for years "
         "when her income is higher. Tax rates are 2026 rates; confirm them before contributing.",
         "",
         "## Debts",
@@ -593,7 +597,7 @@ def plan_md():
         table(["Date", "What", "Action"], [
             ["November 2026", "Agreed changes start; Form T1213", "Sarah submits T1213 with child care receipts"],
             ["December 2026", "Marcus's TFSA GIC matures", "Reinvest inside the TFSA"],
-            ["January 1, 2027", "New TFSA room ($7,500 each)", "No contribution until the reserve is full"],
+            ["January 1, 2027", "2027 TFSA limit adds $7,500 each", "No contribution until the reserve is full"],
             ["March 1, 2027", "RRSP deadline for the 2026 tax year", "None planned this year"],
             ["March 31, 2027", "Health spending account deadline", "Submit receipts"],
             ["March 2027", "Start mortgage renewal shopping", "Three quotes"],

@@ -17,6 +17,18 @@ Model the loss of each adult separately. Include unpaid caregiving and any work 
 
 For example, a household needs $24,000 a year for ten years after allowing for all continuing income. It also wants to retire a $180,000 mortgage, has $30,000 in other one-time needs and has $100,000 of existing coverage. If the spending gap already excludes mortgage payments, the illustrative shortfall is $350,000. This calculation assumes zero real return and constant spending. Show how the result changes if childcare costs or the replacement period changes.
 
+Show two figures. **Minimum cover** repays what the survivor must clear: debts, the mortgage if
+the family wants it repaid, and final expenses. **Target cover** adds the income gap over the
+agreed years and unfunded education and care. Subtract existing cover from both and show the
+working (`references/working-checks.md`, section 6, or `scripts/plan_checks.py cover`).
+
+**Premiums.** Use the household's actual premiums for existing policies. The premium for
+additional cover is known only from a dated quote for the same person, amount, term and riders.
+Without one, say it is unknown; either leave the budget line "to be quoted" or show a budgeting
+sensitivity ("each $50 a month reserved leaves $X of surplus"). Never present an invented premium
+as a price, and never imply that a person will qualify: underwriting decides eligibility and
+price.
+
 A term policy can cover a defined obligation. Check the renewal premium and conversion deadline. Permanent coverage can fund a lifelong obligation. Compare guaranteed values, non-guaranteed illustrations, cancellation terms and premiums over the relevant period. Obtain comparable, dated quotes for the same insured person, benefits and exclusions before giving a cost estimate. [FCAC guide to life insurance](https://www.canada.ca/en/financial-consumer-agency/services/insurance/life.html).
 
 ## Disability and critical illness

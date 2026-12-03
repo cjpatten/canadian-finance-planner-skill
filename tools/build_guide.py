@@ -73,7 +73,7 @@ GUIDE = [
     ("p", "In a terminal, go to the folder that holds the downloaded file and run:"),
     ("code", "mkdir -p ~/.claude/skills"),
     ("code", "unzip financial-planner.skill -d ~/.claude/skills/"),
-    ("p", "This creates ~/.claude/skills/financial-planner/SKILL.md and a references folder "
+    ("p", "This creates ~/.claude/skills/financial-planner/SKILL.md with references and scripts folders "
           "beside it. On Windows with WSL, your Downloads folder is usually "
           "/mnt/c/Users/<your Windows user name>/Downloads/."),
     ("h2", "Start a plan"),

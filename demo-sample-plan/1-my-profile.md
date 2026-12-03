@@ -95,15 +95,16 @@ Check: $54,500 + $123,000 home equity = $177,500.
 - **Personal policies:** none.
 - **Wills and powers of attorney:** none. No guardian named for the children.
 
-## Registered account room (CRA account, 2026)
+## Registered account room (CRA account, viewed October 2026; not yet reconciled)
 
 | Item | Marcus | Sarah |
 |---|---|---|
-| RRSP deduction limit | $22,400 | $38,600 |
-| TFSA room remaining | $48,500 | $53,800 |
+| RRSP deduction limit (2025 notice of assessment) | $22,400 | $38,600 |
+| Unused RRSP contributions on that notice | to confirm | to confirm |
+| TFSA room at January 1, 2026 (CRA account) | $48,500 | $53,800 |
 | Home Buyers' Plan balance | $0 | $0 |
 
-TFSA room grows by $7,500 each on January 1, 2027 (the 2027 limit published by CRA).
+These are CRA figures, not confirmed room. Before any deposit, confirm the unused contributions on each notice, any RRSP or TFSA deposit made in 2026 (CRA's TFSA figure is updated once a year, in spring) and any 2026 TFSA withdrawal. The 2027 TFSA limit published by CRA is $7,500 each.
 
 ## Goals
 

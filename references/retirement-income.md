@@ -69,7 +69,9 @@ If your CPP at 65 would be $1,000/month:
 - Start at 70: By age 82 you've received $1,420 × 144 months = $204,480
 - Start at 65: By age 82 you've received $1,000 × 204 months = $204,000 → **break-even at ~82**
 
-**After the break-even age, the later start wins permanently.** If you live to 90:
+**After the break-even age, the later start wins permanently.** Before it, the earlier start is
+ahead. Deferring is a timing trade-off, not a saving: never count the higher deferred payment as
+money left on the table, and show the payments given up while waiting. If you live to 90:
 - Started at 60: $640 × 360 = $230,400 total
 - Started at 65: $1,000 × 300 = $300,000 total (**$70K more**)
 - Started at 70: $1,420 × 240 = $340,800 total (**$110K more than 60**)
@@ -169,6 +171,8 @@ If you expect to live past 83, deferral wins.
 GIS is the most underused retirement benefit in Canada. Billions go unclaimed every year.
 
 ### Who Qualifies
+Check each gate and give an amount only when all are met; until Service Canada approves it, keep
+GIS in an "if approved" line outside the spending budget.
 - Must be receiving OAS
 - Individual annual income (excluding OAS) below the single income cutoff (current figure in
   references/current-figures.md)
@@ -221,6 +225,12 @@ lose GIS. File every year, even if income is $0.
 - Once converted, minimum annual withdrawals are mandatory (see table below)
 
 ### RRIF Minimum Withdrawal Table
+
+The minimum for a year is the prescribed factor times the RRIF's value on **January 1** of that
+year. There is no minimum in the calendar year the RRIF is set up. Ask for the January 1 value,
+the year the RRIF began and whether the younger spouse's age was elected before stating a
+required amount.
+
 
 | Age | Minimum % | On $500K = | On $1M = |
 |-----|----------|-----------|---------|
@@ -404,22 +414,26 @@ qualify until age 65.
 - RRIF withdrawals (under 65)
 
 ### How It Saves Tax
-**Example (Spouse B is NOT on GIS — this matters, see the warning below):**
-- Spouse A: $80K income (CPP $18K + RRIF $52K + OAS $10K). Marginal rate ~36%.
-- Spouse B: $25K income (CPP $9K + OAS $10K + small DB pension $6K — **not receiving GIS**). Marginal rate ~20%.
-- **Without splitting:** Household tax ~$18,000
-- **Split $26K of RRIF (50%) to Spouse B:** Spouse A income = $54K, Spouse B = $51K
-- **With splitting:** Household tax ~$14,000. **Savings: ~$4,000/year**
-- **GIS and splitting:** for a couple, GIS is based on the couple's combined income, so moving
-  income between spouses with pension splitting does not change GIS. What does reduce GIS is
-  any extra income the couple takes, such as a larger RRIF withdrawal: GIS falls by roughly 50
-  cents per dollar of other income (more in the top-up range). Check the couple income limits
-  for the current quarter in references/current-figures.md before modelling it.
+Calculate the saving with the tax comparison in `references/working-checks.md` (or
+`scripts/plan_checks.py tax`): each spouse's tax before and after the split, with the same
+complete credits in both scenarios. Three credits change with the split and must be recomputed:
+
+- **Spouse amount:** the higher-income spouse's claim falls as the other spouse's net income
+  rises. A baseline that leaves it out can overstate the saving substantially.
+- **Pension amount:** the receiving spouse can claim it on eligible split pension income (age
+  rules above).
+- **Age amount and OAS recovery:** both depend on each spouse's own net income; the split can
+  lower the recovery tax for the transferring spouse.
+
+Report the household tax change for the tax year, not a refund: a refund depends on tax withheld
+and instalments.
 
 ### Interaction with GIS
-**Warning:** If one spouse is receiving GIS, splitting pension income TO them increases their
-income and reduces their GIS. Run the math both ways before splitting — sometimes the GIS
-loss exceeds the tax saving.
+For a couple, GIS is based on combined income other than OAS, so moving eligible pension income
+between spouses with the election does not change GIS. What does reduce GIS is extra income the
+couple takes, such as a larger RRIF withdrawal: GIS falls by roughly 50 cents per dollar of other
+income (more in the top-up range). Check the couple income limits for the current quarter in
+`references/current-figures.md` before modelling it.
 
 ### CPP Pension Sharing (Different from Splitting)
 - Both spouses must be 60+ and receiving (or eligible for) CPP retirement pension

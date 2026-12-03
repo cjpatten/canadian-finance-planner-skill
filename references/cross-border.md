@@ -156,6 +156,9 @@ Even if you meet the substantial presence test, you can claim an **exception** i
   - **0%** — ONLY if the buyer intends to use the property as a residence AND the sale price is **≤ $300,000 USD**
   - **10%** — buyer-residence use AND sale price **$300,001–$1,000,000 USD**
   - **15%** — any sale **above $1,000,000 USD**, OR any sale where the buyer will NOT use it as a residence
+- **Plan on 15% until the buyer's intended use is known.** The lower rates depend on the buyer,
+  not the seller; ask before quoting them. A withholding certificate (Form 8288-B) can reduce
+  withholding to the expected tax.
 
 **Example:** Canadian sells US vacation condo for $500,000 USD:
 - If the buyer will NOT use it as a residence: 15% withheld = $75,000 USD
@@ -262,7 +265,8 @@ If you rent out US property, you must report the income in **both countries**:
   property, shares of foreign corporations, foreign life insurance policies
 - **Simplified reporting:** If cost between $100K-$250K, use the simplified tick-box method
 - **Penalty for non-filing:** Up to $2,500/year (or more for gross negligence)
-- **First-year exemption:** No T1135 is required for your **FIRST year of Canadian residency**
+- **First-year exemption** (confirm the year residence began and any earlier residence before
+  relying on it): No T1135 is required for your **FIRST year of Canadian residency**
   (ITA s.233.7); the obligation begins the following year. This exemption does NOT apply to
   returning former residents.
 - **Note:** RRSPs, TFSAs, and employer pension plans are NOT specified foreign property

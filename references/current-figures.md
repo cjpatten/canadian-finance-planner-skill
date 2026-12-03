@@ -33,9 +33,10 @@ period or quarter live here, so other reference files never carry a conflicting 
 
 - **RRSP dollar limit:** 2026 **$33,810**; 2027 **$35,390** (2025: $32,490). The deadline for
   2026 contributions is **March 1, 2027**. [Source: https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html]
-- **TFSA annual limit:** 2026 **$7,000**; 2027 **$7,500**. Cumulative room for someone 18 or
-  older and resident since 2009: $109,000 in 2026, $116,500 in 2027. Individual room is on the
-  CRA account. [Source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html]
+- **TFSA annual limit:** 2026 **$7,000**; 2027 **$7,500**. Sum of annual limits for someone 18
+  or older and resident since 2009: $109,000 in 2026, $116,500 in 2027. That is the room only if
+  nothing was ever contributed or withdrawn; withdrawals, growth included, add to it. Individual
+  room is on the CRA account, which CRA updates once a year, in spring, from prior-year records. [Source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html]
 - **FHSA:** $8,000 a year, $40,000 lifetime, up to $16,000 in one year with carry-forward. No
   minimum holding period before a qualifying withdrawal.
 - **Home Buyers' Plan:** withdrawal limit **$60,000** per person. Repayment over 15 years.
@@ -220,6 +221,8 @@ period or quarter live here, so other reference files never carry a conflicting 
   taxable unless rolled over to a spouse or eligible dependant. The principal residence
   exemption can shelter the gain on the home.
 - Small business deduction: federal rate 9% on the first $500,000 of active business income of a CCPC.
+- Quebec abatement: a Quebec resident's basic federal tax is reduced by 16.5% (refundable Quebec
+  abatement), so never add the full federal marginal rate to the Quebec rate.
 - RESP: $50,000 lifetime contribution per beneficiary. Canada Education Savings Grant: 20% of the
   first $2,500 a year ($500), up to $1,000 a year with unused room, $7,200 lifetime. [Source: https://www.canada.ca/en/services/benefits/education/education-savings/savings-grant.html]
 - RDSP: $200,000 lifetime contribution; grant up to $3,500 a year ($70,000 lifetime); bond up to

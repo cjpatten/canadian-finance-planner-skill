@@ -134,6 +134,13 @@ portion.
 4. Accessing IPP (higher pension contributions than RRSP)
 5. Using the LCGE on sale (2026 exemption $1,275,000 — current figure in references/current-figures.md)
 
+### Corporation and household are separate balance sheets
+The corporation's cash, investments, receivables and debts belong to the corporation. Show them
+in their own table and keep them out of personal net worth and the household's emergency fund.
+The household owns the shares; if you show a combined figure, label it and note that money paid
+out to the owner is taxed personally first. An asset whose value is not given is listed as
+"value unknown", not estimated into either total.
+
 ---
 
 ## 4. Salary vs Dividends Optimization
@@ -142,8 +149,8 @@ This is the most common question from incorporated business owners. There's no u
 answer — it depends on their specific situation.
 
 ### Salary Advantages
-- Creates RRSP contribution room (18% of salary, up to the annual RRSP dollar limit; current
-  figure in references/current-figures.md)
+- Creates RRSP contribution room for the following year (18% of salary, up to that year's RRSP
+  dollar limit, less any pension adjustment; current figures in references/current-figures.md)
 - Builds CPP credits (employee 5.95% + employer 5.95% = 11.9% on earnings up to the YMPE, plus
   CPP2 on earnings between the YMPE and YAMPE; current ceilings in references/current-figures.md)
 - Check whether the employment is insurable. A controlling shareholder can be excluded even when paid a salary. Self-employed EI special benefits have distinct advance registration and eligibility rules; Quebec has its own parental insurance plan. [Service Canada eligibility](https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/eligibility.html).
