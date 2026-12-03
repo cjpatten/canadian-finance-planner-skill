@@ -32,14 +32,14 @@
 - No employer RRSP match (pension instead)
 
 ### Other Income
-- CCB: ~$520/month (Emma, 1 child)
+- CCB: about $0 (Emma, 1 child; 2025 adjusted family net income ~$240K including RSU income phases it out almost entirely)
 - Michael's RSU vesting: ~$25,000 USD/year (variable — Shopify stock price fluctuates)
 - Roth IRA growth: ~$2,000 USD/year (not contributing, just growing)
 - No rental or other income
 
 ## Monthly Expenses
-### Fixed ($6,350)
-- Mortgage: $3,100 (4.59% fixed, 25-year amort, renews 2027)
+### Fixed ($6,356)
+- Mortgage: $3,100 (4.59% fixed, about 25 years of amortization left at this payment, renews 2027)
 - Property tax: $380
 - Home insurance: $155
 - Auto insurance (1 car — Michael bikes to co-working space): $190
@@ -49,8 +49,8 @@
 - Phone (2 lines): $150
 - Internet: $85
 - Streaming: $55 (Netflix, Crave, YouTube Premium)
-- Michael's cross-border accountant: $235/month ($2,800/year)
-- RESP Emma: $208 ($2,500/year for full CESG)
+- Michael's cross-border accountant: $233/month ($2,800/year)
+- RESP Emma: $208 ($2,496/year)
 
 ### Variable ($2,600)
 - Groceries: $850
@@ -65,7 +65,7 @@
 - Gifts: $80
 - Misc: $150
 
-### Annual/Irregular (monthly average: $700)
+### Annual/Irregular (monthly average: $750)
 - Trip to visit Michael's family in Chicago (2x/year): $3,000
 - Family vacation: $3,000
 - Christmas: $1,500
@@ -86,7 +86,7 @@ No credit card debt, no student loans, no other debt.
 - Michael RRSP: $65,000 (Questrade, mostly XEQT). Room: $42,000
   - Shopify RRSP match: $4,350/year deposited here
 - Sarah RRSP: $18,000 (in PSPP — not accessible, but has separate room). Room: $28,000
-- Michael TFSA: $55,000 (Questrade, VEQT). Room: $54,000
+- Michael TFSA: $55,000 (Questrade, VEQT). Room: $0 (he has contributed all $51,500 of room available since he became resident in 2019; the rest is growth)
 - Sarah TFSA: $40,000 (Wealthsimple, VGRO). Room: $69,000
 - RESP Emma: $8,500 (TD e-Series)
 - FHSA: N/A (already own home)
@@ -99,7 +99,7 @@ No credit card debt, no student loans, no other debt.
 - Old US checking account (Chase): $2,500 USD (keeps it for trips home)
 - **No US-based investments beyond Roth IRA and RSUs**
 
-### Net Worth: ~$450,000 CAD (including home equity, excluding unvested RSUs)
+### Net Worth: ~$435,000 CAD (including home equity, excluding unvested RSUs; US-dollar items at US$1 = C$1.37, a fictional planning assumption)
 
 ## Insurance & Protection
 - Michael's employer: family health/dental (comprehensive), life $290K, STD/LTD

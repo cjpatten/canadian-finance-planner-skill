@@ -1,14 +1,15 @@
 {
   "name": "canadian-finance-planner",
-  "description": "A comprehensive personal finance planning skill for Canadians. Conducts financial interviews, builds budgets and action plans, generates interactive dashboards, and provides ongoing coaching — all tailored to Canadian tax rules, registered accounts (RRSP, TFSA, RESP, FHSA), government benefits (CCB, CESG, CPP, OAS), and provincial variations.",
+  "description": "Canadian personal finance planning skill for Claude Code.",
   "owner": {
     "name": "cjpatten"
   },
   "plugins": [
     {
       "name": "financial-planner",
-      "description": "Canadian Personal Finance Manager — financial interviews, budget planning, interactive dashboards, and ongoing coaching for Canadians",
-      "source": "."
+      "description": "Personal finance planning for Canadian residents: interview, budget, phased plan, offline dashboard, shareable files and check-ins.",
+      "version": "3.1.0",
+      "source": "./"
     }
   ]
 }

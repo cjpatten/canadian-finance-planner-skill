@@ -79,7 +79,7 @@ If your CPP at 65 would be $1,000/month:
 - **No other income** and need the money to survive
 - **Significant debt** that CPP can help eliminate
 - **Spouse passed away** and you need income immediately
-- **Warning:** Early CPP is permanent — the reduction never goes away
+- **After starting:** An early start generally reduces ongoing payments. Service Canada allows cancellation within 12 months of starting if its conditions, including repayment, are met. [Receiving CPP benefits](https://www.canada.ca/en/services/benefits/publicpensions/cpp/receive-benefits.html).
 
 ### When to Defer CPP (Age 70)
 - **Good health** and family longevity (parents lived to 85+)
@@ -88,8 +88,7 @@ If your CPP at 65 would be $1,000/month:
 - **Note on survivor benefit:** Deferring your CPP does NOT increase the survivor's pension.
   The survivor benefit is calculated from the contributor's *unadjusted age-65* pension, so
   deferral raises only your own lifetime pension, not what a surviving spouse would receive.
-- **The math:** Deferring CPP from 65 to 70 is an 8.4% annual guaranteed, inflation-indexed
-  return. No investment matches this risk-free.
+- **The math:** Each month of deferral after 65 adds 0.7% of the age-65 pension, to a maximum 42% at 70. During deferral the person forgoes payments. Compare cumulative after-tax income, benefits and liquidity under different lifespans. [Service Canada CPP start ages](https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html).
 
 ### CPP Features Most People Don't Know
 
@@ -264,7 +263,7 @@ Withdrawals above the minimum trigger withholding:
 
 This is NOT a final tax — it's a prepayment. Your actual tax is determined when you file.
 
-(Source: canada.ca/rrif, taxtips.ca)
+(Source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-retirement-income-fund-rrif.html, taxtips.ca)
 
 ---
 
@@ -341,7 +340,7 @@ references/current-figures.md):
 - Split pension income with spouse (Form T1032)
 - Time capital gains realization to low-income years
 
-(Source: FP Canada, taxtips.ca/retirement)
+(Source: FP Canada, https://www.canada.ca/en/services/benefits/publicpensions/cpp/retirement-income-calculator.html)
 
 ---
 
@@ -378,13 +377,9 @@ Rough rule: commuted value ≈ 10-15× annual pension (varies by age, discount r
 - At lower interest rates: commuted value is HIGHER
 
 ### DC Pension: LIRA Rules
-DC pension balances are transferred to a **Locked-In Retirement Account (LIRA)** on departure.
-- Can't withdraw freely (locked-in rules, provincial)
-- Converts to **LIF (Life Income Fund)** or annuity at retirement
-- Maximum annual withdrawal from LIF varies by province and age
-- Some provinces allow partial unlocking: small balance unlocking ($23,890 in Ontario, 2025 — verify), shortened life expectancy, financial hardship, non-residency
+On departure, check the transfer options in the pension administrator's statement and which pension law governs the money. Possible options include leaving funds in the plan or transferring them to an eligible locked-in account. Access ages, maximum withdrawals and exceptions depend on the governing law.
 
-(Source: provincial pension legislation, canada.ca)
+In Ontario an owner aged 55 or older can apply under Form 5 when the **combined value of every Ontario locked-in account they own** is strictly less than 40% of that year's YMPE. For a 2026 application, the threshold is $29,840. A combined balance of exactly $29,840 does not qualify under this rule. Financial hardship and shortened life expectancy use different tests. [FSRA Form 5 guide, Part 2B](https://www.fsrao.ca/industry/pensions/pensions-all-forms/user-guide-form-5-application-withdraw-or-transfer-money-ontario-locked-account)
 
 ---
 
@@ -415,10 +410,11 @@ qualify until age 65.
 - **Without splitting:** Household tax ~$18,000
 - **Split $26K of RRIF (50%) to Spouse B:** Spouse A income = $54K, Spouse B = $51K
 - **With splitting:** Household tax ~$14,000. **Savings: ~$4,000/year**
-- **Why Spouse B must not be on GIS:** if the receiving spouse were collecting GIS, shifting
-  $26K onto them would claw it back at ~50% past the ~$22,800 non-OAS cutoff — wiping out an
-  ~$8K benefit and turning the "saving" into a net loss. Only split onto a spouse whose GIS
-  isn't affected.
+- **GIS and splitting:** for a couple, GIS is based on the couple's combined income, so moving
+  income between spouses with pension splitting does not change GIS. What does reduce GIS is
+  any extra income the couple takes, such as a larger RRIF withdrawal: GIS falls by roughly 50
+  cents per dollar of other income (more in the top-up range). Check the couple income limits
+  for the current quarter in references/current-figures.md before modelling it.
 
 ### Interaction with GIS
 **Warning:** If one spouse is receiving GIS, splitting pension income TO them increases their
@@ -503,14 +499,7 @@ Retiring at 40-50 requires a much larger portfolio because you can't access CPP/
 ### Life Annuity
 Exchange a lump sum for guaranteed monthly income for life.
 
-**Approximate payout (2025 — verify, rates change with interest rates):**
-- $100,000 at age 65: ~$500-$550/month for life (male), ~$475-$525/month (female)
-- $100,000 at age 70: ~$575-$625/month (higher because shorter expected payout period)
-- $100,000 at age 75: ~$675-$750/month
-
-**Pros:** Guaranteed income, no investment risk, can't outlive it, simplifies finances
-**Cons:** No flexibility (can't get money back), no inheritance, inflation erodes value
-(unless indexed — indexed annuities pay ~20-30% less initially)
+Request dated quotes for the same premium, start age, guarantee period, indexing and survivor option. Compare the initial monthly payment and income at later ages. Identify cash that must remain accessible and what the contract pays after an early death. A life-only contract and a joint-and-survivor contract can give the family very different results.
 
 ### When Annuities Make Sense
 - Age 75+ and tired of managing investments
@@ -536,10 +525,10 @@ Don't annuitize everything. Consider annuitizing enough to cover essential fixed
 (housing, food, utilities, insurance) and keep the rest invested for flexibility.
 
 **Example:** Essential expenses = $3,000/month. CPP + OAS = $2,200/month. Gap = $800/month.
-Annuitize ~$175,000 to cover the $800 gap. Keep remaining portfolio invested for variable
+Request current quotes for $800/month. The premium depends on age, guarantees, survivor coverage and rates. Keep remaining portfolio invested for variable
 expenses, travel, emergencies, and inheritance.
 
-(Source: canada.ca/annuities, lifeannuities.com, Sun Life)
+(Source: https://www.canada.ca/en/financial-consumer-agency/services/retirement-planning/annuities.html, lifeannuities.com, Sun Life)
 
 ---
 
@@ -557,39 +546,11 @@ expenses, travel, emergencies, and inheritance.
 - CPP/EI premiums (no longer working)
 - Childcare (kids are adults)
 
-**Expenses that typically INCREASE:**
-- Healthcare: dental ($1,000-$3,000/year without employer plan), prescriptions ($1,500-$5,000+/year), vision ($500/year), therapy/paramedical
-- Travel: many retirees spend heavily on travel in their 60s-70s ("go-go years")
-- Hobbies and recreation
-- Home maintenance (aging home needs more work)
-- Long-term care (ages 80+): $36,000-$180,000+/year depending on level and province
+### Build the retirement budget from household costs
 
-### The "Go-Go, Slow-Go, No-Go" Framework
-- **Go-Go (65-75):** Active, travel, hobbies. Spending is highest. Budget ~90-100% of pre-retirement.
-- **Slow-Go (75-85):** Activity decreases. Spending drops. Budget ~70-80% of pre-retirement.
-- **No-Go (85+):** Home-bound or care facility. Healthcare costs spike. Budget varies wildly — could be very low (staying home) or very high (private LTC at $8,000-$15,000/month).
+List ongoing essentials, costs that disappear, and costs that begin when employer coverage ends. For drugs, dental and vision, subtract confirmed coverage and use expected out-of-pocket spending. Home repairs, family support, travel and future paid care need separate lines. Check whether the person will rent, own, move or pay for home care in each scenario.
 
-### Healthcare Cost Projection
-Without employer benefits (which end at retirement for most private-sector workers):
-
-| Item | Annual Cost (Estimate) | Notes |
-|------|----------------------|-------|
-| Dental | $1,000-$3,000 | Major work (crowns, implants) can be $3,000-$10,000 |
-| Prescriptions | $1,500-$5,000 | Provincial pharmacare helps (income-based deductible) |
-| Vision | $400-$600 | Glasses every 2-3 years, exams |
-| Paramedical | $1,000-$3,000 | Physio, massage, chiropractic if needed |
-| Hearing aids | $0-$5,000 | One-time cost, may need replacement every 5 years |
-| **Total (healthy)** | **$4,000-$8,000/year** | |
-| **LTC (if needed)** | **$36,000-$180,000/year** | Subsidized vs private, province matters |
-
-### The "70-80% Rule" — Is It Accurate?
-The rule of thumb says you need 70-80% of pre-retirement income. Reality varies:
-- Mortgage paid off + no commute + kids gone: could be 60%
-- Travel, hobbies, healthcare: could be 90%+
-- **Better approach:** Build a line-by-line retirement budget with actual expected expenses,
-  not a percentage rule.
-
-(Source: FP Canada, Statistics Canada retirement spending data)
+Use a monthly baseline and a care-needs scenario. For example, if existing essentials are $3,000/month, work travel ends ($180/month), and the retiree budgets $1,200/year for uncovered care, the new baseline is $2,920/month before new travel, tax or housing changes. This is an illustration. Use local quotes for actual care costs and model inflation and uncertain expenses explicitly. [Provincial and territorial drug programs](https://www.canada.ca/en/health-canada/services/health-care-system/prescription-drugs/provincial-territorial-public-drug-benefit-programs.html)
 
 ---
 
@@ -650,10 +611,10 @@ If both spouses have DB pensions:
 - GIS Eligibility: https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/eligibility.html
 - RRIF Rules: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-retirement-income-fund-rrif.html
 - Pension Income Splitting (T1032): https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t1032.html
-- CPP Credit Splitting: https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-credit-splitting.html
+- CPP Credit Splitting: https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-split-credits.html
 
 ### Retirement Planning
-- FP Canada Projection Guidelines: https://www.fpcanada.ca/planners/projection-assumption-guidelines
+- FP Canada Projection Guidelines: https://www.fpcanada.ca/projection-assumption-guidelines
 - TaxTips.ca Retirement: https://www.taxtips.ca/rrsp/rrifminimumwithdrawal.htm
 - Annuity Rates: https://lifeannuities.com/annuity-rates/
 - Sun Life Annuity Calculator: https://www.sunlife.ca/en/tools-and-resources/tools-and-calculators/annuity-calculator/

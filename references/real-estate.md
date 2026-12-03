@@ -4,9 +4,11 @@ Read this reference when a user asks about rent vs buy, mortgage strategy, mortg
 home equity (HELOC, refinancing), investment property, downsizing, condo decisions, or any
 housing-related financial planning question.
 
-All dollar amounts and rates should be verified via web search before presenting — they change
-frequently. Key sources: canada.ca (FCAC, CRA), CMHC, ratehub.ca, WOWA.ca, chip.ca, provincial
-government websites. Full source URLs in Section 13.
+All dollar amounts and rates should be verified before presenting; they change frequently.
+Check official sources only: canada.ca (FCAC, CRA, Department of Finance), OSFI, CMHC, the Bank of
+Canada and provincial government websites. Full source URLs are in Section 13. Market mortgage
+rates are not published by government: ask the user for their lender's or broker's written
+quote, or show a range of example rates and say they are examples.
 
 ---
 
@@ -77,7 +79,8 @@ as a down payment:
 
 ### Break-Even Timeline
 At current rates (2026), the break-even point where buying beats renting is typically
-**4-6 years** in most Canadian markets. (Source: WOWA.ca, CPA Canada — verify)
+**several years**, and it varies widely by market, rate and rent. No official source publishes
+a national figure; calculate it for the user's own numbers instead of quoting a rule of thumb.
 
 Factors that shorten break-even: low interest rates, fast-appreciation market, low rent alternative
 Factors that lengthen break-even: high interest rates, expensive market, cheap rent alternative
@@ -118,27 +121,31 @@ numbers and let them decide.
 ### Fixed vs Variable Rates
 | Feature | Fixed Rate | Variable Rate |
 |---------|-----------|---------------|
-| Rate (March 2026) | ~3.89-4.5% (verify) | ~3.35-3.70% (verify) |
+| Rate | Use the user's written quote; no official source publishes market rates | Same; variable rates follow the lender's prime rate |
 | Rate changes | Locked for the term | Moves with Bank of Canada rate |
 | Payment | Same every month | Payment may change (or stays same but allocation shifts) |
 | Penalty to break | Greater of 3 months interest OR IRD (can be very expensive) | 3 months interest only |
-| Best for | Risk-averse, tight budget, stable rates | Comfortable with risk, historically saves money |
+| Best for | Risk-averse, tight budget, stable payments | Comfortable with payment or amortization changes |
 
-**Historical note:** Variable rates have been cheaper than fixed rates about 80% of the time
-over the last 25 years. But the 2022-2023 rate spike showed the downside — some variable-rate
-borrowers saw payments jump 40%+. (Source: Bank of Canada historical data)
+**Historical note:** Variable rates have often cost less than fixed rates over long periods,
+but not always, and the 2022-2023 increases showed the downside: the Bank of Canada raised its
+policy rate from 0.25% to 5% between March 2022 and July 2023. Do not quote a percentage of
+periods in which variable won; it depends on the dates and the rates chosen.
+[Source: https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/]
 
 ### Amortization Impact
-On a $400,000 mortgage at 5%:
+On a $400,000 mortgage at 5% (Canadian fixed-rate convention: compounded semi-annually, so the
+monthly rate is (1 + 0.05 / 2)^(1/6) - 1 = 0.4124%), with the rate held for the whole period:
 
-| Amortization | Monthly Payment | Total Interest | Interest Saved vs 25yr |
+| Amortization | Monthly Payment | Total Interest | Interest vs 25yr |
 |-------------|----------------|---------------|----------------------|
-| 15 years | $3,163 | $169,400 | $202,800 |
-| 20 years | $2,639 | $233,400 | $138,800 |
-| 25 years | $2,338 | $301,300 | — |
-| 30 years | $2,147 | $372,200 | -$70,900 more |
+| 15 years | $3,152 | $167,400 | $130,500 less |
+| 20 years | $2,629 | $230,800 | $67,100 less |
+| 25 years | $2,326 | $297,900 | — |
+| 30 years | $2,135 | $368,500 | $70,600 more |
 
-(2026 — verify with current rates. These illustrate the relationship, not exact numbers.)
+(Illustration of the relationship at one rate, not a quote. Recompute with the actual rate,
+balance and compounding before using a figure in a plan.)
 
 **30-year amortization:** Available for first-time buyers and new construction purchases with
 insured mortgages (as of Dec 2024). Adds 0.20% to CMHC insurance premium. Lower payments
@@ -164,7 +171,7 @@ GST (or the federal portion of HST) applies to **newly built** homes, not resale
 - **First-Time Home Buyers' GST Rebate (Bill C-4, 2026):** A **100% GST rebate** on a NEW home
   for eligible first-time buyers, up to a purchase price of **$1M** (worth up to **$50,000**
   back), phasing out between $1M and $1.5M (zero at $1.5M+). Applies to purchase agreements
-  entered into **on or after May 27, 2025**. This is a major, recent addition — surface it for
+  entered into **on or after March 20, 2025 and before 2031**. This is a major, recent addition — surface it for
   any first-time buyer considering new construction.
 - **GST New Housing Rebate (the older, non-FTB rebate):** partial rebate of the federal GST on
   new homes, phasing out over a price band. Exact rebate percentages and price thresholds:
@@ -201,19 +208,22 @@ a conservative guideline. (Current CMHC limits: `references/current-figures.md`.
   Relationship matters if you have complex finances.
 - **Recommendation:** Always get a broker quote AND a bank quote. Use whichever is better.
 
-(Source: canada.ca/FCAC, ratehub.ca)
+(Source: FCAC, https://www.canada.ca/en/financial-consumer-agency/services/mortgages.html)
 
 ---
 
 ## 4. Prepayment & Acceleration Strategies
 
 ### Bi-Weekly vs Monthly Payments
-- Monthly: 12 payments/year
-- Bi-weekly: 26 payments/year = equivalent of 13 monthly payments
-- **Impact:** On a $400K mortgage at 5%, bi-weekly payments save ~$30,000 in interest and
-  pay off the mortgage ~3 years early. This costs nothing — just changes payment frequency.
-- **Accelerated bi-weekly:** Even better — takes the monthly payment, divides by 2, pays that
-  every 2 weeks. Slightly larger than true bi-weekly. Most impactful free strategy.
+Two different products share the name. Ask the lender which one is offered.
+- **Regular bi-weekly:** the monthly payment x 12 / 26, paid 26 times a year. The yearly total
+  is the same as 12 monthly payments, so it saves almost nothing (about $1,500 over 25 years on
+  the $400,000 example above, from paying slightly earlier in each month).
+- **Accelerated bi-weekly:** the monthly payment / 2, paid 26 times a year. That is 13 monthly
+  payments a year. On the $400,000 example ($2,326 monthly, so $1,163 every two weeks) it repays
+  the loan in about 21.5 years instead of 25 and saves about $48,000 of interest.
+- The saving comes from the extra payment, which is real money out of the budget each year.
+  Count it as a spending line, not a free saving. Most lenders let you switch at no charge.
 
 ### Lump Sum Prepayments
 Most closed mortgages allow 10-20% of the original principal as an annual lump sum prepayment
@@ -247,7 +257,7 @@ The IRD can be massive.
 - This is why breaking a fixed-rate mortgage can cost $10,000-$30,000+.
 - Before breaking: calculate whether refinancing savings exceed the penalty over the new term.
 
-(Source: canada.ca/FCAC mortgage fees, ratehub.ca)
+(Source: FCAC, https://www.canada.ca/en/financial-consumer-agency/services/mortgages/reduce-prepayment-penalties.html. Each lender's IRD method differs; use the lender's written penalty quote.)
 
 ---
 
@@ -271,8 +281,10 @@ The IRD can be massive.
    lenders no longer means re-qualifying.
 
 ### Renewal Shock (2026)
-Many Canadians who locked in at 2-3% during 2020-2022 are renewing at 4-5% in 2026.
-This can mean a **~20% increase in monthly payments.** (Source: mortgagesandbox.com — verify)
+Borrowers who locked in at 2-3% during 2020-2022 may renew at higher rates. Do not quote a
+national average increase: compute the user's new payment from their balance, remaining
+amortization and the quoted renewal rate. The Bank of Canada's Financial System Review discusses
+renewal payment increases: https://www.bankofcanada.ca/publications/fsr/
 
 Prepare the user: calculate their new payment at current rates and show the budget impact.
 If the increase is unaffordable, options include:
@@ -290,7 +302,7 @@ If the increase is unaffordable, options include:
 | Can access equity | No | Yes (borrow more against home value) |
 | Penalty | None (term has ended) | Yes (3 months or IRD if mid-term) |
 
-(Source: ratehub.ca, FCAC)
+(Source: FCAC, https://www.canada.ca/en/financial-consumer-agency/services/mortgages.html; stress test: OSFI Guideline B-20, https://www.osfi-bsif.gc.ca/en/guidance/guidance-library (search Guideline B-20))
 
 ---
 
@@ -332,9 +344,9 @@ For Canadians **55 and older** who want to access home equity without selling.
 
 - **How it works:** Borrow up to 55% of home value. No regular payments required. Loan is
   repaid when you sell, move, or pass away.
-- **Rates:** ~7.24-7.36% fixed, ~7.36-7.80% variable (2025 — verify). Higher than traditional
-  mortgages because of the no-payment feature.
-- **Closing fee:** ~$1,795 (deducted from proceeds, not out-of-pocket).
+- **Rates and fees:** higher than ordinary mortgages because no payments are made. Use the
+  lender's written disclosure for the rate, closing and appraisal fees, and the prepayment
+  penalty; do not quote a typical rate.
 - **No negative equity guarantee:** If home value drops below loan balance, HomeEquity Bank
   absorbs the difference. You (or your estate) never owe more than the home is worth.
 - **Eligibility:** 55+, primary residence, home worth $200K+ (some areas $250K+), property
@@ -352,7 +364,7 @@ to sell or take on monthly payments.
 **Caution:** At 7%+ compounding with no payments, the loan balance grows fast. A $200K reverse
 mortgage at 7% becomes $394K after 10 years. Show this math to the user.
 
-(Source: chip.ca, HomeEquity Bank)
+(Source: FCAC, https://www.canada.ca/en/financial-consumer-agency/services/mortgages.html (reverse mortgages section). Product terms such as the 55% maximum and the no-negative-equity feature come from the lender's own disclosure; confirm them with the lender.)
 
 ---
 
@@ -632,7 +644,7 @@ Net proceeds - Total cost of new home = Freed-up equity
 
 ### What to Do with Freed-Up Equity
 If downsizing frees $200K in equity:
-- Fill TFSA ($7,000/year each, ~$14,000/year for a couple)
+- Check each spouse’s individual TFSA room and the limit for the contribution year before allocating a surplus.
 - Top up RRSP if there's room
 - Invest the remainder in a non-registered account (low-cost ETF portfolio)
 - At 5% return, $200K generates ~$10,000/year in investment income — a meaningful retirement boost
@@ -678,8 +690,9 @@ Increasingly popular among retirees:
 - 1% on first $200,000
 - 2% on $200,001-$2,000,000
 - 3% above $2,000,000
-- **First-time buyer exemption:** Full exemption up to **$835,000** FMV (saves up to ~$8,000),
-  partial phase-out to $860,000. (Current figure: `references/current-figures.md`.)
+- **First-time buyer exemption:** when fair market value is $835,000 or less, no tax on the
+  **first $500,000** of value (saves up to $8,000); the portion above $500,000 is still taxed.
+  Partial exemption from $835,000 to $860,000. (Current figure: `references/current-figures.md`.)
 - **Foreign buyer tax:** 20% in designated areas (Metro Vancouver, etc.) — verify if still active
 - **Speculation and vacancy tax:** 0.5-2% for non-residents and satellite families
 
@@ -723,7 +736,7 @@ Increasingly popular among retirees:
   Not the same as market value — can lag significantly.
 - Property tax appeals: possible if you believe your assessment is too high.
 
-(Source: provincial government websites, taxtips.ca)
+(Source: the municipality's tax rate page and the provincial assessment authority.)
 
 ---
 
@@ -738,23 +751,20 @@ Increasingly popular among retirees:
 - CMHC Stress Test Rules: https://www.cmhc-schl.gc.ca/consumers/home-buying/mortgage-loan-insurance-for-consumers/cmhc-mortgage-loan-insurance-cost
 - Principal Residence Exemption: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html
 
-### Mortgage Rate Comparison
-- Ratehub.ca: https://www.ratehub.ca/best-mortgage-rates
-- WOWA.ca: https://wowa.ca/mortgage-rates
-- Rates.ca: https://rates.ca/mortgage-rates
-
-### Rent vs Buy
-- CPA Canada: https://www.cpacanada.ca/news/analysis/buy-rent
-- WOWA Rent vs Buy Calculator: https://wowa.ca/calculators/rent-vs-buy-calculator
+### Mortgage rates and calculators
+- Market rates: no official source; use the user's written quotes.
+- FCAC mortgage calculator: https://itools-ioutils.fcac-acfc.gc.ca/MC-CH/MCCalc-CHCalc-eng.aspx
+- Bank of Canada policy rate: https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/
+- OSFI Guideline B-20 (stress test): https://www.osfi-bsif.gc.ca/en/guidance/guidance-library (search Guideline B-20)
 
 ### Reverse Mortgage
-- CHIP by HomeEquity Bank: https://www.chip.ca/
+- FCAC, reverse mortgages: https://www.canada.ca/en/financial-consumer-agency/services/mortgages.html (reverse mortgages section)
 
 ### Provincial Land Transfer Tax
 - Ontario: https://www.ontario.ca/document/land-transfer-tax
 - BC: https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax
-- Quebec: https://www.revenuquebec.ca/en/citizens/consumption-taxes/real-estate-sector/
-- Manitoba: https://www.gov.mb.ca/finance/tao/ltt.html
+- Quebec: https://www.revenuquebec.ca/en/citizens/your-situation/purchase-sale-flipping-rental-or-renovation-of-a-property/buying-a-property/
+- Manitoba: https://www.gov.mb.ca/finance/other/landtransfertax.html
 
 ### Provincial Property Assessment
 - Ontario (MPAC): https://www.mpac.ca/

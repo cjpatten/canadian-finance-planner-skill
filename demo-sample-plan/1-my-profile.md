@@ -1,265 +1,120 @@
-# Marcus & Sarah Chen — Financial Profile
+# Marcus and Sarah Chen: financial profile
 
-**Created:** March 14, 2026
-**Last updated:** March 14, 2026
-**Province:** Ontario
+> **Fictional example.** The Chen family, their employers and every balance are made up. Dates in this example are scenario dates. Government figures are shown with the benefit period or tax year they apply to; do not reuse them for a real plan without checking `references/current-figures.md` and the official source.
+
+**Balances as of:** October 31, 2026  
+**Prepared:** November 2, 2026  
+**Province:** Ontario  
 **Status:** Interview complete
 
----
+## Who we are
 
-## Who We Are
+- **Marcus Chen**, 33, IT systems analyst at a hospital (permanent, unionized, HOOPP defined benefit pension)
+- **Sarah Chen**, 31, office manager at a dental clinic (permanent, no workplace pension)
+- Married since 2020. Two children: Lily (born February 2022, age 4) and Owen (born March 2025, age 1)
+- Townhouse in Barrie, Ontario, bought in 2021
+- No health conditions that affect the plan; no dependent parents
 
-- **Marcus Chen**, age 33, born 1993
-- **Sarah Chen**, age 31, born 1995
-- Married since 2020, first marriage for both
-- Two children: Lily (age 4, born 2022), Owen (age 1, born 2025)
-- Canadian citizens, both born in Canada
-- Living in a townhouse in Barrie, Ontario (purchased 2021)
-- No health conditions affecting financial planning
-- No aging parents requiring financial support currently (both sets of parents are healthy, early 60s)
+## Income
 
-## Employment & Income
+| Source | Monthly | Basis |
+|---|---|---|
+| Marcus take-home pay | $5,333 | After tax, CPP, EI, HOOPP pension contributions and union dues (pay stubs) |
+| Sarah take-home pay | $4,175 | After tax, CPP, EI and her group benefit premiums (pay stubs) |
+| Canada child benefit (CCB) | $617 | CRA notice for July 2026 to June 2027, based on 2025 income |
+| **Total monthly income** | **$10,125** |  |
 
-### Marcus
-- **Employer:** Barrie Regional Hospital — IT systems analyst
-- **Type:** Permanent full-time, public sector, OPSEU union
-- **Gross salary:** $92,000/year
-- **Net take-home:** $5,420/month (biweekly pay)
-- **Income stability:** Very stable
-- **Employer benefits:** Yes — extended health/dental (family), life insurance (2x salary = $184,000), STD (100% for 15 weeks), LTD (66% of income after 15 weeks), AD&D
-- **Workplace pension:** HOOPP (Healthcare of Ontario Pension Plan) — defined benefit
-  - Contribution: 6.9% of earnings ($6,348/year)
-  - Employer matches: 26% of earnings (employer-side, builds the DB pension)
-  - Estimated pension at 65 (32 years of service): ~$36,800/year
-- **RRSP:** Not contributing separately (pension plan is strong)
-- **Union dues:** $87/month
+Gross salaries: Marcus $92,000, Sarah $65,000 (total $157,000).
 
-### Sarah
-- **Employer:** Local dental clinic — office manager
-- **Type:** Permanent full-time, private sector
-- **Gross salary:** $65,000/year
-- **Net take-home:** $4,010/month (biweekly pay)
-- **Income stability:** Stable (clinic has been open 12 years)
-- **Employer benefits:** Basic — health/dental (individual only, not family), life insurance (1x salary = $65,000)
-- **Workplace pension:** None
-- **RRSP employer match:** None
+### How the child benefit was checked
 
-### Other Income
-- Canada Child Benefit (CCB): $1,040/month ($520/child — based on ~$157K family income)
-- GST/HST Credit: $0 (income too high to qualify)
-- Ontario Trillium Benefit: $0 (income too high)
-- Quarterly benefit income: $976/year ($244/quarter for family of 4)
-- No rental income, investment income, or side hustles
+The CCB uses the **previous year's adjusted family net income** (line 23600 for both spouses), not this year's gross salaries. The family's July 2026 notice shows the amount; the worksheet below confirms it with CRA's published formula for the July 2026 to June 2027 period.
 
-### Household Income Summary
-| Source | Monthly | Annual |
-|--------|---------|--------|
-| Marcus gross | $7,667 | $92,000 |
-| Sarah gross | $5,417 | $65,000 |
-| CCB | $1,040 | $12,480 |
-| Quarterly benefit | $81 | $976 |
-| **Total gross** | **$14,205** | **$170,456** |
-| **Total net (take-home + benefits)** | **$10,551** | **$126,612** |
+- Maximum for two children under 6: 2 x $8,157 = $16,314
+- 2025 adjusted family net income (from the CRA notice): $133,600
+- Reduction: $6,022 + 5.7% x ($133,600 - $82,847) = $8,914.92
+- Annual benefit: $16,314 - $8,914.92 = $7,399.08 (about $617/month)
 
-## Tax Situation (Ontario)
+**Canada Groceries and Essentials Benefit (formerly the GST/HST credit):** $0. At $133,600 of family net income the $1,358 family maximum is fully phased out (phase-out starts at $46,432).
+**Ontario Trillium Benefit and Ontario Child Benefit:** none expected at this income; CRA calculates both automatically when the family files.
 
-- **Marcus marginal tax rate:** ~33.9% (federal 20.5% + Ontario 9.15% at $92K income)
-- **Sarah marginal tax rate:** ~29.65% (federal 20.5% + Ontario 9.15% at $65K income)
-- **Marcus average tax rate:** ~23% (lower in 2026 due to 14% first bracket)
-- **Sarah average tax rate:** ~18%
-- **Filing:** Both file individual returns, married status
-- **Quarterly installments:** Not required (both have tax withheld at source)
-- **Tax prep:** Use TurboTax, $50/year — recommend switching to Wealthsimple Tax (free, NETFILE-certified)
-- **Ontario-specific:** No provincial health premiums. Ontario Trillium Benefit and Ontario Child Benefit both income-tested — Chens' combined income too high to qualify.
+Sarah's 2025 notice of assessment shows a **$3,600 refund**, mostly from the child care expense deduction she claims as the lower-income spouse. It arrives once a year, so the budget does not count it as monthly income.
 
-### Tax Filing Optimization Notes
-- Medical expenses: claim on Sarah's return (lower income = lower 3% threshold)
-- Charitable donations: combine and claim on Marcus's return (higher marginal rate)
-- Childcare: must claim on Sarah's return (lower-income spouse)
-- RRSP strategy: Sarah should contribute to her own RRSP (reduces her taxable income, potentially increases CCB)
-- Student loan interest (Sarah): federal student loans have been interest-free since April 2023 — no interest is paid, so there's no student-loan-interest credit to claim
+## What we owe
 
-## What We Owe
+| Debt | Balance | Rate | Payment | Notes |
+|---|---|---|---|---|
+| Mortgage | $412,000 | 4.89% fixed | $2,340/month | Refinanced June 2022, 30-year amortization; term ends June 2027; about 25 years left |
+| Car loan (2023 CR-V) | $18,400 | 6.49% | $420/month | Marcus |
+| Visa | $4,200 | 20.99% | $126/month minimum | Sarah; recent shortfalls landed here |
+| Student loan (federal) | $8,900 | 0% | $180/month | Sarah |
+| **Total** | **$443,500** |  |  |  |
 
-| Debt | Balance | Rate | Min Payment | Type | Joint? |
-|------|---------|------|-------------|------|--------|
-| Mortgage | $412,000 | 4.89% fixed | $2,340/month | 25-yr amortization, 5-yr term (renews June 2026) | Joint |
-| Car loan (2023 Honda CR-V) | $18,400 | 6.49% | $420/month | 60-month term | Marcus |
-| Visa (TD) | $4,200 | 20.99% | $126/month (min) | Revolving | Sarah |
-| Student loan (Sarah, federal) | $8,900 | 0% (federal — interest-free since Apr 2023) | $180/month | Federal student loan | Sarah |
-| **Total** | **$443,500** | | **$3,066/month** | | |
+No payday loans, buy-now-pay-later balances, tax debt or collections.
 
-- No payday loans, no BNPL, no CRA debt, no collections
-- Consumer proposal / bankruptcy: None
-- Mortgage details: Purchased at $515,000 in 2021, put 10% down ($51,500), CMHC insured. Current estimated value: $535,000.
+## What we own
 
-## What We Have
+| Asset | Value | Notes |
+|---|---|---|
+| Joint chequing | $3,200 | Operating account; stays at about this level |
+| EQ Bank savings (reserve) | $6,800 | Becomes the emergency reserve |
+| Sarah's savings | $1,400 | Moved into the reserve in November |
+| RRSP, Sarah | $14,200 | Balanced mutual fund, 2.31% MER |
+| RRSP, Marcus | $0 | Contributes to HOOPP instead |
+| TFSA, Marcus | $8,500 | GIC maturing December 2026 |
+| TFSA, Sarah | $3,200 | Cash earning 0.05% |
+| RESP, Lily | $7,500 | Family plan |
+| RESP, Owen | $1,200 | Family plan |
+| Home (estimated market value) | $535,000 | Recorded at market value; the mortgage is listed under debts |
+| 2023 Honda CR-V | $28,000 | Estimated |
+| 2019 Toyota Corolla | $12,000 | Estimated |
+| **Total assets** | **$621,000** |  |
 
-### Cash & Savings
-| Account | Balance | Rate | Notes |
-|---------|---------|------|-------|
-| TD chequing (joint) | $3,200 | 0% | Main operating account |
-| EQ Bank savings | $6,800 | 2.75% | Emergency fund (not formally designated) |
-| Sarah's TD savings | $1,400 | 0.05% | Misc savings |
-| **Total liquid** | **$11,400** | | |
+## Net worth
 
-### Registered Accounts
-| Account | Owner | Balance | Invested In | Notes |
-|---------|-------|---------|-------------|-------|
-| RRSP | Marcus | $0 | N/A | HOOPP pension instead — has $22,400 in RRSP room |
-| RRSP | Sarah | $14,200 | TD Balanced Growth Fund (MER 2.31%) | Has $38,600 in RRSP room |
-| TFSA | Marcus | $8,500 | EQ Bank GIC (3.8%, matures Dec 2026) | Has $48,500 in room remaining |
-| TFSA | Sarah | $3,200 | Cash in TD savings (0.05%) | Has $53,800 in room remaining |
-| RESP (Lily) | Joint | $7,500 | TD e-Series Balanced Index (MER 0.33%) | Contributing $208/month ($2,500/year) — capturing full CESG |
-| RESP (Owen) | Joint | $1,200 | TD e-Series Balanced Index (MER 0.33%) | Contributing $104/month ($1,250/year) — NOT capturing full CESG |
-| FHSA | N/A | N/A | Not eligible (not first-time buyers) | |
-| RDSP | N/A | N/A | No DTC eligibility | |
+Assets are recorded at full market value and each loan is subtracted once.
 
-### Free Money Check
-| Source | Capturing? | Gap |
-|--------|-----------|-----|
-| Marcus employer match | N/A (DB pension) | None — HOOPP is excellent |
-| Sarah employer match | N/A (no match offered) | No employer match available |
-| CESG — Lily | ✅ Yes ($500/year) | On track |
-| CESG — Owen | ⚠️ Partial ($250/year) | Missing $250/year in grant — need to increase to $2,500/year |
-
-### Real Estate
-- **Primary residence:** Townhouse, Barrie ON
-  - Estimated current value: $535,000
-  - Mortgage balance: $412,000
-  - **Equity: $123,000**
-- No rental property, no cottage, no land
-
-### Other Assets
-- 2023 Honda CR-V: ~$28,000 (estimated)
-- 2019 Toyota Corolla (Sarah, owned outright): ~$12,000
-- No business equity, no significant personal property, no crypto
-- No expected inheritance in near term
-
-### Net Worth Summary
-| Category | Value |
-|----------|-------|
-| Liquid cash | $11,400 |
-| Registered accounts (RRSP + TFSA + RESP) | $34,600 |
-| Home equity | $123,000 |
+| Line | Amount |
+|---|---|
+| Cash and savings | $11,400 |
+| Registered accounts (RRSP, TFSA, RESP) | $34,600 |
 | Vehicles | $40,000 |
-| **Total assets** | **$209,000** |
-| Mortgage | -$412,000 |
-| Car loan | -$18,400 |
-| Credit card | -$4,200 |
-| Student loan | -$8,900 |
-| **Total liabilities** | **-$443,500** |
-| **Net worth** | **-$234,500** |
-| **Net worth (excl. primary residence & mortgage)** | **-$234,500 + $123,000 = -$111,500** |
+| Home (market value) | $535,000 |
+| **Total assets** | **$621,000** |
+| Total debts (mortgage, car, Visa, student loan) | -$443,500 |
+| **Net worth** | **$177,500** |
+| Net worth excluding the home and the mortgage | $54,500 |
+| Home equity (value minus mortgage) | $123,000 |
 
-*Note: Negative net worth is normal for a young family with a mortgage. The trajectory matters more than the snapshot.*
+Check: $54,500 + $123,000 home equity = $177,500.
 
-## Insurance & Protection
+## Insurance and estate documents
 
-### Through Marcus's Employer
-- Extended health & dental: Family coverage, 80% paramedical ($500/practitioner/year), $2,000/year dental per person, 100% preventive
-- Life insurance: 2x salary = $184,000
-- STD: 100% salary for 15 weeks
-- LTD: 66% of salary after 15-week elimination period
-- AD&D: 1x salary = $92,000
-- No critical illness through employer
-- HSA/WSA: $500 Health Spending Account (resets April 1)
+- **Marcus (employer):** family health and dental; life insurance 2x salary ($184,000); short-term disability at 100% for 15 weeks; long-term disability at 66% after 15 weeks; $500 health spending account that resets April 1.
+- **Sarah (employer):** individual health and dental; life insurance 1x salary ($65,000); no disability coverage.
+- **Personal policies:** none.
+- **Wills and powers of attorney:** none. No guardian named for the children.
 
-### Through Sarah's Employer
-- Health & dental: Individual only (not family), 80% coverage, $1,500 dental/year
-- Life insurance: 1x salary = $65,000
-- No STD/LTD through employer
-- No HSA/WSA
+## Registered account room (CRA account, 2026)
 
-### Personal Policies
-- None — no personal life, disability, or critical illness insurance
+| Item | Marcus | Sarah |
+|---|---|---|
+| RRSP deduction limit | $22,400 | $38,600 |
+| TFSA room remaining | $48,500 | $53,800 |
+| Home Buyers' Plan balance | $0 | $0 |
 
-### Insurance Assessment (DIME Method)
+TFSA room grows by $7,500 each on January 1, 2027 (the 2027 limit published by CRA).
 
-**Marcus Life Insurance Need:**
-| Component | Amount |
-|-----------|--------|
-| **D** — Debt (car + CC + student loan) | $31,500 |
-| **I** — Income replacement (80% of $5,420/month × 15 years, minus CPP survivor ~$500/month × 15yr) | $689,000 |
-| **M** — Mortgage payoff | $412,000 |
-| **E** — Education (2 kids × $100K, minus $8,700 RESP) | $191,300 |
-| Final expenses | $12,000 |
-| **Total need** | **$1,336,000** |
-| Existing coverage (employer 2x salary) | -$184,000 |
-| **Gap to fill** | **$1,152,000** |
+## Goals
 
-Estimated cost to fill: ~$1.15M 20-year term, age 33, non-smoker = **~$55-70/month**
+1. Stop using the Visa to cover monthly shortfalls and pay it off.
+2. Protect the children: wills, guardianship, life and disability insurance.
+3. Build an emergency reserve.
+4. Get the full education grant for both children.
+5. Later: kitchen renovation (about $25,000), retirement savings, possibly a larger home.
 
-**Sarah Life Insurance Need:**
-| Component | Amount |
-|-----------|--------|
-| **D** — Debt (CC + student loan) | $13,100 |
-| **I** — Income replacement (80% of $4,010/month × 15 years, minus CPP survivor) | $485,000 |
-| **M** — Mortgage (already counted in Marcus, but Sarah needs coverage too) | $412,000 |
-| **E** — Education (shared with Marcus calculation) | $0 |
-| Childcare if Sarah dies (Marcus needs help: $1,500/month × 10 years) | $180,000 |
-| Final expenses | $12,000 |
-| **Total need** | **$1,102,000** |
-| Existing coverage (employer 1x salary) | -$65,000 |
-| **Gap to fill** | **$1,037,000** |
+Risk tolerance: moderate. Budget style: flexible. Debt stress: 7 out of 10.
 
-Estimated cost to fill: ~$1M 20-year term, age 31, non-smoker = **~$40-55/month**
+## Privacy note
 
-**Disability Assessment:**
-- Marcus: Covered at 66% through employer LTD (own-occupation for 2 years, then any-occupation). Adequate but not ideal — consider supplemental own-occupation individual DI.
-- 🔴 **Sarah: ZERO disability coverage.** If she can't work, $65K/year ($4,010/month net) disappears. Employer provides no STD or LTD. Estimated cost for individual own-occupation DI (to age 65, 90-day elimination): **~$80-120/month**
-
-**Critical Illness Assessment:**
-- ⚠️ Neither has critical illness insurance. A cancer diagnosis (the most common CI claim) would mean treatment costs, time off work, and potentially reduced income. Estimated cost: ~$40-60/month each for $100K coverage at their ages.
-
-**Estate Planning:**
-- 🔴 **No will. No Powers of Attorney (Property or Personal Care).** Two young children with no legal guardianship designation. This is the single most urgent item — if both parents die in an accident, the courts decide who raises Lily and Owen. Estimated cost: $800-$1,500 for both wills + POAs with a lawyer.
-
-**Employer Benefits Optimization:**
-- Marcus's $500 HSA resets April 1 — currently unused. Submit eligible expenses immediately.
-- Sarah's massage therapy ($160/month) should be submitted through Marcus's plan first (80% paramedical up to $500/year), then remainder through Sarah's plan. Saves ~$720/year.
-- Both employers offer EAP (free counselling, financial advice, legal consultation) — not being used.
-
-## Goals & Priorities
-
-### What keeps them up at night
-- "That credit card balance just won't go away"
-- "Are we saving enough for the kids' education?"
-- "Can we actually retire at a reasonable age?"
-- "Our mortgage renewal is coming up and rates are still high"
-
-### Short-term (0-2 years)
-1. Kill the credit card debt ($4,200)
-2. Build a proper emergency fund (target: 3 months expenses = ~$16,500)
-3. Increase Owen's RESP to capture full CESG
-4. Figure out Sarah's RRSP situation (is TD mutual fund the right choice?)
-
-### Medium-term (2-7 years)
-1. Pay off the car loan
-2. Pay off Sarah's student loan
-3. Start maximizing TFSA contributions
-4. Renovate the kitchen (~$25,000)
-
-### Long-term (7+ years)
-1. Retire comfortably — ideally by 60 (Marcus) / 58 (Sarah)
-2. Help kids with university or first home
-3. Maybe upgrade to a detached house in 5-7 years
-4. Travel — one family vacation per year ($3,000-$5,000 budget)
-
-### Lifestyle
-- **Joy spending:** Family dinners out (Friday pizza night tradition), kids' activities (Lily does swimming, Owen will start something soon), annual camping trip
-- **Habit spending they'd cut:** Marcus's daily Tim Hortons ($5/day), multiple streaming services they barely watch, Amazon impulse buys
-- **Debt stress level:** 7/10 (the credit card bothers them a lot)
-- **Risk tolerance:** Moderate — "We don't want to gamble but we know we can't just leave it in savings"
-- **Budget preference:** Flexible — "We'll never stick to something super strict"
-
-## CRA Data (from My Account)
-
-- **Marcus RRSP room:** $22,400
-- **Sarah RRSP room:** $38,600
-- **Marcus TFSA room:** $48,500
-- **Sarah TFSA room:** $53,800
-- **HBP balance:** $0 (didn't use HBP for home purchase)
-- **LLP balance:** $0
-- **Amounts owing to CRA:** $0
-- **Last NOA:** 2025 tax year, filed March 2026
+This profile stores no social insurance numbers, account numbers, card numbers or street address. Statement figures were typed in as totals.

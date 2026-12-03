@@ -117,7 +117,7 @@ Three approaches:
 **3. Contribution-based:** Direct new contributions to the underweight asset class.
 - Example: Stocks are overweight → direct next RRSP contribution entirely to bonds.
 - Pros: No selling required (avoids triggering capital gains in non-registered).
-- **This is the most tax-efficient method.** Use it whenever possible.
+- This can reduce the need to realize taxable gains. Compare the effect of fees and the time required to return to target.
 
 ### Tax-Efficient Rebalancing Order
 1. **First:** Rebalance within registered accounts (RRSP, TFSA) — no tax consequences.
@@ -126,10 +126,7 @@ Three approaches:
    If selling, sell losers first (harvest the tax loss — see Section 4).
 
 ### How Often Is Enough?
-Academic research shows **annual rebalancing** captures most of the benefit. More frequent
-rebalancing (monthly, quarterly) adds trading costs and complexity with minimal improvement.
-
-(Source: FP Canada, Vanguard research)
+Choose a schedule or a tolerance band the investor can follow. Record it before the market moves. Include transaction costs, taxes and new contributions in the decision. For example, a household can review once a year and check again after a major change to its goals.
 
 ---
 
@@ -197,7 +194,7 @@ With Canada's **T+1 settlement** (since May 2024), trades settle the next busine
 The superficial loss period is based on **settlement dates**, not trade dates. In practice,
 this means you need to count from the settlement date of your sale.
 
-(Source: canada.ca/superficial-loss, taxtips.ca, Questrade TLH guide)
+(Source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html, taxtips.ca, Questrade TLH guide)
 
 ---
 
@@ -254,7 +251,7 @@ your ACB is lower.
 **Track ROC carefully.** ETF providers publish the tax breakdown of their distributions
 annually (usually by March). Use this to adjust your ACB.
 
-(Source: adjustedcostbase.ca, taxtips.ca/acb)
+(Source: adjustedcostbase.ca, https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/special-rules-other-transactions.html)
 
 ---
 
@@ -358,9 +355,9 @@ tied to one company. If the company struggles, you lose both your job AND your i
 Some employers offer shares at a discount (typically 10-15% below market).
 - The discount is a **taxable employment benefit** (on your T4)
 - Subsequent gain on sale = capital gain
-- Almost always worth participating — the discount is immediate guaranteed return
+- Check vesting, trading windows, tax, concentration and exchange rates. Price changes before an allowed sale can exceed the discount.
 
-(Source: canada.ca/stock-options, nicolawealth.com, taxtips.ca)
+(Source: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/benefits-allowances/security-options.html, nicolawealth.com, taxtips.ca)
 
 ---
 
@@ -403,7 +400,7 @@ report taxes correctly.
 **Strategy:** Hold REITs in registered accounts (RRSP, TFSA) to avoid the complexity. If in
 non-registered, track ACB carefully using the annual tax breakdown.
 
-(Source: taxtips.ca/dividends, canada.ca)
+(Source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12000-taxable-amount-dividends-eligible-other-than-eligible-taxable-canadian-corporations.html, canada.ca)
 
 ---
 
@@ -480,9 +477,7 @@ selling low and the portfolio may never recover. Mitigations:
 "I have $100K to invest. Should I invest it all at once or spread it out?"
 
 ### The Evidence
-Research consistently shows **lump sum investing beats dollar-cost averaging (DCA) about
-2/3 of the time.** (Source: Vanguard 2012 study, updated 2023) This makes sense — markets
-go up more often than they go down, so being invested earlier captures more upside.
+Vanguard found that investing immediately beat staged purchases in about two-thirds of the historical and simulated comparisons it studied. Results depend on the market, asset mix, comparison period and earnings on uninvested cash. A visitor investing money as it arrives each payday has a different choice from someone holding a windfall in cash. [Vanguard research on cost averaging](https://corporate.vanguard.com/content/dam/corp/research/pdf/cost_averaging_invest_now_or_temporarily_hold_your_cash.pdf)
 
 ### When Lump Sum Wins
 - Long time horizon (10+ years)
@@ -573,38 +568,11 @@ not your purchase price.
 | Financial plan | Not included | Basic goals-based | Comprehensive (if good advisor) |
 | Best for | Confident, engaged investors | Busy people who want hands-off | Complex situations, need advice |
 
-### Canadian Platforms (2026 — verify)
+### Compare providers using a written quote
 
-**DIY Discount Brokerages:**
-- Wealthsimple Trade: $0 commissions, no account minimums, RRSP/TFSA/non-reg
-- Questrade: $0 ETF purchases (sell commissions apply), powerful platform
-- National Bank Direct Brokerage: $0 commissions
-- BMO InvestorLine, TD Direct Investing, RBC Direct Investing: traditional bank brokerages
+For a brokerage, check commissions, fund expenses, currency conversion and transfer fees. For a managed account, add the portfolio management fee, underlying fund expenses and applicable tax. For advice, ask how the professional is paid, which services are covered, whether implementation costs extra and which products they can recommend.
 
-**Robo-Advisors:**
-- Wealthsimple Invest: 0.40-0.50% fee + ~0.20% MER, automatic rebalancing, tax-loss harvesting
-  on higher tiers, socially responsible investing option
-- Questwealth: 0.20-0.25% fee + ~0.20% MER, lower cost
-- BMO SmartFolio: 0.40-0.70% fee, bank-backed
-- CI Direct Investing (formerly WealthBar): 0.35-0.60%
-
-**Full-Service (Fee-Only Advisors):**
-- Fee-only planners charge a flat fee ($2,000-$5,000 for a financial plan) or hourly ($200-$400)
-- They do NOT earn commissions on products they recommend
-- **This is what we recommend for complex situations** (investments $500K+, business owners,
-  cross-border, estate planning)
-- Find one: FP Canada (fpcanada.ca), Fee-Only Financial Planners (moneysense.ca directory)
-
-### When to Switch
-- **DIY → Robo:** If you're not rebalancing regularly or find investing stressful
-- **Robo → DIY:** When you're confident enough to manage a simple portfolio and want to
-  save on fees
-- **Full-service → DIY or Robo:** If you're paying 2%+ in fees and your advisor hasn't
-  added that much value. The fee difference on $500K over 20 years = $100K+.
-- **DIY/Robo → Fee-only advisor:** For one-time complex decisions (retirement income planning,
-  business succession, estate planning). Get a plan, then implement yourself.
-
-(Source: Wealthsimple, Questrade, MoneySense, FP Canada)
+Compare the same service and investment balance. A 1% annual fee on a flat $100,000 balance is $1,000 for that year before taxes and other charges. Use each provider's current written schedule and the person's actual balance. Registration, qualifications and compensation are separate checks. [Financial Consumer Agency of Canada guide to choosing an advisor](https://www.canada.ca/en/financial-consumer-agency/services/savings-investments/choose-financial-advisor.html) · [AMF investment fees](https://lautorite.qc.ca/en/general-public/investments/tips-for-better-investments/investment-fees)
 
 ---
 
@@ -612,20 +580,20 @@ not your purchase price.
 
 ### CRA Tax Rules
 - Capital Gains: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains.html
-- Superficial Loss Rule: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/completing-schedule-3/superficial-losses.html
+- Superficial Loss Rule: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html
 - Stock Options: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/benefits-allowances/security-options.html
 - Dividend Tax Credit: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-40425-federal-dividend-tax-credit.html
 - RRIF Minimum Withdrawals: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/payments/chart-prescribed-factors.html
 
 ### Investment Research
 - ACB Tracking: https://www.adjustedcostbase.ca/
-- FP Canada Projection Guidelines: https://www.fpcanada.ca/planners/projection-assumption-guidelines
-- TaxTips.ca Investment Income: https://www.taxtips.ca/personaltax/investing.htm
+- FP Canada Projection Guidelines: https://www.fpcanada.ca/projection-assumption-guidelines
+- CRA investment income: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/investment-income.html
 - Canadian Portfolio Manager Blog: https://www.canadianportfoliomanagerblog.com/
 
 ### US-Canada Tax Treaty
 - Treaty Text: https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997.html
-- US Withholding Tax Guide: https://www.taxtips.ca/personaltax/investing/foreigntaxcredit.htm
+- CRA federal foreign tax credit: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-40500-federal-foreign-tax-credit.html
 
 ### Platform Comparisons
 - Wealthsimple: https://www.wealthsimple.com/

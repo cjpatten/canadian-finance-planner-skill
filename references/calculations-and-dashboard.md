@@ -63,6 +63,7 @@ math — just deliver the results.
   - Higher bracket now than expected in retirement → RRSP first
   - Lower bracket now → TFSA first
   - Close or uncertain → split or prioritize TFSA for flexibility
+  - Use the marginal rate after deductions that already lower taxable income (child care expenses, pension contributions, union dues), and compare spouses: a deduction is worth more to the higher-rate spouse, which may favour a spousal RRSP funded by that spouse
 - If self-employed: flag quarterly installments, HST, business deductions
 - If receiving CCB: model RRSP contribution impact on increasing CCB (lowers net income)
 - If receiving GIS: flag clawback implications
@@ -83,6 +84,7 @@ math — just deliver the results.
 ### 1.4 Emergency Fund
 - Essential monthly expenses = housing + food + utilities + insurance + min debt + transport
 - Target: 3 months (stable dual income) to 12 months (self-employed/variable/single)
+- A smaller first milestone (for example 1 or 2 months) is fine while high-interest debt is repaid, but label it a starter floor and keep the full target in the plan
 - Current coverage in months
 - Monthly contribution plan and timeline to target
 - Where to keep it: HISA or TFSA (if room available and not used for investing)
@@ -128,8 +130,12 @@ Per child:
 - Long-term projection
 
 ### 1.9 Net Worth Snapshot & Projection
-- Current: assets minus liabilities
-- Also show excluding primary residence (more conservative)
+- Record the home at market value as an asset and the mortgage once as a liability. Never put
+  "home equity" in the asset list and subtract the mortgage again.
+- Current: total assets minus total liabilities
+- Also show net worth excluding the home and the mortgage (more conservative), and check that
+  it plus home equity (value minus mortgage) equals net worth
+- Build the projection from the same month-by-month balances as the debt and savings plan
 - Project at 1, 5, 10, 20 years
 - Milestone markers ($100K, $500K, $1M)
 
@@ -161,15 +167,22 @@ writing any output files:
    the component numbers. If it doesn't match your earlier calculation, find the error.
 2. **Savings rate:** Surplus / Net income. Must match what you put in the budget file.
 3. **Net worth:** Sum every asset line item - Sum every liability line item. Recalculate from
-   scratch, don't carry forward a running total.
-4. **Debt payoff:** For each debt, verify: monthly interest = balance × (annual rate / 12).
+   scratch, don't carry forward a running total. The home is an asset at market value; the
+   mortgage is a liability once (see 1.9).
+3a. **Allocation:** in every month, the money assigned to goals (extra debt payments, savings,
+   insurance, RESP, investing) must not exceed that month's free cash plus named one-time money.
+   A spending cut funds one thing only. Milestone dates come from the month the projected
+   balance reaches zero or the target, not from estimates.
+3b. **Benefits:** CCB and CGEB amounts come from the benefit period's figures and the
+   prior-year adjusted family net income (or the CRA notice), shown with that basis.
+4. **Debt payoff:** Use each contract’s compounding and payment frequency. For a nominal annual mortgage rate j compounded twice yearly with monthly payments, the monthly rate is (1+j/2)^(1/6)-1. Use APR/12 only when it matches the contract or clearly label the approximation.
    Minimum payment should exceed monthly interest (if not, flag as mathematically unpayable).
    Payoff timeline should use the EXTRA payment amount from the plan, not just minimums.
 5. **Tax rates:** Verify marginal rate matches the bracket for their income and province.
 6. **Retirement projection:** Total retirement income at target age should equal sum of all
    projected income sources. Verify CPP amounts are within the current maximum range.
 7. **RESP projection:** Verify CESG calculated = 20% of contributions (max $500/child/year,
-   $7,200 lifetime). Check that growth rate matches FP Canada assumptions.
+   $7,200 lifetime). State the growth rate used and label it as an assumption, not a forecast.
 
 **Cross-Reference Checks:**
 8. **Expense categories in budget must sum to total expenses.** Add them up again.
@@ -220,8 +233,11 @@ writing any output files:
 Generate `4-my-dashboard.html` as a single self-contained HTML file.
 
 ### Technical Requirements
-- Chart.js 4.x loaded from CDN: `https://cdn.jsdelivr.net/npm/chart.js@4.5.1`
-- All data embedded as JavaScript variables (no external fetches)
+- Works offline as one file: no scripts, fonts, styles or images loaded from the internet.
+  Draw charts as inline SVG (simplest), or embed a chart library's full source in the file.
+- Put a plain data table under every chart (in a `<details>` element) so the numbers are
+  readable without the chart, when printed and by screen readers.
+- All data embedded in the file (no external fetches)
 - Responsive design (CSS Grid/Flexbox), works on desktop and mobile
 - Professional colour scheme: clean whites/grays, blue accent, green/yellow/red for status
 - Print-friendly CSS
@@ -230,7 +246,7 @@ Generate `4-my-dashboard.html` as a single self-contained HTML file.
 ### Header
 - Title: "[Name]'s Financial Plan"
 - Subtitle: date, province, family size
-- File navigation: show companion file names (1-my-profile.md, 2-my-budget.md, 3-my-plan.md) with brief descriptions. Use div elements with file names displayed (not hyperlinks, as they won't resolve in sandboxed browsers). Include a note: "These files are saved in your selected folder."
+- File navigation: show companion file names (1-my-profile.md, 2-my-budget.md, 3-my-plan.md) with brief descriptions. Use div elements with file names displayed (not hyperlinks, as they won't resolve in sandboxed browsers). Add a note that says where the files are saved for this host (see the host table in SKILL.md); do not claim a local folder when the host has none.
 
 ### Dashboard Sections (16-18 depending on situation)
 
@@ -259,7 +275,7 @@ Bar chart projecting 10 years. Negative bars in red, positive in green. Note ass
 Progress bar with current amount, target, percentage, and estimated completion date.
 
 **9. Retirement Projection:**
-Stacked bar chart by age showing income layers (personal savings, pension, CPP, OAS). Dashed line for target income. Include tab buttons to switch between scenarios (e.g., retire at 60 vs 62).
+Stacked bar chart by age showing income layers (personal savings, pension, CPP, OAS). Dashed line for target income. For scenarios (e.g., retire at 60 vs 62), show one small chart or table per scenario; do not rely on tab buttons or other interactive controls.
 
 **10. RESP Tracker (if kids):**
 Per-child card with progress bar, current balance, projected balance at 18, CESG status.
@@ -287,22 +303,8 @@ verify current rates via web search.
 - **Chart type:** Line chart, multiple datasets
 - **X-axis:** Years (1 to 30, or until retirement age)
 - **Y-axis:** Portfolio value ($)
-- **Lines:**
-  - Big 5 Savings Account (0.75%) — grey, dashed
-  - Online HISA (2.75%) — light blue, dashed
-  - GIC Ladder (3.50%) — blue, dashed
-  - Balanced ETF — VBAL/XBAL (6.5%) — green, solid
-  - Growth ETF — VGRO/XGRO (8.5%) — orange, solid
-  - All-Equity ETF — VEQT/XEQT (10.5%) — red, solid
-- **Formula:** FV = PMT × [((1 + r/12)^(n×12) - 1) / (r/12)]
-- **Highlight** the line matching the user's risk profile with a thicker stroke
-- **Annotation:** Show the dollar difference between Big 5 savings and the recommended ETF
-  at the user's time horizon (e.g., "Investing instead of saving = ~$209K more over 25 years")
-- **Below chart:** Brief educational note about all-in-one ETFs — one purchase, instant
-  diversification, ~0.20% MER, Morningstar rated. Link to the plan file for full details.
-- **Disclaimer:** "ETF returns shown are long-term historical averages. Actual returns vary
-  year to year. Past performance does not guarantee future results."
-- Include only if the plan has a monthly investment allocation > $0
+- Use a verified savings rate, a fixed-term GIC quote and a diversified portfolio scenario with dated assumptions. Label renewal and reinvestment assumptions. Show a downside case as well as the base case.
+- Use the formula, deposit timing, zero-return check and disclosures in the investment guide's growth comparison section. Include a plain table and the total contributed. Show this section when the plan has investable cash.
 
 **17. Key Insights:**
 Styled cards: biggest strength (green), biggest risk (red), #1 trajectory changer (blue), free money being missed (yellow), goal assessment (green).
@@ -334,13 +336,12 @@ Disclaimer, creation date, review recommendation.
 --text-secondary: #6b7280
 ```
 
-### Chart.js Tips
-- Use `tension: 0.3` for smooth lines
-- Use `pointRadius: 0` for clean line charts (show data on hover)
-- Use `borderRadius: 6` for rounded bars
-- Use `stack: 'income'` for stacked retirement bars
-- Format tooltips with dollar amounts: `callback: ctx => '$' + ctx.raw.toLocaleString()`
-- For scenario switching (retirement tabs): destroy and rebuild chart on tab click
+### Chart tips
+- Inline SVG: a `<polyline>` per series for line charts and `<rect>` per bar is enough; label
+  axes with dollar amounts and include a legend.
+- Every chart value must come from the same data as the plan tables (see Numbers Integrity).
+- For scenario views (for example retirement ages), show one small table per scenario rather
+  than relying on interactive tabs.
 
 ### Responsive
 - KPI cards: `grid-template-columns: repeat(auto-fit, minmax(180px, 1fr))`

@@ -1,0 +1,13 @@
+{
+  "name": "financial-planner",
+  "version": "3.1.0",
+  "description": "Personal finance planning for Canadian residents: guided interview, budget, phased plan, offline dashboard, shareable PDF and spreadsheet, and monthly check-ins. Education and planning support, not licensed advice.",
+  "author": {
+    "name": "cjpatten"
+  },
+  "homepage": "https://github.com/cjpatten/canadian-finance-planner-skill",
+  "repository": "https://github.com/cjpatten/canadian-finance-planner-skill",
+  "license": "MIT",
+  "keywords": ["canada", "personal-finance", "budget", "rrsp", "tfsa", "resp"],
+  "skills": ["./"]
+}

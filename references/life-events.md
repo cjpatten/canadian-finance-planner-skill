@@ -64,7 +64,7 @@ Full source URLs are in Section 11 at the bottom of this file.
 - **Canada Learning Bond (CLB):** $500 initial + $100/year for low-income families (no
   contribution required). Must open a RESP to receive it.
 - **EI Maternity:** 15 weeks at 55% of insurable earnings (max ~$729/week in 2026 — verify).
-  Birth mothers only. 1-week waiting period. (Source: canada.ca/ei-maternity-parental)
+  Birth mothers only. For new EI claims starting March 30, 2025 through October 9, 2027, the usual waiting period is waived. [Service Canada temporary EI measures](https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html).
 - **EI Parental:** Standard: 35 weeks at 55% (max ~$729/week). Extended: 61 weeks at 33%
   (max ~$437/week). Can be shared between parents. In Quebec, use QPIP instead (higher rates).
 - **Child Care Expense Deduction:** Must be claimed by the lower-income spouse. Max $8,000/year
@@ -213,9 +213,7 @@ Full source URLs are in Section 11 at the bottom of this file.
   order or written separation agreement WITHOUT triggering tax. Use Form T2220.
 - **Pension division:** Workplace pensions can be divided via a Domestic Relations Order (DRO)
   or equivalent. DB pensions are valued actuarially. DC pensions divided by balance.
-- **TFSA division:** Unlike RRSPs, TFSA transfers between spouses on separation are NOT
-  automatic. The holder must withdraw (regains room next year), and the other spouse contributes
-  to their own TFSA (must have room). Plan this carefully.
+- **TFSA division:** When the parties are living separate and apart, the receiving institution can arrange a direct transfer under a court order or written separation agreement. A qualifying transfer uses neither person's contribution room and creates no withdrawal room the following year. A withdrawal followed by a personal contribution has different consequences. [CRA transfer rules](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/transfer.html).
 - **RESP:** Can change the subscriber. CESG stays with the child regardless of which parent
   is subscriber. Both parents can contribute.
 - **Principal residence exemption:** If one spouse keeps the home, the exemption continues.
@@ -262,7 +260,7 @@ Full source URLs are in Section 11 at the bottom of this file.
 - [ ] DO NOT sign a severance package immediately — you typically have time to review.
   Get legal advice if the package seems low (rule of thumb: ~1 month per year of service,
   but varies widely based on age, position, and employment law)
-- [ ] Apply for EI within 4 weeks of your last day — there's a waiting period, so apply early
+- [ ] Apply for EI promptly after your last day of work. Check temporary waiting-period and separation-payment rules for the claim start date. [Service Canada temporary measures](https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html).
 - [ ] Review your employer benefits — most extended health/dental ends on your last day or
   end of the month. You usually have 30-60 days to convert to a personal policy (conversion
   privilege). This is important if you have health conditions.
@@ -382,7 +380,7 @@ Full source URLs are in Section 11 at the bottom of this file.
 - **RRSP room warning:** RRSP contribution room is based on prior year's earned income.
   During leave, your earned income may be $0 or very low. This means you'll have little or
   no new RRSP room for the following tax year. Front-load contributions before leave.
-- TFSA room is unaffected by income — it accumulates every January 1 regardless.
+- TFSA room depends on age, Canadian tax residency, contributions and prior-year withdrawals. Earned income is not a condition.
 - If one parent stays on leave for the full year, family net income may be lower, potentially
   increasing CCB and the Canada Groceries and Essentials Benefit (CGEB, which replaced the
   GST/HST credit in July 2026).
@@ -445,14 +443,8 @@ Full source URLs are in Section 11 at the bottom of this file.
 - [ ] Review insurance: you may need to increase your own life insurance now
 
 ### Canadian Programs & Benefits
-- **CPP Death Benefit:** One-time $2,500 payment to the estate (or eligible applicant).
-  Apply within 60 days for priority processing. (Source: canada.ca/cpp-death-benefit)
-- **CPP Survivor's Pension:** Monthly payment based on deceased's CPP contributions.
-  - Under 65: up to ~$804/month (2026 — verify). Flat-rate portion + 37.5% of contributor's pension.
-  - Over 65: up to ~$905/month (2026 — verify). 60% of contributor's pension.
-  - Combined with your own CPP, capped at the maximum retirement pension.
-- **CPP Children's Benefits:** ~$294/month (2026 — verify) per dependent child under 18
-  (or 18-25 if in full-time school).
+- **CPP death and survivor benefits:** Apply promptly. Check entitlement to the base death benefit and the additional amount where the contributor died before receiving a CPP retirement or disability pension and left no eligible survivor. Estimate ongoing survivor income from the recipient's circumstances. Service Canada calculates combined retirement and survivor payments separately.
+- **Children of eligible CPP contributors:** For 2026, $307.81 monthly for a child under 18 or an eligible full-time student under 25, and $153.91 for an eligible part-time student aged 18 to 24. [Service Canada children's benefit](https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-childrens-benefit.html) and [CPP benefit amounts](https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html).
 - **OAS/GIS:** No OAS survivor benefit per se, but as a single person your GIS eligibility
   changes (income threshold and amount differ for singles vs couples).
 - **Provincial programs:** Some provinces have survivor benefits, bereavement leave (3-5 days
@@ -540,7 +532,7 @@ Full source URLs are in Section 11 at the bottom of this file.
 - **Canada Caregiver Credit:** Non-refundable tax credit of $8,773 (2026 — verify) for
   supporting an infirm dependent 18+. Reduced when dependent's income exceeds $20,601
   (2026 — verify). Claimed on your tax return, not your parent's.
-  (Source: canada.ca/canada-caregiver-amount)
+  (Source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/canada-caregiver-amount.html)
 - **Medical Expense Tax Credit:** You can claim medical expenses you paid for a dependant parent.
   There is **no hard income ceiling** on the dependant — the claimable expenses are simply reduced
   by 3% of the **dependant's** net income (not your own). (Don't confuse this with the Canada
@@ -631,14 +623,13 @@ Full source URLs are in Section 11 at the bottom of this file.
   - Inherited TFSA: FMV at death is tax-free. Any growth AFTER death is taxable to you.
   - Inherited property: Your cost base is the FMV at the date of death. Future gains above
     that are yours to claim.
-- **TFSA Successor Holder:** If your deceased spouse named you as successor holder, the TFSA
-  transfers to you seamlessly with no tax consequences and no room impact.
+- **TFSA Successor Holder:** Check whether provincial law recognizes the designation and whether the spouse meets the conditions. Quebec does not recognize the successor-holder designation. [CRA successor-holder rules](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/death-of-holder/successor-holder.html).
 
 ### Tax Implications & Deadlines
 - **Cash inheritance:** Not taxable. But income earned ON the inheritance (interest, dividends,
   capital gains) is taxable going forward.
 - **Inherited RRSP/RRIF (not spouse):** Fully taxable to the estate on the final return.
-  If you're a financially dependent child/grandchild, it can be rolled to your RRSP or RDSP.
+  Certain tax-deferred transfers are available to a child or grandchild who was financially dependent because of an impairment. Check the recipient, destination, transfer deadline and documentation. [CRA transfer rules at death](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/transferring/amounts-paid-rrsp-rrif-upon-death-annuitant.html).
 - **Inherited property:** Cost base = FMV at date of death. If you sell later for more, you
   pay capital gains on the increase. If you move in and make it your principal residence,
   future gains may be exempt.
@@ -651,7 +642,7 @@ Full source URLs are in Section 11 at the bottom of this file.
 ### Impact on Existing Plan
 - **Budget:** Windfall should NOT inflate lifestyle spending. Direct it to the priority list
   (debt → emergency fund → registered accounts → investing).
-- **Registered accounts:** Check TFSA room ($7,000/year accumulation since age 18 or 2009).
+- **Registered accounts:** Calculate available TFSA room using the limit for each eligible year of Canadian residency since age 18, starting in 2009. Reconcile all accounts and transactions. [CRA room calculation](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/calculate-room.html).
   Check RRSP room. Don't over-contribute.
 - **Insurance:** If the windfall eliminates debt, your life insurance need may decrease.
 - **Projections:** Recalculate retirement projection with the additional assets. A $200K
@@ -693,10 +684,9 @@ Full source URLs are in Section 11 at the bottom of this file.
 - [ ] Research the new province's tax rates — the differences are substantial:
   - Alberta: multi-bracket, no longer a flat 10% (new 8% bottom bracket — see references/current-figures.md)
   - Ontario: 5.05% to 13.16%
-  - Quebec: 14% to 25.75% (highest, but includes QPP, QPIP, and many public services)
+  - Quebec: 14% to 25.75% (QPP and QPIP payroll contributions are separate from income tax)
   - BC: 5.60% to 20.5% (lowest bracket increased from 5.06% for 2026 — see references/current-figures.md)
-- [ ] Start the health card transfer process — most provinces have a 3-month waiting period.
-  Keep your old province's health card active during the transition.
+- [ ] Ask both provincial plans to confirm end and start dates for health coverage, then apply for the new card.
 
 ### Short-Term Actions (This Month / This Quarter)
 - [ ] Apply for the new province's health card immediately upon arrival
@@ -711,9 +701,7 @@ Full source URLs are in Section 11 at the bottom of this file.
 - [ ] Notify your employer — payroll tax withholdings will change
 
 ### Canadian Programs & Benefits
-- **Health card:** Apply in new province immediately. 3-month wait in most provinces (covered
-  by old province during transition). Quebec (RAMQ) also imposes an up-to-3-month waiting period
-  when arriving from another province; your former province covers the gap during that wait.
+- **Health card:** Confirm the effective date with the destination and prior plan. Eligible applicants in Ontario have no waiting period. Quebec eligibility and transition rules depend on the move. [Ontario OHIP](https://www.ontario.ca/page/apply-ohip-and-get-health-card) and [Quebec RAMQ](https://www.ramq.gouv.qc.ca/en/citizens/health-insurance/registration-information).
 - **CCB:** Continues unchanged — federal program, not provincial.
 - **Provincial benefits transition:**
   - Ontario Trillium Benefit → BC Family Benefit (or equivalent provincial credit)
@@ -795,7 +783,7 @@ Full source URLs are in Section 11 at the bottom of this file.
   contributions (like RRSP) + tax-free withdrawals for a qualifying home (like TFSA).
   Unused room carries forward (max 1 year, so max $16,000 in one year). There is NO minimum
   holding period before a qualifying withdrawal. Account must be closed within 15 years or age 71.
-  (Source: canada.ca/first-home-savings-account)
+  (Source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html)
 - **Home Buyers' Plan (HBP):** Withdraw up to $60,000 from your RRSP tax-free for a first home.
   Must repay 1/15th per year starting the second year after withdrawal. If you don't repay,
   the missed amount is added to your taxable income. (Source: canada.ca/home-buyers-plan)
@@ -809,19 +797,20 @@ Full source URLs are in Section 11 at the bottom of this file.
 - **First-Time Home Buyers' GST Rebate (Bill C-4, 2026):** For a NEW home bought by a first-time
   buyer, a 100% rebate of the GST (up to $50,000 back) on homes valued up to $1,000,000, phasing
   out between $1,000,000 and $1,500,000 (zero above $1.5M). Applies to agreements of purchase and
-  sale entered into on or after May 27, 2025. See references/current-figures.md.
+  sale entered into on or after March 20, 2025 and before 2031. See references/current-figures.md.
 - **CMHC Mortgage Insurance:** Required if down payment < 20%. Premiums:
   - 5-9.99% down: 4.00% of mortgage amount
   - 10-14.99% down: 3.10%
   - 15-19.99% down: 2.80%
   - Add 0.20% if amortization is 26-30 years (first-time buyers/new builds eligible)
   Premium is added to the mortgage and amortized with your payments.
-  (Source: cmhc-schl.gc.ca/mortgage-loan-insurance-cost)
+  (Source: https://www.cmhc-schl.gc.ca/professionals/project-funding-and-mortgage-financing/mortgage-loan-insurance/mortgage-loan-insurance-homeownership-programs/premium-information-for-homeowner-and-small-rental-loans)
 - **Land Transfer Tax:** Varies by province. First-time buyer rebates available in some:
   - Ontario: up to $4,000 rebate for first-time buyers
   - Toronto: additional municipal LTT (up to $4,475 rebate for first-time buyers)
-  - BC: first-time-buyer Property Transfer Tax exemption — full exemption on homes up to $835,000
-    FMV, partial exemption up to $860,000 (see references/current-figures.md)
+  - BC: first-time-buyer Property Transfer Tax exemption — when fair market value is $835,000 or
+    less, no tax on the first $500,000 (saves up to $8,000); partial exemption up to $860,000
+    (see references/current-figures.md)
 
 ### Tax Implications & Deadlines
 - FHSA contributions are tax-deductible (like RRSP). Can carry forward unused deductions.
@@ -878,7 +867,7 @@ change annually.
 - CCB: https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview.html
 - FHSA: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html
 - HBP: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan.html
-- CESG: https://www.canada.ca/en/services/benefits/education/education-savings/cesg.html
+- CESG: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/canada-education-savings-programs-cesp/canada-education-savings-grant-cesg.html
 - Canada Caregiver Credit: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/canada-caregiver-amount.html
 - GIS: https://www.canada.ca/en/services/benefits/publicpensions/cpp/old-age-security/guaranteed-income-supplement.html
 - CMHC Insurance: https://www.cmhc-schl.gc.ca/consumers/home-buying/mortgage-loan-insurance-for-consumers
@@ -889,4 +878,4 @@ change annually.
 - BC Property Transfer Tax: https://www2.gov.bc.ca/gov/content/taxes/property-taxes/property-transfer-tax
 - Quebec Parental Insurance Plan (QPIP): https://www.rqap.gouv.qc.ca/en
 - Provincial tax rates comparison: https://www.taxtips.ca/taxrates/taxcomparison.htm
-- Provincial probate fees: https://www.taxtips.ca/estateplanning/probate-fees-by-province.htm
+- Ontario probate tax example (check the applicable province): https://www.ontario.ca/page/estate-administration-tax

@@ -14,10 +14,10 @@
 ### Mark — Financial Services
 - Employer: Manulife — senior underwriter (permanent full-time)
 - Gross salary: $115,000/year
-- Net take-home: $6,200/month (after tax, pension, child support deduction)
+- Net take-home: $6,200/month (after tax, CPP, EI, pension and his payroll group RRSP deduction; child support is paid separately, below)
 - Employer benefits: family coverage (extended to Jennifer + all kids), life 3x salary ($345K), STD/LTD, DB pension (Manulife plan)
   - Pension: 6% employee + 6% employer, ~20 years of service, estimated pension at 65: ~$42,000/year
-- Group RRSP: contributing $400/month (no additional employer match beyond pension)
+- Group RRSP: contributing $400/month by payroll deduction (no additional employer match beyond pension)
 
 ### Jennifer — Recently Returned to Work
 - Employer: elementary school — educational assistant (permanent, CUPE)
@@ -28,13 +28,13 @@
 - No group RRSP
 
 ### Other Income
-- CCB: ~$550/month (for Olivia only — Mark's ex claims CCB for Ethan/Chloe during her custody weeks)
+- CCB: ~$140/month (July 2026 notice, 2025 adjusted family net income ~$147K; for Olivia only — Mark's ex claims CCB for Ethan/Chloe during her custody weeks)
 - Mark's CCB for Ethan/Chloe: ~$0 (ex-wife claims; they split based on custody arrangement but ex claims both)
 - No rental, investment, or side income
 
 ## Monthly Expenses
-### Fixed ($7,400)
-- Mortgage: $3,400 (4.29% variable, 25-year amort — Mark only on title)
+### Fixed ($7,980)
+- Mortgage: $3,400 (4.29% variable, about 22 years of amortization left at this payment — Mark only on title)
 - Property tax: $520
 - Home insurance: $195
 - Mark's child support: $1,200 (to ex-wife)
@@ -46,7 +46,10 @@
 - Streaming: $50 (Netflix, Disney+)
 - Olivia's dance: $120
 - Ethan's tutoring (math): $200
-- Mark's group RRSP: $400
+- Mark's group RRSP: $400 [not in total] (payroll deduction, already out of his take-home pay)
+- Mark's HELOC (interest only): $260
+- Jennifer's student loan: $120
+- RESP Ethan and Chloe: $200 ($100 each)
 - Gym (Jennifer): $45
 - Security system: $55
 
@@ -63,7 +66,7 @@
 - Gifts: $100
 - Misc: $100
 
-### Annual/Irregular (monthly average: $650)
+### Annual/Irregular (monthly average: $675)
 - Family vacation: $4,000
 - Christmas (3 kids + extended family): $2,000
 - Home maintenance: $1,500

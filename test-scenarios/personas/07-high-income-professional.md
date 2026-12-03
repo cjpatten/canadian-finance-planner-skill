@@ -25,8 +25,8 @@
 - Interest: ~$2,000/year
 
 ## Monthly Expenses
-### Fixed ($6,800)
-- Mortgage (condo): $3,200 (3.49% fixed, 25-year amort, renews 2029)
+### Fixed ($7,535)
+- Mortgage (condo): $3,200 (3.49% fixed, about 24 years of amortization left at this payment, renews 2029)
 - Condo fees: $780
 - Property tax: $420
 - Auto (2024 BMW X5 lease): $950 (personal, not through corp)
@@ -50,7 +50,7 @@
 - Uber: $150
 - Misc: $100
 
-### Annual/Irregular (monthly average: $1,200)
+### Annual/Irregular (monthly average: $1,208)
 - International vacation (2 per year): $8,000
 - Medical conferences (2 per year): $3,000 (partially through corp)
 - Christmas/Diwali gifts: $2,000
@@ -79,9 +79,9 @@ No credit card debt, no student loans (parents paid for medical school), no LOC 
 - Corporate bank account: $180,000
 - Corporate GICs: $420,000 (various terms, 3.5-4.2%)
 - Corporate balanced fund: $230,000 (MER 1.9%)
-- **Total corporate investments: $830,000**
+- **Total corporate assets: $830,000** (cash plus investments; corporate liabilities and tax on future withdrawals not listed)
 
-### Total Net Worth (personal + corporate): ~$2.0M
+### Total Net Worth: personal ~$902K + corporate assets $830K = ~$1.73M (corporate amount before tax on any distribution)
 
 ## Insurance & Protection
 - CMPA: medical malpractice covered

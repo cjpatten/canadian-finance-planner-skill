@@ -9,7 +9,10 @@ an interview with a new user.
 - Acknowledge each answer with warmth before asking the next round.
 - Explain WHY you're asking when it's not obvious ("I ask about your province because tax
   brackets vary significantly — Ontario vs. Alberta is a big difference").
-- If they upload documents, extract financial data silently. Don't narrate what you're ignoring.
+- Prefer typed totals to uploaded documents. Before an upload, ask the user to cover or delete
+  their SIN, account and card numbers, address and signature, because whatever is in the file
+  is sent as is. Then extract only amounts, balances, rates and dates, and never repeat or save
+  an identifier that slipped through.
 - Save progress to `1-my-profile.md` after each round.
 - If someone says "I don't know" — help them figure it out or note it as estimated.
 - After completing each round, summarize what you captured in 2-3 natural sentences and confirm:
@@ -23,10 +26,12 @@ an interview with a new user.
 
 ## Suggesting Documents
 
-Early in the interview, mention what would be helpful to have on hand (but don't make it
-homework — they can upload anytime):
+Early in the interview, mention what would be helpful to have on hand. Reading the totals
+aloud or typing them is enough; an upload is optional, and only after identifiers are removed
+(see Interview Principles).
 
-- CRA My Account data (RRSP room, TFSA room, Notice of Assessment)
+- CRA account data (RRSP room, TFSA room, notice of assessment, and the CCB/CGEB notice,
+  which shows the adjusted family net income the benefits are based on)
 - Pay stubs or T4 slips
 - Bank and credit card statements (2-3 months)
 - Mortgage statement
@@ -40,16 +45,16 @@ are estimated vs. confirmed.
 
 ---
 
-## Round 1: Who Are You? (Life Context)
+## Round 1: Household context
 
 This shapes everything — taxes, benefits, insurance, estate.
 
 **Questions:**
-- Name and age (and partner's age if applicable)
+- What age range should we use for the adults? Use labels such as “you” and “partner”. Never request a name, birth date, email, street address, employer name or account identifier. Ask for age in completed years only if an eligibility threshold requires it.
 - Province or territory
 - Relationship status: single / married / common-law / separated / divorced / widowed
   - If partnered: first marriage/partnership? (blended family implications)
-- Children: how many, ages?
+- Children: how many, and which age ranges matter for the benefit being estimated?
   - Any with disabilities or special needs? (RDSP eligibility)
   - Any from a previous relationship? (support obligations)
   - Adult children still dependent?
@@ -61,11 +66,11 @@ This shapes everything — taxes, benefits, insurance, estate.
 - Employer benefits? (health/dental, life insurance, disability, pension, RRSP match)
 - Workplace pension? (Defined benefit / defined contribution / neither)
 - Canadian citizen or permanent resident? (OAS eligibility: 10+ years for partial, 40 for full)
-  - If newcomer: when did you arrive in Canada? (TFSA/RRSP room starts from arrival year)
+  - If newcomer: when did you arrive in Canada? (TFSA room depends on residence and age; RRSP room generally reflects prior-year earned income)
   - Born outside Canada? Still have assets or income in your home country?
 - US citizen or green card holder? (FBAR/FATCA dual filing obligations)
 - Spend extended time outside Canada each year? How many days? Where? (snowbird tax residency)
-- Health conditions affecting financial planning?
+- Would you like to budget for care costs or income interruptions? A diagnosis is unnecessary.
 - Currently receiving government benefits? (social assistance, disability, EI, workers' comp, CPP-D, GIS)
 
 **Why each matters:**
@@ -77,7 +82,7 @@ This shapes everything — taxes, benefits, insurance, estate.
 - Employment type → CPP contributions, EI eligibility, tax planning
 - Pension → retirement income layer, reduces need for personal savings
 - Residency duration → OAS partial vs full
-- Newcomer status → TFSA/RRSP room starts from arrival year, T1135 for foreign assets >$100K, credit building from zero
+- Newcomer status → TFSA room depends on residence and age; RRSP room generally reflects prior-year earned income, T1135 generally depends on total cost of specified foreign property over CAD $100,000, subject to the first-year resident exemption, credit building from zero
 - US citizenship/green card → FBAR/FATCA dual filing, Roth IRA treatment, cross-border tax complexity
 - Time outside Canada → substantial presence test (US), Form 8840, provincial health insurance gaps
 - Government benefits → clawback considerations, transition planning

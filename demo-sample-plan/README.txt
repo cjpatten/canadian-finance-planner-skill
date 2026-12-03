@@ -1,26 +1,31 @@
-Marcus & Sarah Chen — Financial Plan Files
-============================================
-Created: March 14, 2026
+Marcus and Sarah Chen: financial plan files (FICTIONAL EXAMPLE)
+================================================================
+Prepared: November 2, 2026   Balances as of: October 31, 2026
 
-What's in this folder:
+This is a made-up household used to show what the planner produces.
+Government figures in these files are labelled with the period they
+apply to. Do not copy them into a real plan without checking them.
 
-  1-my-profile.md      Your complete financial snapshot (income, debts, assets, goals)
-  2-my-budget.md       Detailed monthly budget with spending insights
-  3-my-plan.md         Your phased action plan with projections and timelines
-  4-my-dashboard.html  Interactive dashboard with charts — open in Chrome, Safari, or Firefox
+What is in this folder
 
-  shareable/           Polished versions ready to email, print, or share:
-    My-Financial-Profile.pdf   Your profile as a clean PDF
-    My-Budget.pdf              Your budget as a clean PDF
-    My-Plan.pdf                Your action plan as a clean PDF
-    My-Budget.xlsx             Your budget as an editable Excel spreadsheet
+  1-my-profile.md       Income, debts, assets, insurance and goals
+  2-my-budget.md        Monthly budget and agreed changes
+  3-my-plan.md          Phased plan with projected dates
+  4-my-dashboard.html   Charts and tables; opens in any browser, works offline
 
-  check-ins/           Monthly snapshots tracking your progress over time:
-    2026-04.md         Example: first monthly check-in (April 2026)
+  shareable/            Copies to share with a partner, accountant or advisor
+    My-Financial-Profile.pdf
+    My-Budget.pdf
+    My-Plan.pdf
+    My-Budget.xlsx      Editable spreadsheet; totals recalculate when you
+                        change a number
 
-The .md files are your working files — Claude reads these to pick up where you left off.
-The shareable/ folder has presentation-ready versions for your spouse, accountant, or advisor.
-The check-ins/ folder builds up over time as you do monthly reviews with Claude.
+  check-ins/
+    2026-11.md          First monthly check-in
 
-Your plan saves automatically. Close Claude and come back anytime — just say
-"let's do a check-in" and Claude picks up where you left off.
+The .md files are the working files Claude reads to pick up where you
+left off. Every file in this folder is generated from the same numbers,
+so the totals match across formats.
+
+The files hold no SIN, account numbers or street address. Keep them in
+a private folder all the same.

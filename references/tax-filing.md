@@ -71,7 +71,7 @@ rate — see references/current-figures.md).
 - **Strategy:** If your income was higher last year, deduct against last year. If higher this
   year, deduct against this year. You choose on your return.
 
-(Source: canada.ca/important-dates)
+(Source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/important-dates-individuals.html)
 
 ---
 
@@ -206,10 +206,12 @@ window for most situations — verify).
 
 ### Non-Refundable Credits (Reduce Tax Owing)
 These reduce your tax dollar-for-dollar at the lowest federal rate. **The lowest federal
-rate is now 14% (2026).** For the 2025 return only, the Budget 2025 Top-Up Tax Credit
-(line 34990) preserves the value of most non-refundable credits at ~15%; it does NOT apply
-to 2026 or later returns. Use the current rate and dollar amounts in
-references/current-figures.md.
+rate is now 14% (2026).** The top-up tax credit (line 34990, Income Tax Act s. 118(11))
+applies to the 2025 to 2030 tax years. It is a formula, not blanket protection: it keeps 15%
+only on non-refundable credit amounts above the first bracket threshold, and only when taxable
+income also exceeds that threshold, so most filers get nothing from it. Use the rates, threshold
+and details in references/current-figures.md.
+[Source: https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html]
 
 | Credit | Amount/Rate | Who Qualifies | Line |
 |--------|------------|---------------|------|
@@ -273,7 +275,7 @@ People often don't realize these qualify:
   lease cancellation, legal fees on old/new home sale/purchase, utility hookups/disconnects
 - Claimed against income earned at the new location
 
-(Source: canada.ca/deductions-credits, taxtips.ca)
+(Source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses.html, taxtips.ca)
 
 ---
 
@@ -334,7 +336,7 @@ claims between spouses can save thousands.
 | Spousal amount | Higher income | Credit if spouse earns < BPA |
 | Eligible dependent | Either (if separated/single parent) | One parent claims |
 
-(Source: canada.ca, taxtips.ca/couples)
+(Source: canada.ca, https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-32600-amounts-transferred-your-spouse-common-law-partner.html)
 
 ---
 
@@ -374,7 +376,7 @@ claims between spouses can save thousands.
 - For detailed foreign asset reporting, newcomer tax filing, non-resident obligations, and
   FBAR/FATCA (US citizens in Canada), read `references/cross-border.md`.
 
-(Source: canada.ca/investment-income, Schedule 3 guide)
+(Source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/investment-income.html, Schedule 3 guide)
 
 ---
 
@@ -410,7 +412,7 @@ confirming this.
   2022 tax years (a COVID-era measure) and cannot be used for later years. Employees must now
   use the detailed method; self-employed people deduct actual costs on the T2125.
 
-(Source: canada.ca/employment-expenses, T2200 guide)
+(Source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22900-other-employment-expenses.html, T2200 guide)
 
 ---
 
@@ -456,12 +458,12 @@ confirming this.
 - Foreign income earned before arriving is NOT taxable in Canada
 - Claim Foreign Tax Credit for any foreign taxes paid on income also taxable in Canada
 - RRSP room starts accumulating from year of arrival (based on Canadian earned income)
-- TFSA room: $7,000/year from the year you became a resident AND turned 18
+- TFSA room: apply the limit for each year of eligibility based on age and Canadian tax residency. Subtract contributions across all TFSAs and restore qualifying prior-year withdrawals. [CRA room calculation](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/calculate-room.html).
 - File Form T1135 if foreign property > $100K at any point during the year
 - **Apply for all benefits:** CCB, GST/HST credit (now CGEB from July 2026), provincial benefits — must file a return
   to receive them, even if income is zero
 
-(Source: canada.ca/students, T2202 guide)
+(Source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/students.html, T2202 guide)
 
 ---
 
@@ -515,7 +517,7 @@ confirming this.
   - 30% on amounts over $15,000
   - (Quebec: additional provincial withholding)
 
-(Source: canada.ca/seniors, taxtips.ca/seniors)
+[CRA guidance on pension income splitting](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting.html).
 
 ---
 
@@ -578,7 +580,7 @@ confirming this.
 
 **Step 3: Notice of Objection**
 - If you disagree with CRA's (re)assessment, file within **90 days** of the assessment date
-- Use Form T400A or file through My Account
+- Submit a formal dispute through CRA’s online account or use the current written-objection procedure described in [CRA objection rights](https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/p148/p148-resolving-your-dispute-objection-appeal-rights-under-income-tax-act.html)
 - CRA Appeals Division reviews independently of the auditor who made the original assessment
 - Processing: 6-18 months (backlog varies)
 
@@ -600,7 +602,7 @@ VDP allows you to come forward **before CRA contacts you** in exchange for reduc
 - **When to use:** Unreported foreign income, missed cryptocurrency gains, undisclosed bank
   accounts, unfiled returns from past years
 
-(Source: canada.ca/vdp, canada.ca/objections)
+(Source: https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/voluntary-disclosures-program/how-apply-vdp.html, https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/p148/p148-resolving-your-dispute-objection-appeal-rights-under-income-tax-act.html)
 
 ---
 
@@ -644,12 +646,12 @@ These amounts are NOT taxable and do NOT need to be reported on your return:
 
 ### Disputes & Corrections
 - T1 Adjustment Request: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/change-your-return.html
-- Notice of Objection: https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t400a.html
-- Voluntary Disclosure: https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/voluntary-disclosures-program-overview.html
+- Notice of Objection: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/p148/p148-resolving-your-dispute-objection-appeal-rights-under-income-tax-act.html
+- Voluntary Disclosure: https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/voluntary-disclosures-program/how-apply-vdp.html
 
 ### Specific Topics
 - Medical Expenses: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-33099-33199-eligible-medical-expenses-you-claim-on-your-tax-return.html
-- Charitable Donations: https://www.canada.ca/en/revenue-agency/services/charities-giving/charities/policies-guidance/summary-policy-csp-c02-tax-receipts-charitable-organizations.html
+- Charitable Donations: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-34900-donations-gifts/who-claim.html
 - Employment Expenses: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22900-other-employment-expenses.html
 - Investment Income: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains.html
 - Foreign Income (T1135): https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/foreign-income-verification-statement.html

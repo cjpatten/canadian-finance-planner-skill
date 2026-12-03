@@ -168,7 +168,7 @@ Fees are set by federal law and come OUT of your payments, not on top:
 
 ### Eligibility
 - Owe at least $1,000 in unsecured debt
-- Unsecured debts under $250,000 (excluding mortgage). Over $250K → Division I proposal
+- Total debts of $250,000 or less, excluding debts secured by the principal residence. Include other secured debts when testing that threshold. A Licensed Insolvency Trustee can assess alternatives above it. [Office of the Superintendent of Bankruptcy](https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/you-owe-money/you-owe-money-consumer-proposals).
   (different process, still possible).
 - Must be insolvent (unable to pay debts as they come due)
 
@@ -206,8 +206,7 @@ Insolvency Trustee (LIT) can administer it. (Source: canada.ca/OSB)
 ### Process
 1. **Free LIT consultation** — same as consumer proposal, LIT assesses all options.
 2. **LIT files assignment in bankruptcy** with the OSB.
-3. **Stay of proceedings** takes effect immediately — all collections, garnishments, and
-   lawsuits stop.
+3. **Stay of proceedings:** Many unsecured collection actions pause. Confirm whether a particular support, secured or other claim is affected with the trustee.
 4. **Surrender non-exempt assets** to the LIT (see provincial exemptions below).
 5. **Report monthly income and expenses** to LIT for the entire bankruptcy period.
 6. **Complete two mandatory counselling sessions** (first within 60 days, second within 210 days).
@@ -272,43 +271,13 @@ Insolvency Trustee (LIT) can administer it. (Source: canada.ca/OSB)
 ## 6. Collections & Creditor Remedies (Provincial)
 
 ### Limitation Periods by Province
-The statute of limitations is how long a creditor has to SUE you for the debt. After this
-period, they can still contact you, but they can't take you to court. (Source: provincial
-limitation acts, hoyes.com)
+Identify the province, debt type, last payment, any written acknowledgement, court judgment and documents served. Limitation periods, when a claim was discoverable, exceptions and the effect of an acknowledgement vary. A collection letter and a filed claim require different responses. Treat court response and enforcement deadlines as urgent and refer the user to a local legal clinic or lawyer. A limitation period can provide a defence; it does not erase the debt.
 
-| Province | Limitation Period | Notes |
-|----------|------------------|-------|
-| Ontario | 2 years | From last payment or acknowledgment |
-| Alberta | 2 years | Reset by written acknowledgment |
-| British Columbia | 2 years | Basic Limitation Act |
-| Saskatchewan | 2 years | The Limitations Act |
-| Manitoba | 2 years | The Limitations Act (in force Sep 2022) |
-| Quebec | 3 years | Civil Code of Quebec |
-| New Brunswick | 2 years | Limitation of Actions Act |
-| Nova Scotia | 2 years | Limitation of Actions Act |
-| PEI | 6 years | Statute of Limitations |
-| Newfoundland | 6 years | Limitations Act |
+For Ontario, check the basic limitation period in section 4, discovery in section 5, and the conditions for an acknowledgement in section 13. Check the actual statute and exceptions in other provinces. [Ontario Limitations Act](https://www.ontario.ca/laws/statute/02l24).
 
-**Always verify the specific province's limitations act before quoting — these are provincial
-statutes that provinces update periodically (MB/NB/NS all moved to 2 years in recent reforms).
-Name the province's limitations act rather than asserting a period confidently.** (Current
-figures: `references/current-figures.md`.)
+### Wage garnishment
 
-### What Resets the Limitation Clock
-- Making any payment on the debt (even $1)
-- Written acknowledgment of the debt (letter, email, text, even "I'm working on it")
-- A new agreement or promise to pay
-- **Critical:** Courts in Ontario have confirmed that even a casual email acknowledging
-  the debt resets the 2-year clock. Be very careful about what you say to collectors.
-
-### Wage Garnishment Rules
-- Creditors MUST get a court judgment first before garnishing wages (except CRA — see Section 7)
-- Typical garnishment: **typically ~20%, province-specific, usually of net wages** for
-  commercial creditors
-- Child support garnishment: up to **50%** of wages
-- Federal government debts (student loans, EI overpayments): can garnish without court order
-  via "set-off" or Requirements to Pay
-- Some income is exempt from garnishment: Employment Insurance, CPP, OAS, social assistance
+Establish who is collecting, the type of debt, the income source, and whether an enforcement or support order exists. Government collection, maintenance enforcement and ordinary commercial debt can follow different rules. Verify the province's exemption and the specific notice before estimating protected income.
 
 ### Your Rights with Collectors
 - Collectors **cannot** call you at unreasonable hours (before 7 AM or after 9 PM, typically)
@@ -348,7 +317,7 @@ creditor has. (Source: canada.ca/CRA)
 - CRA will ask for your income, expenses, and assets to determine affordable payments.
 - **Interest continues to accrue** on the balance during the arrangement (CRA overdue-tax
   interest rate: current figure in `references/current-figures.md`; it is set quarterly).
-  (Source: canada.ca/understanding-interest)
+  (Source: https://www.canada.ca/en/revenue-agency/services/tax/prescribed-interest-rates/2026-q4.html)
 - CRA generally won't take enforcement action if you have an active payment arrangement and
   are making agreed payments.
 - Set up automatic payments to avoid accidentally missing one.
@@ -383,7 +352,7 @@ CRA has discretion to cancel or waive penalties and interest. Apply using Form R
 ## 8. Student Loan Strategies
 
 ### Repayment Assistance Plan (RAP)
-If you can't afford your federal student loan payments, RAP can help. (Source: canada.ca/student-aid)
+If you can't afford your federal student loan payments, RAP can help. (Source: https://www.canada.ca/en/services/benefits/education/student-aid/grants-loans/repay/assistance/rap.html)
 
 - **Stage 1 (Affordable Payments):** If your income is below the threshold (~$40,000 for a
   single borrower, 2025 — verify), your required payment may be **$0**. Above the threshold,
@@ -408,16 +377,11 @@ If you can't afford your federal student loan payments, RAP can help. (Source: c
   (Credit rate: current figure in `references/current-figures.md`.)
 
 ### The 7-Year Rule for Insolvency
-- Student loans **cannot** be included in a consumer proposal or discharged in bankruptcy
-  **unless** at least 7 years have passed since you were last a full-time or part-time student.
-- After 5 years, you can apply to the court for early discharge on hardship grounds, but this
-  is rarely granted and requires proof of good faith effort to repay and genuine hardship.
-- If you're close to the 7-year mark, it may be worth waiting before filing.
+Federal student loans can survive bankruptcy where fewer than seven years have passed since the borrower ceased to be a student. After five years, a court can grant hardship relief if the legal conditions are met. Ask a Licensed Insolvency Trustee to check the dates and effect of a proposal or bankruptcy on each loan. [Federal guidance on repayment and bankruptcy](https://www.canada.ca/en/services/benefits/education/student-aid/grants-loans/repay/unable-repay.html).
 
-### Student Loan Rehabilitation
-- If your student loan is in default, you can rehabilitate it by making 3 consecutive
-  voluntary payments. This restores your eligibility for RAP and other assistance.
-- Contact NSLSC to set up a rehabilitation agreement.
+### Student loan rehabilitation
+
+For a federal loan in collections, ask CRA whether the borrower qualifies. The published options require the equivalent of four monthly payments plus payment of outstanding interest or, when eligible, a one-time addition of that interest to principal. The borrower then contacts NSLSC to complete rehabilitation. Confirm the provincial portion separately. [Canada Student Loan rehabilitation](https://www.canada.ca/en/services/benefits/education/student-aid/grants-loans/repay/unable-repay.html).
 
 ---
 
@@ -427,7 +391,7 @@ If you can't afford your federal student loan payments, RAP can help. (Source: c
 - Federal cost cap since Jan 1, 2025: **$14 per $100 advanced** in designated provinces
   (current figure in `references/current-figures.md`).
 - A payday loan is defined as **$1,500 or less for 62 days or less** — even at the capped rate
-  the effective annual rate is roughly **365% APR**, so warn users aggressively. (Source: FCAC)
+  for a **14-day** loan, a $14 fee per $100 is roughly **365% on a simple annualized basis** ($14 ÷ $100 × 365 ÷ 14). [FCAC payday loan comparison](https://www.canada.ca/en/financial-consumer-agency/services/loans/payday-loans.html).
 - On a $500 loan: you repay ~$570 in a couple of weeks. If you can't, you re-borrow + new fee.
 - The cycle: borrow $500 → repay ~$570 → short $500 again → re-borrow → repeat forever.
   A few cycles in, you've paid hundreds in fees and still owe the original $500.
@@ -545,7 +509,7 @@ per-$100 cap for the user's province in `references/current-figures.md` before q
 
 ### How Credit Reporting Works in Canada
 Two credit bureaus: **Equifax** and **TransUnion.** Both maintain separate credit files on you.
-Lenders may report to one or both. (Source: equifax.ca, transunion.ca)
+Lenders may report to one or both. (Sources: https://www.equifax.ca/ and https://www.transunion.ca/)
 
 ### Credit Score Components
 | Factor | Weight | What It Means |
@@ -575,7 +539,7 @@ Lenders may report to one or both. (Source: equifax.ca, transunion.ca)
 
 ### Checking Your Credit Report (Free)
 - **Equifax:** Request free report by mail or online at equifax.ca
-- **TransUnion:** Request free report by mail or online at transunion.ca
+- **TransUnion:** Request free report by mail or online at https://www.transunion.ca/
 - Checking your OWN report does NOT affect your score (soft inquiry)
 - Review for errors: wrong accounts, incorrect balances, accounts you don't recognize (possible
   fraud). Dispute errors directly with the bureau.
@@ -700,7 +664,7 @@ Lenders may report to one or both. (Source: equifax.ca, transunion.ca)
 - 211 Canada (crisis resources): https://211.ca/
 
 ### Licensed Insolvency Trustees
-- Find an LIT: https://ised-isde.canada.ca/site/office-superintendent-bankruptcy/en/find-licensed-insolvency-trustee
+- Find an LIT: https://ic.gc.ca/app/scr/tds/web
 - Hoyes Michalos (educational resource): https://www.hoyes.com/
 - MNP Debt (educational resource): https://mnpdebt.ca/
 
@@ -711,7 +675,7 @@ Lenders may report to one or both. (Source: equifax.ca, transunion.ca)
 
 ### Provincial Limitation Periods
 - Summary: https://debtsolutions.bdo.ca/what-is-the-statute-of-limitations-on-debt-in-canada/
-- Provincial comparison: https://www.taxtips.ca/personaltax/debtcollectionlimitationperiods.htm
+- Ontario limitation statute (verify the applicable province): https://www.ontario.ca/laws/statute/02l24
 
 ### Bankruptcy Exemptions
 - By province: https://www.spergel.ca/learning-centre/bankruptcy-exemptions-by-province/

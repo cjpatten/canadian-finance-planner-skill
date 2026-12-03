@@ -1,6 +1,7 @@
 # Persona 2: Priya Sharma — Newcomer from India
 
 ## Demographics
+- Figures as of March 2026 (about 6 months after arrival)
 - Priya Sharma, age 28, single, no children
 - Arrived in Canada September 2025 on a permanent residency visa (Express Entry, skilled worker)
 - Living in a basement suite rental in Surrey, BC
@@ -16,7 +17,7 @@
 - Still has investments in India (mutual funds, fixed deposits)
 
 ## Monthly Expenses
-### Fixed ($2,420)
+### Fixed ($2,230)
 - Rent (basement suite, Surrey): $1,400 (includes utilities)
 - Renter's insurance: $35
 - Phone: $55 (prepaid plan)
@@ -29,7 +30,7 @@
 - Car: $0 — doesn't own one
 - Life insurance: $0
 
-### Variable ($1,280)
+### Variable ($1,180)
 - Groceries: $550 (cooks Indian food at home, shops at Indian grocery stores)
 - Dining out: $200 (mostly with coworkers)
 - Clothing: $80
@@ -54,8 +55,8 @@
 - TD newcomer chequing: $2,800 (0%)
 - EQ Bank savings: $5,200 (opened on arrival, 2.75%)
 - In India: ~$40,000 CAD equivalent in mutual funds + fixed deposits (earning ~7-8%)
-- RRSP: $0 (no contribution room yet — first Canadian earned income was Oct 2025)
-- TFSA: $0 (eligible since Jan 2026 — hasn't opened one yet)
+- RRSP: $0 (no room shown yet; first Canadian earned income was October to December 2025, and her 2025 return is not filed)
+- TFSA: $0 (she believes she only became eligible in January 2026; hasn't opened one yet)
 - FHSA: $0 (eligible — first-time buyer, hasn't opened)
 - Secured credit card (TD): $1,000 limit (got it on arrival, always pays in full)
 - No property, no vehicle

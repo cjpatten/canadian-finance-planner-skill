@@ -58,10 +58,8 @@ Load this file when the user:
 
 ## 2. Why Estate Planning Matters
 
-- **52% of Canadian adults don't have a will** (2025 — verify). Without one, the province
-  decides who gets your assets, who raises your children, and who manages your estate.
-- A will costs $500-$1,500 with a lawyer. Court-appointed administration without a will
-  costs $5,000-$15,000+ and takes months longer.
+- Without a valid will, the applicable succession law specifies who inherits the estate. A court can appoint an administrator. Family law determines responsibility for children.
+- Get a written estimate for preparing a will and any powers of attorney. Ask what it covers when the family owns property in another jurisdiction.
 - Powers of Attorney are arguably MORE important than a will — they cover what happens if
   you're alive but can't make decisions (stroke, dementia, accident).
 - **Estate planning is not just for wealthy people.** Anyone with a home, registered accounts,
@@ -83,7 +81,7 @@ Load this file when the user:
 ### When to Use Each
 - **Simple situation** (married, kids, straightforward assets): Online will or simple lawyer will
 - **Complex situation** (blended family, business, multiple properties, trusts): Lawyer-drafted
-- **Quebec:** Always use a notarial will — it avoids probate entirely ($0 probate fees)
+- **Quebec:** A notarial will does not require probate. Compare preparation costs, amendment options and the cost of verifying other forms with a notary.
 - **Emergency** (no will at all, need something NOW): Holographic will as a stopgap until
   you see a lawyer. Write it entirely by hand, sign it, date it.
 
@@ -143,11 +141,9 @@ If you die without a will, your province's intestacy rules determine who inherit
 - **Adult interdependent partner:** Same rights as married spouse
 
 ### Quebec (Civil Code)
-- **Married spouse + children:** Spouse gets 1/3, children share 2/3
-- **Married spouse, no children:** Spouse gets 2/3, parents get 1/3
-- **Common-law partners (de facto spouses):** No automatic rights UNLESS in a "parental
-  union" (new as of June 30, 2025 — verify)
-- **Notarial will avoids probate entirely** — this is a major Quebec advantage
+For an intestate estate, establish whether there was a marriage, civil union or parental union, then identify surviving relatives. Quebec treats qualifying parental-union partners as spouses. A common child born or adopted from June 30, 2025 can bring qualifying partners into that regime. Parents of an earlier child can opt in. Ask a notary to check the facts, the family or parental patrimony and any marriage contract before calculating shares.
+
+[Quebec succession rules](https://www.quebec.ca/en/justice-et-etat-civil/testament-succession/succession/settlement/death-without-will/procedure-rules) and [conditions for a parental union](https://www.quebec.ca/en/family-and-support-for-individuals/marriage-civil-union-de-facto-union/parental-union/conditions).
 
 ### Key Takeaway
 **Common-law partners are at serious risk without a will** in most provinces (except BC and
@@ -282,19 +278,7 @@ Being named executor is a significant responsibility — typically 6-18 months o
 - Obtain releases from beneficiaries (protects executor from future claims)
 
 ### Executor Compensation
-Executors are entitled to compensation for their work. Rates vary by province:
-
-| Province | Guideline | On $500K Estate |
-|----------|----------|----------------|
-| Ontario | Up to 5% of estate value (Trustee Act) | Up to $25,000 |
-| BC | Up to 5% of estate value (Trustee Act) | Up to $25,000 |
-| Alberta | "Fair and reasonable" (Surrogate Rules) | Typically 3-5% |
-| Quebec | No compensation unless specified in will | $0 (unless will says otherwise) |
-| Saskatchewan | Up to 5% | Up to $25,000 |
-| Manitoba | "Fair and reasonable" | Typically 2.5-5% |
-
-**Note:** Compensation may be set in the will (overrides provincial guidelines). Professional
-executors (trust companies) typically charge 3-5% + annual fees.
+Check the will, the applicable province's rules, and any agreement or court approval before projecting compensation. Record time, responsibilities and expenses separately. In Ontario, section 61 provides for a fair and reasonable allowance for the work involved. An estate percentage is not a statutory entitlement. [Ontario Trustee Act, section 61](https://www.ontario.ca/laws/statute/90t23).
 
 ### Executor Liability
 Executors can be **personally liable** for:
@@ -365,7 +349,7 @@ value of assets that pass through the estate** (not joint, not beneficiary-desig
 | Ontario | First $50K EXEMPT, then $15 per $1,000 (1.5%) above $50K | $6,750 | $14,250 |
 | BC | $0 to $25K; $6 per $1,000 ($25K–$50K, 0.6%); $14 per $1,000 above $50K (1.4%) | ~$6,450 | ~$13,450 |
 | Alberta | Flat fee schedule, max $525 (estates over $250K); $35 minimum | $525 | $525 |
-| Saskatchewan | $200 flat + $7 per $1,000 of estate assets | ~$3,700 | ~$7,200 |
+| Saskatchewan | $200 application fee plus $7 per $1,000 or part of the sworn value passing through probate ([Saskatchewan Courts](https://sasklawcourts.ca/kings-bench/wills-and-estates/probating-an-estate/)) | ~$3,700 | ~$7,200 |
 | Manitoba | **$0 — probate fees eliminated (Nov 6, 2020)** | $0 | $0 |
 | Quebec (notarial will) | $0 — no probate required | $0 | $0 |
 | Quebec (non-notarial) | Court/notary validation fee (varies — do not quote a fixed amount) | verify | verify |
@@ -385,7 +369,7 @@ Ontario. **Alberta (max $525), Manitoba ($0), and the territories have minimal f
 **Manitoba eliminated probate fees entirely in November 2020, and Quebec notarial wills
 avoid probate entirely.**
 
-(Source: taxtips.ca/probate, provincial court websites)
+(Source: https://www.ontario.ca/page/estate-administration-tax, Ontario example only. Check the statute and court schedule for the actual province)
 
 ---
 
@@ -397,35 +381,19 @@ avoid probate entirely.**
 - **Privacy** (probate is a public process — anyone can see the will and asset values)
 
 ### Strategy 1: Beneficiary Designations
-Name beneficiaries on all accounts that allow it:
+Review each account's owner, legal form, designation on file, contingent beneficiary, province, and how the family will fund taxes and debts. Direct payment and tax treatment are separate questions. Naming an estate can be intentional, for example where a will creates a trust for a child.
 
-| Account | Bypass Probate? | Designation |
-|---------|----------------|-------------|
-| RRSP/RRIF | YES | Name beneficiary or successor annuitant (spouse) |
-| TFSA | YES | Name successor holder (spouse) or beneficiary |
-| FHSA | YES | Name beneficiary |
-| Life insurance | YES | Name beneficiary (not "estate") |
-| RESP | NO | Goes through estate (no beneficiary designation) |
-| RDSP | NO | Goes through estate |
-| Non-registered investments | NO | Goes through estate (unless joint) |
-| Real estate | NO | Goes through estate (unless joint) |
-| Bank accounts | MAYBE | Some allow beneficiary designation or "in trust for" |
+| Asset | What to establish before projecting a distribution |
+| --- | --- |
+| RRSP, RRIF or FHSA | Check the plan type, eligible spouse, designation or will, available rollover, deadlines, and who owes any tax. |
+| TFSA | A surviving spouse can continue as successor holder in jurisdictions that recognize it. Quebec does not recognize successor-holder designations, and it does not recognize beneficiary designations for deposit or trust TFSAs. Obtain advice on the will and any exempt-contribution route. [CRA successor-holder rules](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/death-of-holder/successor-holder.html) and [beneficiary rules](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/death-of-holder/beneficiary.html). |
+| Life insurance | Confirm the beneficiary with the carrier, including any irrevocable designation, minor beneficiary or designation of the estate. |
+| RESP | Distinguish the subscriber's rights from the student's status as beneficiary. Ask the provider how the plan can continue and arrange succession in the will where appropriate. |
+| RDSP | On the beneficiary's death, the issuer must close the plan by the end of the following calendar year, repay applicable government assistance and transfer the rest to the estate. [Federal RDSP closure rules](https://www.canada.ca/en/employment-social-development/programs/disability/savings/transfer-close.html). |
+| Bank deposits, taxable investments and property | Check legal and beneficial ownership, the title and the applicable law. A joint name by itself does not establish the survivor's beneficial entitlement. |
 
-**Critical mistake:** Naming "my estate" as beneficiary on insurance or RRSP. This pulls the
-asset INTO the estate, subjects it to probate fees, and makes it accessible to creditors.
-
-### Strategy 2: Joint Ownership
-- **Joint tenancy with right of survivorship:** Asset passes automatically to the surviving
-  joint owner on death. No probate.
-- **Works for:** Bank accounts, real estate, investment accounts
-- **Risks:**
-  - Joint owner has immediate access (can withdraw/spend)
-  - Joint owner's creditors can potentially claim the asset
-  - Adding a child as joint owner may trigger capital gains tax (deemed disposition of 50%)
-  - Unequal treatment of heirs (joint owner gets the asset, other children get nothing)
-  - CRA may view the addition as a gift or sale
-- **Best practice:** Use joint ownership only between spouses. For children, use beneficiary
-  designations or trusts instead.
+### Strategy 2: Joint ownership
+Ask who contributed the funds and whether the intention was a gift, convenience for banking, or a beneficial transfer. Adding a joint owner can expose assets to withdrawals, creditors, family claims or tax. Estimate the probate fee at stake first, then have a provincial lawyer or Quebec notary review title, capacity, succession and tax implications before any transfer.
 
 ### Strategy 3: Inter Vivos (Living) Trust
 - Transfer assets into a trust during your lifetime
@@ -448,7 +416,7 @@ asset INTO the estate, subjects it to probate fees, and makes it accessible to c
 - Complex — requires a lawyer experienced in estate planning
 - **Only useful in Ontario** (and possibly BC — verify)
 
-(Source: taxtips.ca/probate, estate planning lawyers)
+(Source: https://www.ontario.ca/page/estate-administration-tax, estate planning lawyers)
 
 ---
 
@@ -517,7 +485,7 @@ asset INTO the estate, subjects it to probate fees, and makes it accessible to c
 - Cost: $2,000-$5,000 to establish
 - **Best for:** Couples 65+ who want probate avoidance for both spouses
 
-(Source: canada.ca/trusts, taxtips.ca)
+(Source: https://www.canada.ca/en/revenue-agency/services/tax/trust-administrators.html, taxtips.ca)
 
 ---
 
@@ -568,7 +536,7 @@ A second tax return can be filed for certain income items (dividends declared bu
 vacation pay owing, etc.). This uses a second set of personal credits, potentially reducing
 overall tax. Consult a CPA.
 
-(Source: canada.ca/deemed-disposition, taxtips.ca)
+(Source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/report-income/capital-gains.html, taxtips.ca)
 
 ---
 
@@ -608,7 +576,7 @@ overall tax. Consult a CPA.
   tax credit (up to 100% of net income on final return, vs 75% normally)
 - Can eliminate most or all of the estate's tax bill for generous donors
 
-(Source: taxtips.ca/estate, FP Canada)
+(Source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/report-income/capital-gains.html, FP Canada)
 
 ---
 
@@ -743,8 +711,7 @@ investments (capital gains taxed to child) rather than dividend/interest-heavy i
 
 **Maximize grants before 17:**
 - CESG stops at the end of the year the child turns 17
-- Age 16-17 restriction: must have contributed $2,000+ before the year the child turned 16
-- If you haven't contributed by age 15, you need at least $2,000 in by December 31 of that year
+- For CESG at ages 16 and 17, by the end of the year the child turns 15 the RESP must have at least $2,000 of contributions remaining, or at least $100 contributed and not withdrawn in each of any four earlier calendar years (including the year of turning 15). [CRA eligibility rules](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/canada-education-savings-programs-cesp/canada-education-savings-grant-cesg.html).
 
 ### Financially Dependent Children: RRSP/RRIF Rollover at Death
 
@@ -768,7 +735,7 @@ To avoid attribution rules, parents can lend money to adult children (or spouse)
 CRA prescribed rate:
 
 **How it works:**
-1. Parent lends money to child at the CRA prescribed interest rate (3% for Q3 2026; current rate in references/current-figures.md)
+1. Parent lends money to child at the CRA prescribed interest rate (use the official rate for the quarter in which the loan is made; see references/current-figures.md)
 2. Child invests the borrowed money — all investment income taxed in child's hands
 3. Child must pay interest to parent by **January 30 each year** — failure to pay in ANY year
    permanently triggers attribution for all future income
@@ -794,8 +761,7 @@ investment income is taxed at 20% instead of 50%. Over time, this saves signific
    children under 18 are taxed to you. Use growth investments (capital gains are attributed to the child).
 5. **Assuming FHSA can be parent-funded.** Only the account holder can contribute to their FHSA.
    You can gift cash, but the child must make the contribution themselves.
-6. **Forgetting the RESP age-16 rule.** If you haven't contributed $2,000+ by the year the child
-   turns 16, they lose CESG eligibility for ages 16-17.
+6. **Missing the RESP contribution history.** Before forecasting grants at 16 and 17, check both eligibility routes above.
 7. **Co-signing a mortgage.** You're fully liable. Gift the down payment instead.
 
 (Source: canada.ca — attribution rules, taxtips.ca — income splitting, CRA prescribed rates)
@@ -835,11 +801,7 @@ Children from a previous relationship + current spouse creates competing claims:
 5. **Name separate executors** for each "family" if there's potential for conflict
 
 ### Child Support and Spousal Support
-- Child support obligations generally end at death (but unpaid arrears are a debt of the estate)
-- Spousal support may continue after death (dependent on the agreement/court order)
-- The estate may be obligated to provide for dependent children regardless of the will
-
-(Source: estate planning lawyers, provincial family law)
+Review the governing law, court order, separation agreement, arrears and any life insurance security with the family's lawyer. Do not assume support ends at death. In Ontario, section 34(4) of the Family Law Act generally binds the payor's estate under an order made under that section unless the order provides otherwise. Dependant support claims are a separate issue. [Ontario Family Law Act](https://www.ontario.ca/laws/statute/90f03)
 
 ---
 
@@ -886,7 +848,7 @@ If multiple siblings will share the cottage, document IN WRITING:
 **Without an agreement, sibling disputes about cottages are among the most common estate
 conflicts in Canada.**
 
-(Source: taxtips.ca/pre, FP Canada, MoneySense)
+(Source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html, FP Canada, MoneySense)
 
 ---
 
@@ -962,7 +924,7 @@ Your digital life is extensive — and your executor needs access.
 - You receive a partial donation receipt when the trust is established
 - Complex — requires experienced legal counsel
 
-(Source: canada.ca/charities, taxtips.ca/donations)
+(Source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-34900-donations-gifts/who-claim.html, https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-34900-donations-gifts/who-claim.html)
 
 ---
 
@@ -994,7 +956,7 @@ the children. The court's choice may not be who you would have chosen.
 - Discuss: financial expectations, your parenting values, religious/cultural preferences,
   education priorities, what happens if the guardian's circumstances change
 
-(Source: provincial family law, estate planning lawyers)
+A parent's will can nominate a decision-maker subject to local law. In Ontario, section 61 sets conditions for the appointment and generally limits it to 90 days unless the appointee applies to court in that period. Check other surviving parents' rights. [Ontario Children's Law Reform Act](https://www.ontario.ca/laws/statute/90c12)
 
 ---
 
@@ -1038,11 +1000,11 @@ the children. The court's choice may not be who you would have chosen.
 ### Provincial Probate & Estate Law
 - Ontario Estate Administration Tax: https://www.ontario.ca/page/estate-administration-tax
 - BC Wills, Estates and Succession Act: https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/09013_01
-- Alberta Wills and Succession Act: https://www.alberta.ca/wills-and-estates.aspx
-- Quebec Succession Law: https://www.revenuquebec.ca/en/citizens/your-situation/liquidators-of-a-succession-702/
+- Alberta wills guidance: https://www.alberta.ca/wills-in-alberta
+- Quebec tax responsibilities of liquidators: https://www.revenuquebec.ca/en/citizens/your-situation/liquidators-of-a-succession/
 
 ### Probate Fees
-- Provincial Comparison: https://www.taxtips.ca/estateplanning/probate-fees-by-province.htm
+- Ontario Estate Administration Tax (Ontario only): https://www.ontario.ca/page/estate-administration-tax
 
 ### Trusts & Disability Planning
 - Henson Trusts (Ontario): https://specialneedsplanning.ca/henson-trust/
@@ -1052,9 +1014,8 @@ the children. The court's choice may not be who you would have chosen.
 - Provincial Comparison: https://www.lawdepot.ca/resources/estate-articles/intestate-canada/
 
 ### Estate Planning Resources
-- CPA Canada: https://www.cpacanada.ca/
 - FP Canada: https://www.fpcanada.ca/
-- TaxTips.ca Estate Planning: https://www.taxtips.ca/estateplanning.htm
+- CRA capital property on death: https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/report-income/capital-gains.html
 - MoneySense Estate Planning: https://www.moneysense.ca/save/financial-planning/estate-planning/
 
 ### Online Will Platforms (for reference only — not endorsements)

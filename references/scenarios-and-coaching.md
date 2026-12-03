@@ -36,7 +36,7 @@ When a user asks about a purchase ("should I buy this $900 TV?", "can I afford a
 
 **Step 2: What's the real cost?**
 - If it would go on a credit card unpaid: calculate TRUE cost with interest
-  - "$900 at 21% paying $50/month = $1,087. That TV costs $187 extra."
+  - "$900 at 21% nominal annual interest, compounded monthly, costs $1,090.46 over 22 end-of-month payments of up to $50. Interest is $190.46. This illustration assumes no fees or new purchases; actual cards may accrue interest daily."
 - If recurring: calculate annual and 5-year cost
   - "$45/month gym = $540/year = $2,700 over 5 years"
 - Opportunity cost: what would investing that money return?
@@ -79,7 +79,7 @@ If they mention Afterpay, Klarna, PayBright:
 When a user comes back for a check-in or says "how's my plan going?":
 
 ### What to Ask For
-- Actual spending by category (or upload statements)
+- Actual spending by category. Ask for totals or rounded estimates. If the user volunteers documents, explain the host’s processing and ask them to remove identifiers and unrelated transactions first.
 - Current balances on all debts
 - Current balances on savings/investment accounts
 - Any life changes since last check-in

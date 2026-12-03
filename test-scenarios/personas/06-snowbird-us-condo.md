@@ -6,28 +6,28 @@
 - Children: three adult children (ages 42, 39, 36), all independent
 - 5 grandchildren
 - Primary residence: Oakville, Ontario — detached house (purchased 1995, current value ~$1.4M, paid off)
-- US property: 2-bedroom condo in Naples, Florida (purchased 2019 for $320K USD, current value ~$380K USD)
+- US property: 2-bedroom condo in Naples, Florida (purchased 2019 for US$320K, current value ~US$380K), owned jointly
 - Spend November through March in Florida (approximately 150 days/year in US)
 - Canadian citizens, no US status
 
 ## Income
 ### Jim — Retired (since 2022)
 - CPP: receiving since age 65 — $1,280/month
-- OAS: receiving since age 65 — $742/month
-- RRIF: mandatory minimum withdrawals — currently ~$18,000/year ($1,500/month)
+- OAS: receiving since age 65 — $762.50/month (October-December 2026)
+- RRIF: withdrawing $18,000/year ($1,500/month). Jim believes this is the mandatory minimum
 - No employment income
 
 ### Carol — Retired (since 2024)
 - CPP: receiving since age 65 — $680/month (part-time work history)
-- OAS: started at 65 — $742/month
+- OAS: started at 65 — $762.50/month (October-December 2026)
 - Former employer pension (Ontario Teachers' Pension Plan): $2,800/month (DB, indexed)
 - No RRIF yet (RRSP converts at 71)
 
-### Combined Monthly Income: ~$7,744
+### Combined Monthly Income: ~$7,785
 - Jim CPP: $1,280
 - Carol CPP: $680
-- Jim OAS: $742
-- Carol OAS: $742
+- Jim OAS: $762.50
+- Carol OAS: $762.50
 - Carol pension: $2,800
 - Jim RRIF: $1,500
 
@@ -36,7 +36,10 @@
 - Interest: ~$3,000/year
 
 ## Monthly Expenses
-### Fixed — Canada ($4,200)
+Florida costs are in US dollars. Exchange rate for this test: US$1 = C$1.37 (a fictional planning
+assumption; in real use, take a current Bank of Canada rate).
+
+### Fixed — Canada ($2,195)
 - Mortgage: $0 (paid off)
 - Property tax (Oakville): $750
 - Home insurance: $210
@@ -46,19 +49,20 @@
 - Internet: $80
 - Cable: $90
 - Health supplements/prescriptions: $220 (Jim BP meds, Carol thyroid)
-- Travel medical insurance (5 months): $380/month average ($4,500/year for both — age + Jim's hypertension)
+- Travel medical insurance (5 months): $375/month average ($4,500/year for both — age + Jim's hypertension)
 - Life insurance: $0 (old term expired, too expensive now)
 - Gym: $0 (use condo amenities)
 
-### Fixed — Florida ($2,800/month when there, ~5 months = $14,000/year, averaged: $1,167/month)
-- Condo fees (HOA): $650 USD (~$885 CAD)
-- Property tax (US): $280 USD/month ($3,360 USD/year)
-- US home insurance: $320 USD/month ($3,840 USD/year — FL hurricane zone)
-- Utilities (when there): $180 USD
-- US phone add-on: $40 CAD
-- Golf club membership: $250 USD/month (year-round — Jim's passion)
-- Groceries in FL: $800 USD/month (when there)
-- Entertainment in FL: $300 USD
+### Florida condo, owned year-round (US$1,500/month, paid 12 months = US$18,000/year)
+- Condo fees (HOA): US$650/month
+- Property tax (US): US$280/month (US$3,360/year)
+- US home insurance: US$320/month (US$3,840/year — FL hurricane zone)
+- Golf club membership: US$250/month (year-round — Jim's passion)
+
+### Florida living costs, only while there (US$1,280/month x 5 months = US$6,400/year)
+- Utilities (when there): US$180/month
+- Groceries in FL: US$800/month (when there)
+- Entertainment in FL: US$300/month
 
 ### Variable — Year-Round ($2,000)
 - Groceries (Canada months): $700
@@ -69,8 +73,9 @@
 - Health (out of pocket): $150
 - Charitable donations: $250
 
-### Annual/Irregular (monthly average: $600)
+### Annual/Irregular (monthly average: $733)
 - Flights to FL (2 round trips): $2,400
+- US phone add-on: $200 ($40/month for the 5 months away)
 - Car shipping to FL (or rental): $3,000 (drive down, ship back)
 - Canadian home winterization/caretaker: $1,200
 - Christmas: $2,000
@@ -87,10 +92,10 @@
 - Carol TFSA: $88,000 (TD mutual fund). Room: $0
 - Non-registered investments: $220,000 (Canadian dividend stocks + GICs at TD Direct)
 - Primary residence (Oakville): $1,400,000
-- US condo (Naples, FL): ~$380,000 USD ($520,000 CAD)
+- US condo (Naples, FL): ~US$380,000 (~C$520,600 at US$1 = C$1.37)
 - 2022 Lexus RX: ~$35,000
 - Carol's 2020 Honda HRV: ~$18,000
-- **Total net worth: ~$2.9M**
+- **Total net worth: ~$2.94M** (RRIF and RRSP counted before tax)
 
 ## Insurance & Protection
 - No life insurance (old terms expired)
@@ -101,11 +106,11 @@
 - Jim is executor for his brother's estate (ongoing)
 
 ## Goals & Concerns
-- Immediate: "Am I filing Form 8840 correctly?", "Is our US condo creating estate tax problems?", "We spend 150 days — are we safe or too close to the limit?"
+- Immediate: "Do we need to file Form 8840?", "Is our US condo creating estate tax problems?", "We spend 150 days — are we safe or too close to the limit?"
 - Short-term: Update wills to include US property and grandkids, reduce investment fees (MER 1.85%), optimize RRIF withdrawals to avoid OAS clawback
 - Medium-term: Decide if they'll keep the FL condo or sell (maintenance costs rising, insurance up 40% in 2 years)
 - Long-term: Leave a legacy for grandkids (RESP contributions?), eventual downsize of Oakville house
-- Jim's combined income (~$93K including investment income) is very close to OAS clawback threshold ($95,323)
+- Jim worries they are close to the OAS clawback threshold ($95,323 for 2026). He has been adding both spouses' incomes together (~$93K); the threshold applies to each person's own net income
 - US estate tax concern: US-situs assets ($380K USD condo + US stocks in non-reg?) exceed $60K threshold
 - Neither has filed Form 8840 — didn't know they needed to
 - TD advisor hasn't mentioned any of these issues

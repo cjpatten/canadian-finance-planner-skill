@@ -13,13 +13,13 @@
 - Net take-home: $2,850/month
 - Employer benefits: basic health/dental (family — got it post-divorce), EAP, no pension, no RRSP match, life 1x salary ($42K)
 - Child support from ex: $800/month (court-ordered, sometimes late)
-- CCB: ~$1,050/month (income-tested, single parent with 2 kids)
-- Alberta Child and Family Benefit: ~$120/month
-- GST/HST Credit: ~$160/quarter ($53/month average)
+- CCB: ~$1,210/month (July 2026 notice; 2025 adjusted family net income about $42,000, children 8 and 5)
+- Alberta Child and Family Benefit: ~$120/month (amount from her notice)
+- Canada Groceries and Essentials Benefit (formerly GST/HST credit): $1,358/year for July 2026 to June 2027, paid quarterly (~$340 per payment)
 - No side hustle (no time — single parent)
 
 ## Monthly Expenses
-### Fixed ($3,150)
+### Fixed ($2,950)
 - Rent: $1,450 (2-bedroom, Edmonton)
 - Renter's insurance: $30
 - Phone: $65
@@ -32,7 +32,7 @@
 - Afterschool program (Jayden): $280
 - Childcare: $0 (Mia is in full-day kindergarten; parents pick up after school — informal arrangement with neighbour, $0 but fragile)
 
-### Variable ($1,400)
+### Variable ($1,300)
 - Groceries: $650 (stretching — uses food bank once/month)
 - Dining out: $60 (McDonald's with kids, rare treat)
 - Clothing: $80 (mostly thrift/Walmart)
@@ -45,7 +45,7 @@
 - Transportation misc (parking, maintenance): $80
 - Misc: $40
 
-### Annual/Irregular (monthly average: $200)
+### Annual/Irregular (monthly average: $150)
 - Christmas: $500 (stretches — mostly dollar store + 1 nice gift each)
 - Vehicle maintenance: $800
 - School photos/field trips: $200

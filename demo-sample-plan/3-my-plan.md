@@ -1,386 +1,210 @@
-# Marcus & Sarah Chen — Financial Plan
+# Marcus and Sarah Chen: financial plan
 
-**Created:** March 14, 2026
-**Review date:** June 2026 (after mortgage renewal)
-**Prepared by:** AI Financial Coach
+> **Fictional example.** The Chen family, their employers and every balance are made up. Dates in this example are scenario dates. Government figures are shown with the benefit period or tax year they apply to; do not reuse them for a real plan without checking `references/current-figures.md` and the official source.
 
----
+**Prepared:** November 2, 2026 (balances as of October 31, 2026)  
+**Next full review:** May 2027, before the mortgage renewal
 
-## Executive Summary
+## Summary
 
-Marcus and Sarah are a young family in a solid but precarious position. Good combined income ($157K gross), a home with equity, a strong pension (HOOPP), and healthy kids. But they're running tight — $226/month surplus, no real emergency fund, high-fee investments, credit card debt at 21%, no wills, and major insurance gaps. The good news: there's $2,340/year in easy spending redirects, $650+/year in unclaimed benefits, and $250/year in missed CESG grants sitting right there. This plan gets them from "surviving" to "building wealth" in 3 phases.
+The Chens have a positive net worth of **$177,500** ($54,500 without the home and mortgage), steady jobs and a strong pension for Marcus. The problem is monthly cash flow: at the correct child benefit they spend **$113 a month more than they earn**, and the difference goes on a 20.99% Visa. They also have no wills, no named guardian and no disability coverage for Sarah.
 
----
+The plan fixes the cash flow first, protects the children, then builds savings. Each dollar of free cash is assigned to one goal at a time, in this order:
 
-## Phase 1: Stabilize (Now – 6 months)
+1. Visa balance (until paid)
+2. Emergency reserve (until it reaches the $16,000 starter floor)
+3. Growth goals: Sarah's TFSA, Marcus's TFSA and the kitchen fund
 
-**Goal:** Stop the bleeding. Kill high-interest debt, build a basic safety net, capture free money.
+| Milestone | Projected month | How it is reached |
+|---|---|---|
+| Monthly shortfall closed | November 2026 | Agreed spending changes ($375/month) |
+| Visa paid off | May 2027 | Free cash each month plus Sarah's 2026 tax refund |
+| Reserve reaches target | April 2029 | All free cash after the Visa; $16,000 = 2-month starter floor |
+| Growth goals start | April 2029 | Leftover that month, then $267/month from May 2029 |
+| Student loan paid off | December 2030 | Scheduled $180 payments |
+| Car loan paid off | January 2031 | Scheduled $420 payments |
+| Growth goals rise | February 2031 | $867/month once both loans are gone |
 
-### Action Items — This Week
-1. **Submit Sarah's massage receipts through Marcus's benefits plan.** She's paying $160/month out of pocket. Marcus's plan covers 80% paramedical up to $500/year. That's $400 back this year, starting immediately.
-2. **Use Marcus's HSA before April 1 reset.** $500 available — submit Lily's allergy prescription costs, any recent dental or vision expenses not covered.
-3. **Cancel Crave ($16) and switch Spotify to free tier ($17).** That's $33/month starting today.
+Dates come from a month-by-month projection of the balances, not from estimates. They move if income or spending changes; the monthly check-in updates them.
 
-### Action Items — This Month
-4. **Redirect the $195/month in habit spending cuts to the credit card.** Combined with current $126 minimum = $321/month toward the Visa. **Credit card paid off in 14 months** (saves $940 in interest vs. minimums).
-5. **Set up the "wait 48 hours" rule for Amazon purchases.** Marcus agreed this would cut impulse buys by ~60% ($72/month saved).
-6. **Increase Owen's RESP contribution from $104 to $208/month.** This captures the full $500/year CESG. The extra $104/month comes from the spending redirects. *Source: $33 streaming + $72 Amazon savings = $105 available.*
+## Phase 1: stabilize (November 2026 to May 2027)
 
-### Action Items — This Quarter
-7. **Get term life insurance quotes for both.** Marcus needs ~$750K in additional coverage. Sarah needs ~$600K. Estimated cost: ~$45-60/month combined for 20-year term. *This is non-negotiable with two young children.*
-8. **Get disability insurance for Sarah.** She has zero income replacement if she can't work. Estimated cost: ~$80-100/month for own-occupation coverage at 60% of income.
-9. **Open a high-interest savings account as the official emergency fund.** Move the $6,800 from EQ Bank into a dedicated emergency fund. Target: $16,500 (3 months essential expenses).
-10. **Get wills and Powers of Attorney drafted.** Two young kids, no guardianship designation. Cost: ~$800-1,500 for a lawyer to do both wills + POAs. *Critical.*
+### Do this month
 
----
+1. **Make the agreed spending changes** (listed in the budget). They turn the monthly result from -$113 to $262.
+2. **Move Sarah's $1,400 savings into the EQ Bank account** and treat that account as the emergency reserve. Do not spend it on the Visa; it is the only cushion.
+3. **Sarah files Form T1213** to have her child care expense deduction reflected in payroll withholding for 2027. If CRA approves, her pay rises by about $300 a month from January. This is the same tax relief as her spring refund, received monthly instead: her 2026 refund (spring 2027) is unaffected, and later refunds shrink by about the same amount. If CRA does not approve it, every date in this plan moves later.
+4. **Book a lawyer for wills, guardianship and powers of attorney** (estimate $800 to $1,500; the plan uses $1,200 paid from the reserve in January 2027).
+5. **Get term life and disability quotes** through an independent broker. Budget figures are estimates until quotes arrive: life insurance for both about $110/month from February, Sarah's disability policy about $100/month from March.
 
-## Phase 2: Build (6 months – 2 years)
+### Do by March 31, 2027
 
-**Goal:** Debt-free (except mortgage), proper emergency fund, investments optimized.
+6. **Raise Owen's RESP contribution to $208/month** from January to earn about $499 of the $500 yearly grant (+$104/month, already in the projection).
+7. **Use Marcus's $500 health spending account** before it resets April 1. Submit Sarah's massage receipts to her own plan first, then the unpaid balance to Marcus's plan.
+8. **Ask about Ontario's $22-a-day child care** for Owen (and whether Lily's program is enrolled). Not counted in the plan.
 
-### Debt Payoff Plan (Avalanche Method)
+### Where each month's free cash goes
 
-The Chens' debt stress level is 7/10, and the math strongly favours avalanche here because the credit card rate is nearly 4x the other debts.
+| Month | Free cash | One-time money | To Visa | To reserve | Visa after | Reserve after |
+|---|---|---|---|---|---|---|
+| November 2026 | $262 | $1,400 transfer | $262 | $0 | $3,885 | $8,200 |
+| December 2026 | $262 |  | $262 | $0 | $3,565 | $8,200 |
+| January 2027 | $458 | -$1,200 wills | $458 | $0 | $3,044 | $7,000 |
+| February 2027 | $348 |  | $348 | $0 | $2,623 | $7,000 |
+| March 2027 | $248 |  | $248 | $0 | $2,295 | $7,000 |
+| April 2027 | $248 |  | $248 | $0 | $1,961 | $7,000 |
+| May 2027 | $248 | $3,600 refund | $1,869 | $1,979 | $0 | $8,979 |
 
-| Priority | Debt | Balance | Rate | Payment | Payoff Date |
-|----------|------|---------|------|---------|-------------|
-| 1 | TD Visa | $4,200 | 20.99% | $321/month | ~May 2027 |
-| 2 | Car loan | $18,400 | 6.49% | $420/month (existing) | ~Feb 2028 |
-| 3 | Student loan | $8,900 | 0% (interest-free) | $180/month + freed-up CC payment | ~Sept 2028 |
+The Visa column is in addition to the $126 minimum already in the budget. The reserve includes the $1,400 transfer and is reduced by the wills payment.
 
-*Note: Sarah's federal student loan has been interest-free (0%) since April 2023, so it carries no interest cost and sits last in the avalanche. Clearing it early is a cash-flow/simplicity choice, not an interest-saving one — the dollars could equally go to investing once higher-rate debt is gone.*
+## Phase 2: build the reserve (June 2027 to April 2029)
 
-**After credit card is paid off (May 2027):** Redirect that $321/month:
-- $104 → top up Owen's RESP (already done in Phase 1)
-- $217 → emergency fund until it reaches $16,500
+After the Visa is gone, its $126 minimum and the free cash go to the reserve until it reaches $16,000. This is a starter floor of 2 months of core spending ($7,918/month: housing, utilities, transport, loan payments, child care, groceries, phones and insurance), not the full goal. The family's goal, and the usual minimum, is 3 months ($24,000 at today's core spending). The plan stops at the floor first because both jobs are permanent, Marcus has 15 weeks of full-pay sick leave, and the growth goals would otherwise wait years. Once the car loan and student loan are gone, raise the reserve to $24,000. The projection does not model that step, so its growth amounts after that point are an upper bound.
 
-**After emergency fund is full (~Oct 2027):** Redirect $217/month → accelerate student loan payoff
+| Month | Free cash to reserve | Reserve balance |
+|---|---|---|
+| June 2027 | $374 | $9,353 |
+| December 2027 | $374 | $11,597 |
+| February 2028 | $374 | $12,345 |
+| March 2028 | $267 | $12,612 |
+| December 2028 | $267 | $15,015 |
+| April 2029 | $184 | $16,000 |
 
-**After car loan is paid off (Feb 2028):** Redirect $420/month → student loan payoff (accelerated to ~May 2028)
+Free cash drops by about $106 from March 2028 because Lily turns 6 in February 2028 and her child benefit moves to the lower 6-to-17 rate. The projection keeps the July 2026 to June 2027 benefit amounts for later years; CRA recalculates each July from the prior year's income.
 
-**After all consumer debt paid off (~May 2028):** $921/month freed up for investing.
+## Phase 3: grow (from April 2029)
 
-**Total interest saved by avalanche vs. minimum payments: ~$3,200**
+| Goal | Share | From May 2029 | From February 2031 |
+|---|---|---|---|
+| Sarah's TFSA | 40% | $107 | $347 |
+| Marcus's TFSA | 30% | $80 | $260 |
+| Kitchen renovation fund | 30% | $80 | $260 |
+| **Total** | 100% | **$267** | **$867** |
 
-### Investment Optimization
+The amounts in each column add up to the free cash for that month and nothing else is assigned to it. The long-term share goes to Sarah's TFSA, not her RRSP. After her $16,000 child care deduction, Sarah's 2026 taxable income is about $49,000, in the lowest federal (14%) and Ontario (5.05%) brackets, so an RRSP deduction for her is worth about 19% plus the child benefit increase (5.7% of the lower family net income with two children). Marcus's taxable income is in the 20.5% federal and 9.15% Ontario brackets (29.65% combined). If the family wants a deduction now, a spousal RRSP funded by Marcus from his $22,400 room is deducted at his rate and builds savings in Sarah's name; compare it with the TFSA at tax time. Sarah's RRSP room carries forward for years when her income is higher. Tax rates are 2026 rates; confirm them before contributing.
 
-**Sarah's RRSP — Switch from TD Balanced Growth Fund (2.31% MER) to low-cost ETF:**
-- Current: $14,200 in TD Balanced Growth Fund
-- Recommended: Transfer to Questrade or Wealthsimple self-directed RRSP, buy VBAL (Vanguard Balanced ETF, 60/40, MER 0.17%)
-- **Fee savings: ~$304/year now, growing as the account grows**
-- Over 27 years to retirement (Sarah age 58): the fee difference on this $14,200 alone is approximately **$38,000**
-- Action: Open account, request RRSP transfer (Questrade/Wealthsimple handle the paperwork), buy VBAL
+## Debts
 
-**Sarah's TFSA — Move from TD savings (0.05%) to invested:**
-- $3,200 sitting in a savings account earning almost nothing
-- Recommended: Move to same self-directed platform, buy VGRO (80/20 growth ETF, MER 0.17%) — longer time horizon for TFSA
-- This is long-term money — 25+ year horizon supports growth allocation
+| Debt | Balance now | Rate | Payment | Projected payoff |
+|---|---|---|---|---|
+| Visa | $4,200 | 20.99% | $126 + free cash | May 2027 |
+| Student loan | $8,900 | 0% | $180 | December 2030 |
+| Car loan | $18,400 | 6.49% | $420 | January 2031 |
 
-**Marcus's TFSA — GIC maturing Dec 2026:**
-- When the $8,500 GIC matures, invest in VGRO on a self-directed platform
-- Marcus has HOOPP for the conservative/bond portion of his retirement — TFSA can be 100% growth
+The Visa is the only expensive debt and gets every extra dollar. The student loan carries no interest, so paying it early would not save money.
 
-### Emergency Fund Plan
+## Mortgage renewal (June 2027)
 
-| Milestone | Amount | Timeline |
-|-----------|--------|----------|
-| Starting balance | $6,800 | Now |
-| Target | $16,500 | ~Oct 2027 |
-| Monthly contribution | $217 (after CC paid off) | Starting June 2027 |
-| Location | EQ Bank HISA (2.75%) | Already set up |
+Projected balance at renewal: **$407,197**, with about 25 years of amortization left (301 payments). Payment over the same remaining amortization:
 
----
+| Rate | Monthly payment | Change from $2,340 |
+|---|---|---|
+| 3.99% (example rate) | $2,136 | -$204 |
+| 4.49% (example rate) | $2,247 | -$93 |
+| 4.99% (example rate) | $2,362 | $22 |
 
-## Phase 3: Accelerate (2+ years, after debt-free)
+The rates are examples, not quotes. Start comparing offers in March 2027: the current lender's renewal offer, a mortgage broker and a credit union. Switching lenders at maturity has no prepayment penalty. The projection assumes the payment stays at $2,340; if the new payment is lower, keep paying $2,340 or move the difference to the reserve.
 
-**Goal:** Maximize wealth-building. Target retirement at 60/58.
+## Investments
 
-### Monthly Allocation After All Consumer Debt Paid Off (~May 2028)
+- **Sarah's RRSP ($14,200):** move from a 2.31% MER fund to a low-cost balanced ETF in a self-directed or managed account (fee saving about $300 a year at today's balance).
+- **Sarah's TFSA ($3,200 in cash at 0.05%):** keep as cash until the reserve target is met, then invest for the long term.
+- **Marcus's TFSA ($8,500 GIC maturing December 2026):** reinvest; his HOOPP pension already gives him a large fixed-income base.
+- Check current fund MERs, GIC rates and savings rates before acting; this plan does not quote them.
 
-Freed-up cash: $921/month (from debt payments) + continued spending discipline
+## Education savings
 
-| Priority | Allocation | Monthly | Why |
-|----------|-----------|---------|-----|
-| 1 | Sarah's RRSP | $400 | Lower her taxable income, boost CCB, build retirement outside HOOPP |
-| 2 | Marcus's TFSA | $300 | Tax-free growth, no OAS clawback impact in retirement |
-| 3 | Sarah's TFSA | $200 | Max contribution room, tax-free growth |
-| 4 | Kitchen renovation fund | $200 | $25K goal, ~10 years or use windfall |
+| Child | Balance now | Monthly contribution | Projected at 18* | Grants received by 18 |
+|---|---|---|---|---|
+| Lily | $7,500 | $208 | $68,700 | $7,200 |
+| Owen | $1,200 | $104, then $208 from January 2027 | $75,800 | $7,200 |
 
-**Why Sarah's RRSP first:**
-- Sarah's marginal rate: ~29.65% (federal 20.5% + Ontario 9.15%)
-- $400/month RRSP contribution = $4,800/year = ~$1,423 tax refund
-- That tax refund also lowers family net income, potentially increasing CCB by ~$200-400/year
-- Reinvest the refund into the RRSP or TFSA for compound effect
+*Illustrative 5% annual growth, not a forecast. Grants follow the 20% match on the first $2,500 a year per child, with a $7,200 lifetime limit. Owen's unused 2025 and 2026 grant room can be caught up later at up to $1,000 of grant a year.
 
-**Why NOT Marcus's RRSP:**
-- Marcus has HOOPP — one of the best DB pensions in Canada
-- His pension + CPP + OAS will likely put him in a similar or higher bracket in retirement
-- Better to use TFSA (tax-free withdrawals won't trigger OAS clawback)
+## Protection
 
-### Spousal RRSP Consideration
-- Marcus has $22,400 in RRSP room he's not using
-- If Marcus contributes to a Spousal RRSP for Sarah: HE gets the tax deduction at his higher marginal rate (~33.9%), SHE withdraws in retirement at her lower rate
-- Recommendation: Once Phase 2 is complete and there's cash flow, contribute $200/month to a Spousal RRSP in Sarah's name, in addition to her own RRSP contributions. After the 3-year attribution period, the funds are fully Sarah's.
+Insurance needs use the DIME method (debt, income, mortgage, education), rounded to $1,000.
 
----
+| Need | Marcus | Sarah |
+|---|---|---|
+| Consumer debts | $31,500 | $31,500 |
+| Income replacement (80% of take-home, 15 years, less an estimated $500/month survivor pension) | $678,000 | $511,000 |
+| Mortgage | $412,000 | $412,000 |
+| Education ($100,000 per child less RESP savings) | $191,300 | $191,300 |
+| Child care if Sarah dies ($1,500/month for 10 years) | $0 | $180,000 |
+| Final expenses | $12,000 | $12,000 |
+| **Total need** | **$1,324,800** | **$1,337,800** |
+| Existing group coverage | -$184,000 | -$65,000 |
+| **Coverage to buy (rounded)** | **$1,141,000** | **$1,273,000** |
 
-## Retirement Projection
+- Twenty-year level term, convertible. Premium estimates are placeholders until a broker quotes.
+- Sarah's disability policy: own occupation, to age 65, 90-day waiting period. If she pays the premiums herself, benefits are generally not taxable.
+- Group coverage ends with the job; individual policies do not.
 
-### Income Sources at Retirement
+## Retirement outlook
 
-**Assumptions:** Marcus retires at 60, Sarah at 58. Both take CPP at 65, OAS at 65. Returns per FP Canada 2025 guidelines: moderate portfolio ~3.4% real return, 2.1% inflation.
+Marcus hopes to retire at 60 and Sarah at 58. That is 27 years away, and this plan does not project it in detail yet. The next review needs Marcus's HOOPP annual statement and both Service Canada CPP statements.
 
-| Source | Marcus (from age 60) | Sarah (from age 58) | Combined |
-|--------|---------------------|---------------------|----------|
-| HOOPP pension | $36,800/year (est.) | N/A | $36,800 |
-| CPP at 65 | ~$11,400/year (est.) | ~$7,200/year (est.) | $18,600 |
-| OAS at 65 | ~$9,200/year | ~$9,200/year | $18,400 |
-| Sarah's RRSP/RRIF (projected) | N/A | ~$8,500/year drawdown | $8,500 |
-| TFSAs (projected, both) | ~$6,000/year combined | | $6,000 |
-| **Total at age 65** | | | **~$88,300/year** |
+CPP timing with the statement estimates (today's dollars):
 
-**Bridge years (age 58-65):** HOOPP pension starts at 60 for Marcus. Sarah needs 7 years of bridge income (age 58-65) from TFSA and RRSP drawdowns before CPP/OAS kick in.
+| Start age | Marcus | Sarah | Break-even age vs 65 |
+|---|---|---|---|
+| 60 (36% less) | $608 | $384 | about 74 |
+| 65 | $950 | $600 | - |
+| 70 (42% more) | $1,349 | $852 | about 82 |
 
-**Target retirement income:** 70% of pre-retirement = ~$110K gross → ~$88K net. The projection shows they're close but may need to either work to 62/60 instead of 60/58, or increase savings in Phase 3.
+Old Age Security is up to $762.50 a month at 65 to 74 for October to December 2026, adjusted every quarter. Both will qualify for the full amount only with 40 years of Canadian residence after 18.
 
-**Retirement gap:** ~$22K/year shortfall in early retirement years (before CPP/OAS). This can be closed by:
-- Working 2 extra years (retiring at 62/60 instead of 60/58)
-- Increasing TFSA contributions by $150/month starting in Phase 3
-- Taking CPP at 60 with reduced benefit (not recommended — deferring to 65 or 70 is almost always better)
-
-### CPP Timing Recommendation
-
-| Scenario | Marcus Monthly | Sarah Monthly | Break-even vs. 65 |
-|----------|---------------|---------------|--------------------|
-| CPP at 60 | ~$608 (36% reduction) | ~$384 | Age 74 |
-| CPP at 65 | ~$950 (estimated) | ~$600 | Standard |
-| CPP at 70 | ~$1,349 (42% increase) | ~$852 | Age 82 |
-
-**Recommendation:** Both defer CPP to at least 65. If finances allow, Marcus should consider deferring to 70 — it's an 8.4%/year guaranteed, inflation-indexed return. With HOOPP providing a base income, he can afford to wait.
-
----
-
-## RESP Projection
-
-### Lily (age 4, 14 years to post-secondary)
-
-| Item | Value |
-|------|-------|
-| Current balance | $7,500 |
-| Annual contribution | $2,500 |
-| Annual CESG | $500 |
-| CESG captured to date | ~$1,500 (3 years) |
-| Projected balance at 18 (5.5% growth) | ~$68,000 |
-| Estimated 4-year university cost (2040, inflated) | ~$72,000-$95,000 |
-| Status | ✅ On track — may have small gap for expensive programs |
-
-### Owen (age 1, 17 years to post-secondary)
-
-| Item | Value |
-|------|-------|
-| Current balance | $1,200 |
-| Current annual contribution | $1,250 (increasing to $2,500 in Phase 1) |
-| Annual CESG (after increase) | $500 |
-| CESG captured to date | ~$250 (1 year, partial) |
-| CESG catch-up available | Yes — $250 in missed grants can be caught up ($5,000 contribution year = $1,000 CESG, max $1,000 carry-forward per year) |
-| Projected balance at 18 (at $2,500/year + CESG, 5.5% growth) | ~$82,000 |
-| Estimated 4-year university cost (2043, inflated) | ~$80,000-$105,000 |
-| Status | ⚠️ Needs contribution increase (addressed in Phase 1) — then on track |
-
----
-
-## Benefits You May Be Missing
-
-| Program | Est. Annual Value | Status | Action |
-|---------|------------------|--------|--------|
-| Marcus HSA (employer) | $500 | Unused — resets April 1 | Submit eligible receipts immediately |
-| Benefits coordination (massage) | $400+ | Not claiming | Submit Sarah's massage through Marcus's plan |
-| Owen CESG (increase contribution) | $250/year in grants | Partial | Increase RESP to $2,500/year |
-| Sarah's benefits dental | ~$300 | Underused | Book Sarah's dental cleaning (100% covered preventive) |
-| Employer EAP | Free counselling/financial advice | Not using | Available through both employers |
-| Medical Expense Tax Credit | ~$0 currently | N/A | After insurance, their out-of-pocket may not exceed 3% threshold. Revisit if they add insurance premiums. |
-
-**Total estimated value being left on the table: ~$1,450/year**
-
----
-
-## Key CRA Dates for the Chens
+## Key dates
 
 | Date | What | Action |
-|------|------|--------|
-| January 1 | TFSA room resets (+$7,000 each) | Set up annual TFSA contribution |
-| March 1, 2027 | RRSP contribution deadline (for 2026 tax year) | Ensure Sarah's RRSP contributions are in |
-| April 1 | Marcus HSA resets | Use remaining balance before reset |
-| April 30 | Tax filing deadline | File returns to maintain CCB/benefits |
-| July | CCB recalculated based on prior year income | Check new CCB amount |
-| June 2026 | Mortgage renewal | Shop rates, consider accelerated payments |
-| Monthly (20th) | CCB payment | Auto-deposited |
+|---|---|---|
+| November 2026 | Agreed changes start; Form T1213 | Sarah submits T1213 with child care receipts |
+| December 2026 | Marcus's TFSA GIC matures | Reinvest inside the TFSA |
+| January 1, 2027 | New TFSA room ($7,500 each) | No contribution until the reserve is full |
+| March 1, 2027 | RRSP deadline for the 2026 tax year | None planned this year |
+| March 31, 2027 | Health spending account deadline | Submit receipts |
+| March 2027 | Start mortgage renewal shopping | Three quotes |
+| April 30, 2027 | 2026 tax returns due | File on time to keep benefits flowing |
+| June 2027 | Mortgage term ends | Renew or switch |
+| July 2027 | CCB recalculated from 2026 income | Update the budget |
+| February 2028 | Lily turns 6 | Child benefit drops from March |
 
----
+## Figures used, with the period they apply to
 
-## Insurance Action Plan
+| Figure | Value | Applies to |
+|---|---|---|
+| CCB maximum, child under 6 | $8,157/year | July 2026 to June 2027 |
+| CCB phase-out thresholds | $38,237 and $82,847 | July 2026 to June 2027 (2025 income) |
+| CGEB family maximum (couple, two children) | $1,358 | July 2026 to June 2027 |
+| CGEB phase-out starts | $46,432 | July 2026 to June 2027 |
+| TFSA annual limit | $7,000 / $7,500 | 2026 / 2027 |
+| Canada Education Savings Grant | 20% of the first $2,500 a year, $7,200 lifetime | Ongoing |
+| OAS maximum, ages 65 to 74 | $762.50/month | October to December 2026 |
+| Ontario child care fee cap (enrolled providers) | $22/day | In force since January 1, 2025 |
 
-### Immediate Priority: Wills & Powers of Attorney
-- **Action:** Book a lawyer appointment THIS MONTH. Cost: ~$800-$1,500 for both wills + POAs.
-- **Why it's #1:** With two young children and no will, the courts decide who raises Lily and Owen if something happens to both parents. This is more urgent than any financial optimization.
-- **Include:** Guardianship designation, executor appointment, Powers of Attorney for Property and Personal Care for both Marcus and Sarah.
+Sources (checked December 3, 2026):
 
-### Term Life Insurance
-| Who | Coverage Needed | Recommended Product | Est. Monthly Cost |
-|-----|----------------|-------------------|------------------|
-| Marcus | $1,150,000 | 20-year level term, non-smoker | ~$55-70 |
-| Sarah | $1,037,000 | 20-year level term, non-smoker | ~$40-55 |
+- [Canada child benefit amounts and thresholds, July 2026 to June 2027](https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html)
+- [How CRA calculates the CCB (reduction rates)](https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview/canada-child-benefit-we-calculate-your-ccb.html)
+- [Canada Groceries and Essentials Benefit amounts, July 2026 to June 2027](https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit/how-much.html)
+- [Old Age Security amounts, October to December 2026](https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html)
+- [CPP amounts (2026 maximums)](https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html)
+- [RRSP and TFSA limits](https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html)
+- [Ontario child care fee cap ($22/day, enrolled providers)](https://www.canada.ca/en/employment-social-development/news/2026/09/canada-and-ontario-agree-to-four-year-extension-of-canadaontario-canada-wide-early-learning-and-child-care-agreement.html)
+- [Form T1213, request to reduce tax deductions at source](https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t1213.html)
+- [Canada Education Savings Grant](https://www.canada.ca/en/services/benefits/education/education-savings/savings-grant.html)
 
-- **Why 20-year term:** Covers until Lily is 24 and Owen is 21 — through university.
-- **Get convertible policies** so they can convert to permanent later if health changes.
-- **Shop:** Get quotes from an independent broker (shops 30+ insurers) + at least one direct quote. Don't buy mortgage life insurance from the bank — it's decreasing coverage at non-decreasing premiums.
-- **Timeline:** Get quotes this quarter. Apply within 30 days. Temporary coverage starts from application date (conditional receipt).
+## Assumptions
 
-### Disability Insurance for Sarah
-- **Coverage:** Own-occupation, to age 65, 90-day elimination period
-- **Benefit:** ~60% of gross income = ~$3,250/month
-- **Est. cost:** $80-120/month
-- **Why it's critical:** Sarah has ZERO income replacement if she can't work. Marcus's HOOPP pension doesn't help if Sarah is disabled — they need her $4,010/month take-home.
-- **Tax note:** If Sarah pays the premium personally (not through employer), benefits are TAX-FREE when received.
+- The projection is in today's dollars (constant rates). Pay and spending stay at today's levels except for the dated changes above; nothing is indexed for inflation.
+- The child benefit uses the July 2026 to June 2027 rates and the 2025 family income for every year. It changes only when a child moves to an older age band. Real payments are recalculated each July from the previous year's income and indexed rates.
+- The agreed spending changes are counted once, as lower spending. They are separate from the starting monthly shortfall they close.
+- Sarah's 2026 refund equals her 2025 refund ($3,600) and arrives in May 2027. From 2027 the Form T1213 payroll change pays the same tax relief monthly, so the plan assumes no refund after May 2027.
+- No interest is counted on the reserve. Invested balances grow at an illustrative 5% a year.
+- The home is held at $535,000 with no price change. Vehicles lose about 15% of value a year.
+- Insurance premiums and legal fees are estimates until quoted.
 
-### Critical Illness Insurance (Lower Priority)
-- Consider after life and disability are in place
-- $100,000 coverage each: ~$40-60/month per person at their ages
-- Cancer is the most common CI claim (~65%). A diagnosis means treatment costs, time off, and potential income reduction.
-- **Return of Premium rider** makes it effectively free if never claimed (adds ~30-50% to cost but all premiums returned if no claim)
+## Limits of this plan
 
----
-
-## Mortgage Renewal Strategy (June 2026)
-
-Current: $412,000 at 4.89% fixed, $2,340/month, renews June 2026.
-
-### Rate Shopping Plan (Start April 2026)
-1. **Get 3+ quotes** 30-60 days before renewal (April-May):
-   - Current lender (TD) retention rate
-   - Independent mortgage broker (shops 30+ lenders)
-   - At least one credit union
-2. **Present competing offers** to TD — they'll often match to keep you
-3. **DO NOT just sign the renewal letter** — TD's initial offer is almost never the best rate
-
-### Options to Evaluate
-
-| Option | Rate (Est. March 2026) | Monthly Payment | Notes |
-|--------|----------------------|----------------|-------|
-| 5-year fixed | ~3.89-4.50% | $2,180-$2,340 | Predictability, easier budgeting |
-| 5-year variable | ~3.35-3.70% | $2,080-$2,180 | Historically cheaper, but risk of rate spikes |
-| 3-year fixed | ~3.70-4.20% | $2,130-$2,260 | Shorter commitment, renew sooner if rates drop |
-
-*(Rates as of March 2026 — verify at renewal time)*
-
-### Acceleration Strategy
-After consumer debt is paid off (~May 2028), redirect freed cash ($921/month) to mortgage:
-- Even $200/month extra on a $400K mortgage at ~4.5% saves ~$35,000-$45,000 in interest and pays off 3-4 years early
-- Use bi-weekly accelerated payments instead of monthly (equivalent to 1 extra monthly payment/year)
-- Most mortgages allow 10-20% annual lump sum prepayment — use tax refunds and bonuses
-
-### Prepayment Penalty Warning
-If breaking the mortgage BEFORE June 2026 renewal (e.g., to switch lenders early):
-- Fixed-rate penalty = GREATER of 3 months interest (~$5,000) or IRD (could be $10,000-$20,000 depending on current rates)
-- **Recommendation:** Wait for renewal in June — no penalty to switch at maturity
-
----
-
-## Investment Optimization (Detailed)
-
-### Sarah's RRSP — Switch from High-Fee Fund
-**Current:** $14,200 in TD Balanced Growth Fund (MER 2.31%)
-**Recommended:** Transfer to Questrade or Wealthsimple, buy VBAL (MER 0.17%)
-
-| Scenario | Fee/Year | 27 Years to Retirement | Total Fees Paid |
-|---------|---------|----------------------|----------------|
-| TD Fund (2.31% MER) | $328 | $14,200 → ~$38,000 | ~$38,000 |
-| VBAL (0.17% MER) | $24 | $14,200 → ~$76,000 | ~$4,600 |
-| **Difference** | **$304/year** | **~$38,000 more** | **~$33,400 saved** |
-
-**Action:** Open self-directed RRSP at Questrade/Wealthsimple. Request in-kind or cash transfer from TD. Buy VBAL. The transfer is free at most discount brokerages (they handle the paperwork).
-
-### Asset Location Strategy (Once Debt-Free)
-| Account | Hold This | Why |
-|---------|----------|-----|
-| Marcus TFSA ($48,500 room) | VEQT (all-equity, high growth) | Tax-free growth on highest-return assets |
-| Sarah TFSA ($53,800 room) | VGRO (growth, 80/20) | Tax-free growth, slightly less volatile |
-| Sarah RRSP ($38,600 room) | VBAL (balanced, 60/40) | Shelters interest/bond income from tax. Bonds are most tax-inefficient. |
-| Marcus RRSP ($22,400 room) | Consider spousal RRSP for Sarah | Marcus's higher rate = bigger deduction. Sarah withdraws at lower rate in retirement. |
-
-### Marcus's TFSA — GIC Maturing Dec 2026
-When the $8,500 GIC matures, invest in VEQT on a self-directed platform:
-- Marcus has HOOPP for conservative/bond portion → TFSA can be 100% equity
-- 25+ year horizon to retirement supports all-equity allocation
-- VEQT: globally diversified, 0.17% MER, one purchase = instant diversification across 13,000+ stocks
-
----
-
-## Tax Filing Optimization
-
-### Annual Tax Strategy
-| Item | Who Claims | Why |
-|------|-----------|-----|
-| Medical expenses | Sarah | Lower 3% of net income threshold ($1,950 vs $2,760) |
-| Charitable donations | Marcus | Higher marginal rate (33.9% vs 29.65%) |
-| Childcare expenses | Sarah | Required by CRA (lower-income spouse) |
-| Student loan interest | N/A | Federal student loans are interest-free since Apr 2023 — no interest paid, nothing to claim |
-| RRSP contributions | Sarah (own RRSP) | Reduces her taxable income, may increase CCB |
-| Spousal RRSP | Marcus contributes to Sarah's | Marcus gets deduction at 33.9%, Sarah withdraws at lower rate in retirement |
-
-### Switch to Wealthsimple Tax (Free)
-- Currently paying $50/year for TurboTax
-- Wealthsimple Tax is free, NETFILE-certified, handles all their filing needs
-- Auto-fill from CRA My Account imports all T-slips automatically
-- Saves $50/year and is equally capable
-
-### Key CRA Dates for the Chens
-| Date | What | Action |
-|------|------|--------|
-| January 1 | TFSA room resets (+$7,000 each) | Set up annual TFSA contribution |
-| March 1, 2027 | RRSP contribution deadline (for 2026 tax year) | Ensure Sarah's RRSP contributions are in |
-| April 1 | Marcus HSA resets | Use remaining balance before reset |
-| April 30 | Tax filing + payment deadline | File returns to maintain CCB/benefits |
-| June 2026 | Mortgage renewal | Shop rates, negotiate, consider acceleration |
-| July | CCB recalculated based on prior year income | Check new CCB amount — RRSP contributions may increase it |
-| Monthly (20th) | CCB payment | Auto-deposited |
-
----
-
-## Verified Reference Data
-
-Tax Year: 2026 | Last verified: March 15, 2026
-
-| Item | Value | Source | Verified |
-|------|-------|--------|----------|
-| Federal lowest bracket | 14% on first $58,523 (reduced from 15%) | canada.ca | ✅ Mar 2026 |
-| RRSP limit (2026) | $33,810 (or 18% of prior-year earned income, whichever is less) | canada.ca | ✅ Mar 2026 |
-| TFSA annual room (2026) | $7,000 | canada.ca | ✅ Mar 2026 |
-| CESG rate | 20% on first $2,500/child ($500 max) | canada.ca | ✅ Mar 2026 |
-| CCB base amounts | $8,157 (under 6) / $6,883 (6-17) | canada.ca | ✅ Mar 2026 |
-| Federal basic personal amount | $16,452 (2026, max) | canada.ca | ✅ Mar 2026 |
-| Ontario basic personal amount | $11,865 (2025 — verify for 2026) | ontario.ca | ✅ Mar 2026 |
-| OAS clawback threshold | $95,323 (2026) | canada.ca | ✅ Mar 2026 |
-| CPP max pensionable earnings (YMPE) | $74,600 (2026) | canada.ca | ✅ Mar 2026 |
-| CPP max monthly benefit at 65 | $1,507.65 (2026) | canada.ca | ✅ Mar 2026 |
-| OAS max monthly (age 65-74) | $751.97 (2026) | canada.ca | ✅ Mar 2026 |
-| CDIC coverage | $100,000 per category per institution | cdic.ca | ✅ Mar 2026 |
-
----
-
-## What This Plan Does NOT Do
-
-This plan is educational guidance, not professional financial advice. The Chens should:
-- Review the insurance recommendations with a licensed insurance broker
-- Get wills and POAs drafted by a lawyer
-- Consult a fee-only financial planner if they want a second opinion on the retirement projection
-- Consult a CPA/tax professional before making major RRSP or investment decisions
-
----
-
-## Plan Version History
-
-| Version | Date | Changes |
-|---------|------|---------|
-| v1.0 | March 14, 2026 | Initial plan created after full interview |
-| v2.0 | March 14, 2026 | Added DIME insurance analysis, mortgage renewal strategy, investment asset location, tax filing optimization |
+This is education and planning support, not licensed financial, tax, legal or insurance advice. Review insurance with a licensed advisor, wills with a lawyer, and tax questions with a tax professional before acting.

@@ -35,7 +35,7 @@ official source (canada.ca is always one) before using it in a calculation, and 
 
 ### Provincial Brackets
 Every province is different, and provincial thresholds are re-indexed annually. Always verify at
-taxtips.ca/taxrates or the provincial government site before quoting. Note two recent structural
+[CRA’s tax brackets](https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html) or the provincial tax authority before quoting. Note two recent structural
 changes captured in `current-figures.md`: **Alberta is no longer effectively flat 10%** (new lower
 bracket on the first ~$60K of income), and **Nova Scotia HST is 14%** (since Apr 1, 2025). Ontario
 still has five brackets plus a surtax — verify the current thresholds; do not quote from memory.
@@ -78,7 +78,7 @@ still has five brackets plus a surtax — verify the current thresholds; do not 
   - Additional CESG for lower income: 10-20% on first $500 contributed
   - Carry-forward: if room exists, contribute $5,000 to get $1,000 CESG (max $1,000/year with catch-up)
   - CESG stops at end of year child turns 17
-  - Age 16-17 restriction: must have contributed $2,000+ before year child turned 16
+  - For CESG at ages 16 and 17, by the end of the year the child turns 15 the RESP must have at least $2,000 of contributions remaining, or at least $100 contributed and not withdrawn in each of any four earlier calendar years (including the year of turning 15). [CRA eligibility rules](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/canada-education-savings-programs-cesp/canada-education-savings-grant-cesg.html).
 - Canada Learning Bond (CLB): $500 initial + $100/year for low-income families, no contribution required
 
 ### FHSA (First Home Savings Account)
@@ -250,7 +250,7 @@ exactly; never construct a URL.
 ### Tax Rules & Limits
 - RRSP/TFSA/FHSA limits: canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html
 - Federal tax brackets: canada.ca — Canadian income tax rates for individuals
-- Provincial brackets: taxtips.ca/taxrates.htm
+- Provincial brackets: https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html
 - Medical Expense Tax Credit: canada.ca/en/revenue-agency/services/forms-publications/publications/rc4065/medical-expenses.html
 - Capital gains: canada.ca — line 12700 taxable capital gains
 
@@ -275,7 +275,7 @@ exactly; never construct a URL.
 
 ### Estate
 - Deemed disposition: canada.ca — what-when-someone-died.html
-- Probate fees: taxtips.ca/willsandestates/probate-fees-by-province-territory.htm (per-province official sources in `references/current-figures.md` — e.g. Ontario ontario.ca/laws/statute/98e34; Manitoba elimination notice manitobacourts.mb.ca)
+- Probate fees: taxtips.ca/willsandestates/probate-fees-by-province-territory.htm (per-province official sources in `references/current-figures.md` — e.g. Ontario ontario.ca/laws/statute/98e34; [Manitoba court fees](https://www.manitobacourts.mb.ca/court-of-queens-bench/procedure-rules-and-forms/fees/))
 
 ### Self-Employed
 - HSA eligibility: canada.ca — warning-buyer-beware-health-spending-accounts

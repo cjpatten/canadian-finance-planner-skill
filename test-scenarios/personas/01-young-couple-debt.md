@@ -1,6 +1,7 @@
 # Persona 1: Marcus & Sarah Chen — Young Couple with Kids and Moderate Debt
 
 ## Demographics
+- Figures as of October 31, 2026 (the same fictional family as `demo-sample-plan/`)
 - Marcus Chen, age 33 (born 1993), Sarah Chen, age 31 (born 1995)
 - Married since 2020, first marriage for both
 - Children: Lily (age 4, born 2022), Owen (age 1, born 2025)
@@ -15,32 +16,31 @@
   - Employer benefits: family health/dental (80% paramedical $500/practitioner/year, $2,000 dental/person), life 2x salary ($184K), STD 100% 15 weeks, LTD 66%, AD&D 1x, HSA $500 (resets April 1)
   - Union dues: $87/month
 - Sarah: $65,000 gross, office manager at dental clinic (permanent, private sector)
-  - Net take-home: $4,010/month (biweekly)
+  - Net take-home: $4,175/month (biweekly)
   - Benefits: individual health/dental (not family), life 1x salary ($65K), no STD/LTD, no pension, no HSA
-- CCB: $1,040/month (~$520/child)
-- Quarterly benefit income (CCB-related top-up): $976/year ($244/quarter)
-- GST/HST Credit: $0 (income too high)
+- CCB: $617/month (July 2026 notice; 2025 adjusted family net income $133,600)
+- Canada Groceries and Essentials Benefit (formerly GST/HST credit): $0 (family income too high)
 - Ontario Trillium: $0 (income too high)
 - No side hustle, no rental income, no investment income
 
 ## Monthly Expenses
 ### Fixed ($6,779)
-- Mortgage: $2,340 (4.89% fixed, 25-year amort, renews June 2026)
+- Mortgage: $2,340 (4.89% fixed, 5-year term ends June 2027, about 25 years 8 months of amortization left)
 - Property tax: $375 ($4,500/year through mortgage)
 - Home insurance: $142 ($1,700/year)
-- Car loan (2023 Honda CR-V): $420 (6.49%, 36 months remaining)
+- Car loan (2023 Honda CR-V): $420 (6.49%, about 51 months remaining at this payment)
 - Auto insurance (2 cars): $385 ($230 CR-V + $155 Corolla)
 - Gas/fuel: $340 (two cars, Marcus commutes 25 min)
 - Credit card minimum: $126 (TD Visa, 20.99%)
-- Student loan (Sarah, Ontario provincial portion): $180 (floating ~5.45%; federal portion is 0%)
+- Student loan (Sarah, federal Canada Student Loan): $180 (0% interest)
 - Childcare Lily (before/after school, JK): $680
-- Childcare Owen (licensed home daycare): $1,100
+- Childcare Owen (private home daycare, not enrolled in the $22/day program): $1,100
 - Phone (2 lines): $145 (Marcus $80, Sarah $65)
 - Internet: $85 (Rogers 500 Mbps)
 - Streaming: $62 (Netflix $17, Disney+ $12, Spotify $17, Crave $16)
 - Union dues: $87
-- RESP Lily: $208 ($2,500/year — full CESG)
-- RESP Owen: $104 ($1,250/year — only partial CESG)
+- RESP Lily: $208 ($2,496/year)
+- RESP Owen: $104 ($1,248/year)
 - Life/disability insurance (personal): $0 — none
 
 ### Variable ($2,825)
@@ -71,10 +71,10 @@
 ## Debts
 | Debt | Balance | Rate | Monthly Payment | Type |
 |------|---------|------|-----------------|------|
-| Mortgage | $412,000 | 4.89% fixed | $2,340 | Joint, renews June 2026 |
+| Mortgage | $412,000 | 4.89% fixed | $2,340 | Joint, term ends June 2027 |
 | Car loan (CR-V) | $18,400 | 6.49% | $420 | Marcus |
 | TD Visa | $4,200 | 20.99% | $126 min | Sarah |
-| Student loan (Ontario, provincial portion) | $8,900 | ~5.45% floating | $180 | Sarah |
+| Student loan (federal) | $8,900 | 0% | $180 | Sarah |
 
 No payday loans, no BNPL, no CRA debt, no collections.
 

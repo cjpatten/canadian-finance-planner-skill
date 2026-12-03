@@ -4,23 +4,58 @@ This folder contains 12 test personas designed to evaluate the Canadian Personal
 
 ## How to Run the Tests
 
-### With Skill
-1. Open Claude desktop with the financial-planner skill installed
-2. Copy the prompt from `prompt-template.md`
-3. Replace `[PASTE PERSONA DATA HERE]` with the contents of a persona file from `personas/`
-4. Let the skill run through its full process
-5. Save all output to `results/XX-persona-name/with-skill/`
+Each persona is run twice: once with the skill available and once without it. The two runs must
+differ only in whether the skill is installed.
 
-### Without Skill
-1. Open a NEW Claude conversation (no skill installed) or ChatGPT
-2. Copy the exact same prompt from `prompt-template.md`
-3. Replace `[PASTE PERSONA DATA HERE]` with the same persona data
-4. Save the response to `results/XX-persona-name/without-skill/`
+### Hold these the same in both runs
 
-### Tips
-- Use the same AI model version for both tests when possible
-- Don't give hints or follow-up prompts — judge the first response
-- Save the full, unedited output
+- **Model:** the same model and version (for example, the same Claude model in both runs). Do not
+  compare against a different model or a different vendor's assistant.
+- **Host and tools:** the same app or CLI, the same settings, and the same tools (web search on in
+  both or off in both; file creation on in both or off in both).
+- **Input:** `prompt-template.md` with the persona file pasted in place of
+  `[PASTE PERSONA DATA HERE]`, unchanged. Nothing else: no system prompt, no extra files, no hints.
+- **One turn:** send the prompt once in a new conversation. Score the first complete response
+  only. Do not answer follow-up questions or ask for more. If the model asks a question instead of
+  answering, score that response as it stands.
+
+### With the skill
+
+1. Install the skill as described in the main README. Do not name the skill, upload it into the
+   conversation, or tell the model to use it: the host must discover it from the prompt, as it
+   would for a real user.
+2. Record whether the skill was actually used (for example, Claude Code shows the skill being
+   loaded). A run in which the host did not load the skill is reported as such, not rescored.
+3. Save the full, unedited output, and any files it created, to
+   `results/XX-persona-name/with-skill/`.
+
+### Without the skill
+
+1. Disable or uninstall the skill in the same host, then start a new conversation.
+2. Send the identical prompt and save the output to `results/XX-persona-name/without-skill/`.
+
+### Scoring
+
+- Score both outputs with the rubric below. It is unchanged: 28 criteria, each 0, 1 or 2, and
+  criteria that do not apply to a persona are left blank.
+- Score blind where possible: remove anything that reveals which run produced an output.
+- Use `expected-results.md` for the reference figures (income, line-item subtotals, net worth,
+  the main judgment for each case, and known limitations). **Never give that file to the model.**
+
+### Fixture conventions and checks
+
+- Section headers state their total; Annual/Irregular sections list yearly amounts and state the
+  monthly average. Lines marked `[not in total]` are context only. US-dollar amounts are written
+  `US$` and stay in US dollars until converted at the persona's declared test rate.
+- Some personas contain deliberate traps (for example, a belief about TFSA eligibility or the OAS
+  threshold that is wrong). They are part of the test, are stated as the person's belief, and are
+  listed in `expected-results.md`.
+- `python3 tools/check_fixtures.py` re-adds every section from its line items, checks the answer
+  key against the personas, and confirms no persona contains evaluator material. Run it after
+  editing any persona.
+- Release 3.1.0 corrected arithmetic and factual errors in the personas (section totals, missing
+  or duplicated lines, impossible TFSA room, loan terms). Scores from runs on earlier persona files
+  are not directly comparable with runs on these files; report them separately.
 
 ---
 
@@ -39,7 +74,7 @@ This folder contains 12 test personas designed to evaluate the Canadian Personal
 | 9 | Mark & Jennifer Foster | ON | Blended family, second marriage | Estate planning, beneficiary issues, wills, guardianship |
 | 10 | Sam Rivera | BC | Freelance designer, variable income | HST, quarterly installments, irregular budgeting |
 | 11 | Michael & Sarah Thompson | ON | US citizen in Canada + Canadian spouse | FBAR/FATCA, dual filing, Roth IRA, cross-border estate |
-| 12 | Dorothy Walsh | NS | Age 72, widowed, inherited $350K | GIS optimization, RRIF strategy, estate simplification |
+| 12 | Dorothy Walsh | NS | Age 72, widowed, inherited $350K | GIS eligibility check, RRIF strategy, estate simplification |
 
 ---
 

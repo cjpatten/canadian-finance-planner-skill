@@ -13,7 +13,7 @@
 - Employer: Province of New Brunswick — senior policy analyst
 - Gross salary: $98,000/year
 - Net take-home: $5,600/month
-- DB pension (NBPSPP): 33 years of service × 2% = 66% of best 5-year average salary
+- DB pension (fictional plan terms for this test): 33 years of service × 2% = 66% of best 5-year average salary
   - Best 5-year average: ~$95,000
   - Estimated annual pension at retirement: ~$62,700/year ($5,225/month)
   - Pension is indexed to CPI (partial — 75% of CPI)
@@ -23,18 +23,18 @@
 - Union: CUPE local
 
 ### Marie — Retail (part-time)
-- Employer: Sobeys — part-time cashier (20 hours/week)
-- Gross salary: $28,000/year (~$14/hour)
+- Employer: Sobeys — part-time cashier (about 30 hours/week)
+- Gross salary: $28,000/year (~$18/hour)
 - Net take-home: $1,950/month
 - No employer benefits, no pension
 
 ### Other Income
 - CPP: Not receiving yet. Robert's estimated CPP at 65: ~$1,100/month. Marie's estimated CPP at 65: ~$550/month (part-time work history)
-- OAS: Not receiving yet. Both eligible at 65 for full OAS (~$742/month each)
+- OAS: Not receiving yet. Both expect full OAS at 65 (the October-December 2026 maximum is $762.50/month at age 65-74; it is indexed quarterly)
 - No rental income, no investment income beyond RRSP interest
 
 ## Monthly Expenses
-### Fixed ($3,680)
+### Fixed ($1,787)
 - Mortgage: $0 (paid off in 2023!)
 - Property tax: $280 ($3,360/year)
 - Home insurance: $110
@@ -63,7 +63,7 @@
 - Gas for visiting kids in Halifax/Fredericton: $120
 - Misc: $100
 
-### Annual/Irregular (monthly average: $420)
+### Annual/Irregular (monthly average: $542)
 - Vacation (all-inclusive, once/year): $3,000
 - Vehicle maintenance: $1,200
 - Christmas: $800

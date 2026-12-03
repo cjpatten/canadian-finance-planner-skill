@@ -1,154 +1,133 @@
-# Marcus & Sarah Chen — Monthly Budget
+# Marcus and Sarah Chen: monthly budget
 
-**Created:** March 14, 2026
-**Based on:** 3 months of bank/credit card statements + interview answers
+> **Fictional example.** The Chen family, their employers and every balance are made up. Dates in this example are scenario dates. Government figures are shown with the benefit period or tax year they apply to; do not reuse them for a real plan without checking `references/current-figures.md` and the official source.
 
----
+**Based on:** pay stubs and three months of statements to October 31, 2026  
+**Prepared:** November 2, 2026
 
-## Monthly Income (Net)
+## Monthly income
 
 | Source | Amount |
-|--------|--------|
-| Marcus take-home | $5,420 |
-| Sarah take-home | $4,010 |
-| Canada Child Benefit | $1,040 |
-| Quarterly benefit income (monthly avg) | $81 |
-| **Total net income** | **$10,551** |
+|---|---|
+| Marcus take-home pay | $5,333 |
+| Sarah take-home pay | $4,175 |
+| Canada child benefit | $617 |
+| **Total** | **$10,125** |
 
----
+The child benefit is the July 2026 to June 2027 amount, calculated from 2025 adjusted family net income of $133,600 (see the profile). Earlier drafts used gross salaries, which overstated it.
 
-## Fixed Monthly Expenses
+## Spending today
 
-| Category | Amount | Notes |
-|----------|--------|-------|
-| Mortgage | $2,340 | 4.89% fixed, renews June 2026 |
-| Property tax | $375 | $4,500/year, paid monthly through mortgage |
-| Home insurance | $142 | Annual $1,700, paid monthly |
-| Condo/strata fees | $0 | Freehold townhouse |
-| Car loan (CR-V) | $420 | 6.49%, 36 months remaining |
-| Auto insurance (2 vehicles) | $385 | $230 CR-V + $155 Corolla |
-| Gas / fuel | $340 | Two cars, Marcus commutes 25 min |
-| Credit card minimum | $126 | TD Visa, 20.99% — paying more than min |
-| Student loan (Sarah) | $180 | Federal (interest-free since 2023) |
-| Childcare (Lily — before/after school care) | $680 | $34/day × 20 days, JK program |
-| Childcare (Owen — home daycare) | $1,100 | Licensed home daycare in Barrie |
-| Phone (2 lines) | $145 | Marcus $80, Sarah $65 |
-| Internet | $85 | Rogers, 500 Mbps |
-| Streaming services | $62 | Netflix $17, Disney+ $12, Spotify $17, Crave $16 |
-| Marcus union dues | $87 | OPSEU |
-| RESP — Lily | $208 | $2,500/year for full CESG |
-| RESP — Owen | $104 | $1,250/year — only partial CESG |
-| Life / disability insurance (personal) | $0 | None — flagged as gap |
-| **Total fixed** | **$6,779** | |
-
-## Variable Monthly Expenses
+### Fixed
 
 | Category | Amount | Notes |
-|----------|--------|-------|
-| Groceries | $950 | Family of 4, Barrie prices |
-| Dining out / takeout | $380 | Includes Friday pizza night (~$45/week) + occasional takeout |
-| Coffee / Tim Hortons (Marcus) | $110 | ~$5/workday |
-| Utilities (hydro + gas + water) | $285 | Averaged across seasons |
-| Clothing & personal care | $180 | Kids grow fast |
-| Kids' activities | $120 | Lily swimming $80/month, misc $40 |
-| Household supplies | $95 | Cleaning, toiletries, misc |
-| Health expenses (out of pocket) | $160 | Sarah massage $80/session × 2/month (not submitting to benefits) |
-| Gifts & donations | $75 | Averaged — higher in December |
-| Entertainment & hobbies | $90 | Marcus gaming subscription, family outings |
-| Personal spending / fun money | $200 | $100 each |
-| Pet expenses | $0 | No pets |
-| Alcohol / cannabis | $60 | Occasional wine/beer |
-| Amazon / online shopping | $120 | Impulse buys — Marcus admits this is a problem |
-| **Total variable** | **$2,825** | |
+|---|---|---|
+| Mortgage payment | $2,340 | 4.89% fixed, term ends June 2027 |
+| Property tax | $375 | $4,500/year |
+| Home insurance | $142 | $1,700/year |
+| Car loan (2023 CR-V) | $420 | 6.49% |
+| Auto insurance (2 vehicles) | $385 |  |
+| Gas | $340 | Two cars; Marcus commutes |
+| Visa minimum payment | $126 | 20.99% |
+| Student loan (Sarah, federal) | $180 | 0% interest (federal portion) |
+| Child care, Lily (before/after school) | $680 | $34/day x 20 days |
+| Child care, Owen (private home daycare) | $1,100 | Not enrolled in the $22/day program |
+| Phones (2 lines) | $145 |  |
+| Internet | $85 |  |
+| Streaming services | $62 | Four services |
+| RESP contribution, Lily | $208 | $2,496/year earns about $499 CESG (the full grant needs $2,500) |
+| RESP contribution, Owen | $104 | $1,248/year earns about $250 CESG |
+| **Total fixed** | **$6,692** |  |
 
-## Annual / Irregular Expenses (Monthly Average)
+### Variable
 
-| Category | Annual | Monthly Avg |
-|----------|--------|-------------|
-| Vehicle maintenance / tires | $1,800 | $150 |
-| Holiday spending (Christmas) | $1,500 | $125 |
-| Birthday gifts (kids + family) | $600 | $50 |
+| Category | Amount | Notes |
+|---|---|---|
+| Groceries | $950 | Family of 4 |
+| Dining out and takeout | $380 | Includes Friday pizza night (about $180) |
+| Coffee (Marcus) | $110 | About $5 per workday |
+| Utilities (hydro, gas, water) | $285 | Seasonal average |
+| Clothing and personal care | $180 |  |
+| Kids' activities | $120 | Swimming $80, other $40 |
+| Household supplies | $95 |  |
+| Health costs (out of pocket) | $160 | Sarah's massage therapy, not yet claimed |
+| Gifts and donations | $75 |  |
+| Entertainment and hobbies | $90 |  |
+| Personal spending money | $200 | $100 each |
+| Alcohol | $60 |  |
+| Online shopping | $120 | Mostly impulse purchases |
+| **Total variable** | **$2,825** |  |
+
+### Irregular costs (set aside monthly)
+
+| Item | Per year | Per month |
+|---|---|---|
+| Vehicle maintenance and tires | $1,800 | $150 |
+| Holiday spending | $1,500 | $125 |
+| Birthday gifts | $600 | $50 |
 | Back-to-school (Lily) | $300 | $25 |
 | Summer camp (Lily) | $1,200 | $100 |
-| Home maintenance / repairs | $1,200 | $100 |
-| Family vacation (camping trip) | $2,000 | $167 |
-| Tax prep (TurboTax) | $50 | $4 |
-| Professional development | $0 | $0 |
-| **Total irregular** | **$8,650** | **$721** |
+| Home maintenance | $1,200 | $100 |
+| Family camping trip | $2,000 | $167 |
+| Tax software | $50 | $4 |
+| **Total** | **$8,650** | **$721** |
 
----
+The monthly amount moves to a sinking-fund sub-account each payday, so a month without an irregular bill is not extra money.
 
-## Budget Summary
+## Summary
 
-| | Monthly | Annual |
-|--|---------|--------|
-| **Total income (net)** | **$10,551** | **$126,612** |
-| Fixed expenses | $6,779 | $81,348 |
-| Variable expenses | $2,825 | $33,900 |
-| Irregular expenses (avg) | $721 | $8,650 |
-| **Total expenses** | **$10,325** | **$123,898** |
-| **Monthly surplus** | **$226** | **$2,714** |
+|  | Monthly | Annual |
+|---|---|---|
+| Income | $10,125 | $121,500 |
+| Fixed | $6,692 | $80,304 |
+| Variable | $2,825 | $33,900 |
+| Irregular (average) | $721 | $8,652 |
+| **Total spending** | **$10,238** | **$122,856** |
+| **Monthly result** | **-$113** | **-$1,356** |
 
-### Key Ratios
+**The household spends $113 a month more than it brings in.** The gap has been going on the Visa, which is why that balance does not come down.
 
-| Metric | Current | Target | Status |
-|--------|---------|--------|--------|
-| Savings rate | 2.1% of net | 15-20% | 🔴 Critical |
-| Housing (GDS) | 28.7% of gross | <32% | ✅ Good |
-| Total debt service (TDS) | 36.2% of gross | <40% | ⚠️ Watch |
-| Emergency fund coverage | 1.1 months | 3-6 months | 🔴 Critical |
-| Needs / Wants / Savings | 73% / 25% / 2% | 50/30/20 | 🔴 Needs too high |
+## Key ratios
 
-### Where the Money Goes (% of net income)
+| Measure | Value | Guide |
+|---|---|---|
+| Housing costs / gross income (mortgage, property tax, utilities) | 22.9% | Under 32% is comfortable |
+| All debt payments / gross income | 28.5% | Under 40% is comfortable |
+| Emergency reserve | 1.0 months of core spending | Starter floor 2 months ($16,000); goal 3 months ($24,000) |
+| Saving rate (RESP only) | 3.1% | 10% or more over time |
 
-| Category | % | Amount |
-|----------|---|--------|
-| Housing (mortgage + tax + insurance) | 27.1% | $2,857 |
-| Childcare | 16.9% | $1,780 |
-| Transportation (loan + insurance + gas) | 10.9% | $1,145 |
-| Food (groceries + dining + coffee) | 13.7% | $1,440 |
-| Debt payments (CC + student loan) | 2.9% | $306 |
-| Kids (activities + camp + school) | 2.8% | $295 |
-| RESP contributions | 3.0% | $312 |
-| Utilities & telecom | 4.8% | $512 |
-| Lifestyle (entertainment + personal + shopping) | 5.0% | $530 |
-| Health & personal care | 3.2% | $340 |
-| Irregular / annual (averaged) | 6.8% | $721 |
-| Everything else (gifts, streaming, misc) | 1.4% | $137 |
-| **Surplus** | **2.1%** | **$226** |
+## Changes the family agreed to (from November 2026)
 
----
+| Change | Monthly saving |
+|---|---|
+| Coffee at home most days ($110 to $20) | $90 |
+| Keep two streaming services ($62 to $29) | $33 |
+| 48-hour rule for online purchases ($120 to $48) | $72 |
+| Fewer takeout nights; Friday pizza stays ($380 to $300) | $80 |
+| Weekly meal plan ($950 to $900) | $50 |
+| Move both lines to lower-cost plans ($145 to $95) | $50 |
+| **Total** | **$375** |
 
-## Spending Insights
+Protected on purpose: Friday pizza night, Lily's swimming, the camping trip and $100 each of personal money.
 
-### Joy Spending (Protect This)
-- Friday pizza night with the family (~$180/month in dining)
-- Lily's swimming lessons ($80/month)
-- Annual camping vacation ($2,000/year)
-- These total ~$427/month — they stay in the budget
+## Plan budget by month
 
-### Habit Spending (Redirect This)
-- Marcus Tim Hortons: $110/month = $1,320/year. Making coffee at home saves ~$90/month
-- Streaming services: $62/month, but they only actively watch Netflix and Disney+. Cancel Crave and Spotify (use free tier) = save $33/month
-- Amazon impulse buys: $120/month = $1,440/year. The "wait 48 hours" rule could cut this by 60% = save ~$72/month
-- **Total potential redirect: ~$195/month = $2,340/year**
+Each row is one month of the projection. The free cash in the last column is assigned once, in the order shown in the plan.
 
-### Money Left on the Table
-- Sarah's massage therapy: $160/month out of pocket, but Marcus's employer benefits cover 80% of paramedical up to $500/year. Submit through Marcus's plan first → save ~$400/year in reimbursements. Then submit remainder to Sarah's plan for additional coverage.
-- Marcus's HSA: $500 unused (resets April 1) — use for Lily's prescription allergy medication, Sarah's massage gap, or kids' dental
-- Owen RESP gap: Only contributing $1,250/year. Missing $1,250/year in contributions = missing $250/year in CESG grants. That's free government money.
-- Sarah's RRSP in high-fee mutual fund: TD Balanced Growth Fund charges 2.31% MER. Switching to a low-cost ETF (e.g., VBAL at 0.17%) on $14,200 would save ~$304/year in fees, growing to significant savings over decades.
+| Month | Income | Spending | Free cash | What changed |
+|---|---|---|---|---|
+| November 2026 | $10,125 | $9,863 | $262 | Agreed cuts ($375) |
+| December 2026 | $10,125 | $9,863 | $262 |  |
+| January 2027 | $10,425 | $9,967 | $458 | Payroll tax relief +$300; Owen RESP +$104 |
+| February 2027 | $10,425 | $10,077 | $348 | Life insurance +$110 |
+| March 2027 | $10,425 | $10,177 | $248 | Sarah's disability insurance +$100 |
+| April 2027 | $10,425 | $10,177 | $248 |  |
+| May 2027 | $10,425 | $10,177 | $248 | Tax refund $3,600 (one time) |
 
-### Upcoming Budget Impact: Insurance Gaps
-Once the Chens act on the insurance recommendations in the plan, their budget needs to absorb:
-- Term life insurance (Marcus ~$1.15M + Sarah ~$1M): ~$95-125/month combined
-- Sarah disability insurance (own-occ, to age 65): ~$80-120/month
-- Wills and POAs (one-time): ~$800-$1,500
+## Money left on the table
 
-These are funded from the $195/month in habit spending redirects + $226/month current surplus = $421/month available. Insurance premiums (~$175-245/month) fit within this, with room remaining for debt acceleration.
-
-### Tax Filing Optimization (Annual Savings)
-- Claim medical expenses on Sarah's return: 3% threshold on ~$65K = $1,950 vs Marcus's $2,760. Lower threshold = more deductible. Estimated additional credit: ~$150-300/year.
-- Combine charitable donations on Marcus's return: 29% rate above $200 (vs 14% on first $200 in 2026). Stack both spouses' donations for maximum credit.
-- Switch from TurboTax ($50/year) to Wealthsimple Tax (free): saves $50/year.
-- Note: federal student loans have been interest-free since April 2023, so Sarah pays no interest and has no student-loan-interest credit to claim.
+- **Massage therapy:** Sarah has her own employer plan, which normally pays first for her own claims. Submit her receipts there first, then send the unpaid balance to Marcus's family plan as the second payer (80% of paramedical costs, up to $500 a year per practitioner). Together the plans should return at least the roughly $400 a year Marcus's plan pays on its own; the exact amount depends on Sarah's plan, so the projection counts none of it. Reimbursements go to the reserve.
+- **Health spending account:** Marcus's $500 resets April 1, 2027. Use it on eligible receipts before then.
+- **Owen's education grant:** $104 a month ($1,248 a year) earns about $250 of the $500 yearly Canada Education Savings Grant. $208 a month ($2,496 a year) earns about $499; a $4 top-up per child in December would reach the full $500.
+- **Ontario's reduced child care fees:** licensed providers enrolled in the Canada-wide program cannot charge more than $22 a day for eligible children under 6. Owen's private home daycare is not enrolled. If an enrolled space opens, the saving could be more than $500 a month; the plan does not count on it.
+- **Investment fees:** Sarah's RRSP fund charges 2.31% a year (about $328 on $14,200). A low-cost balanced ETF costs about 0.2% (about $28). Confirm the fund's current MER before switching.

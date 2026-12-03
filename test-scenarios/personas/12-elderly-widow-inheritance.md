@@ -12,24 +12,26 @@
 ### Before Frank's Death (for context)
 - Frank's pension (municipal worker, 35 years): $3,200/month
 - Frank's CPP: $1,150/month
-- Frank's OAS: $742/month
+- Frank's OAS: ~$742/month (full age 65-74 rate at the time)
 - Dorothy's CPP: $420/month (limited work history — mostly part-time/homemaker)
-- Dorothy's OAS: $751.97/month (age 65–74 rate; see current-figures.md)
+- Dorothy's OAS: ~$742/month (same full rate at the time)
 - Dorothy's GIS: $0 (combined income too high with Frank alive)
-- Combined: ~$6,264/month
+- Combined: ~$6,254/month
 
-### After Frank's Death (current)
+### After Frank's Death (current, December 2026)
 - Frank's pension survivor benefit (60%): $1,920/month
-- CPP survivor's benefit: ~$650/month (combined with her own CPP, capped)
-- Dorothy's own CPP: included in combined amount above → total CPP ~$780/month
-- Dorothy's OAS: $751.97/month (age 65–74 rate)
-- Dorothy's GIS: likely now eligible — individual income dropped significantly
-  - Estimated GIS: ~$500-700/month (needs calculation based on new income level)
-- Interest from Frank's life insurance payout (invested in GICs): ~$350/month
-- **Estimated new monthly income: ~$3,802 + potential GIS**
+- CPP: her own retirement pension plus the CPP survivor's pension, ~$780/month in total
+  (Service Canada's combined-benefit rules limit the total; take the figure from her statement)
+- Dorothy's OAS: $762.50/month (October-December 2026 maximum, age 65-74)
+- Dorothy's GIS: a friend told her she probably qualifies now and guessed $500-700/month.
+  She has not applied. (Her own income from the survivor pension, CPP, interest and RRIF
+  withdrawals has to be compared with the single GIS income limit before anyone promises this.)
+- Interest from Frank's life insurance payout ($150,000 GIC at 3.5%): ~$437/month equivalent,
+  paid at maturity
+- **Estimated new monthly income: ~$3,900 before any GIS and before RRIF withdrawals**
 
 ## Monthly Expenses
-### Fixed ($2,150)
+### Fixed ($1,550)
 - Mortgage: $0 (paid off 2010)
 - Property tax: $285 ($3,420/year — NS has senior property tax rebate, hasn't applied)
 - Home insurance: $130
@@ -56,11 +58,11 @@
 - Personal care: $40
 - Entertainment: $40 (books, bingo at community centre)
 
-### Annual/Irregular (monthly average: $250)
+### Annual/Irregular (monthly average: ~$208)
 - Home maintenance/repairs: $1,500 (old house — always something)
 - Vehicle maintenance: $600
 - Christmas: $400
-- Property tax (NS senior rebate — hasn't claimed): could save $200-400/year
+- Property tax (NS seniors' property tax rebate — hasn't claimed; amount depends on income, check eligibility) [not in total]
 
 ## Debts
 - $0 — no debts of any kind
@@ -79,7 +81,7 @@
 ### Registered Accounts
 - Dorothy's RRSP: $0 (never had one — limited earned income history, no room)
 - Frank's RRSP → rolled to Dorothy's RRIF: $95,000 (BMO mutual fund, MER 2.2%)
-  - Mandatory minimum RRIF withdrawal: ~$5,300/year at age 72 (5.40%)
+  - Mandatory minimum RRIF withdrawal: ~$5,130/year at age 72 (5.40% of $95,000)
 - Dorothy's TFSA: $15,000 (BMO GIC). Room: $94,000
 - Frank's TFSA: rolled to Dorothy tax-free: $45,000 (BMO GIC)
   - Dorothy's successor holder — can keep as her own TFSA
@@ -90,12 +92,12 @@
 - 2018 Toyota Corolla: ~$8,000
 - Frank's tools/workshop equipment: ~$3,000
 
-### Total Net Worth: ~$910,000
+### Total Net Worth: ~$916,000 (RRIF counted before tax)
 
 ## Insurance & Protection
 - Frank's life insurance: already paid out ($150K — term expired at payout, no ongoing coverage)
 - Dorothy: no life insurance, no disability
-- NS Pharmacare: enrolled (Senior Pharmacare program — $600/year premium, covers most Rx)
+- NS Pharmacare: enrolled in the Seniors' Pharmacare Program (pays an annual premium; covers most Rx)
 - No private health insurance beyond Pharmacare
 - **Estate planning:**
   - Frank's will: executed — everything went to Dorothy (simple, no complications)
@@ -113,7 +115,7 @@
 - "My POAs name Frank. If I fall and hit my head tomorrow, who makes decisions for me?"
 
 ### Short-term
-- Get GIS (could be $500-700/month — significant for her)
+- Find out whether she qualifies for GIS, and apply if she does
 - Update will and POA immediately
 - Move the $115K from savings (0.5%) to something better but SAFE
 - Understand what's in Frank's mutual funds (MER 2.2% — is she paying too much?)
@@ -135,7 +137,7 @@
 - Does NOT want stocks, ETFs, or anything she can't understand
 
 ### Emotional state
-- Grieving (husband died 2 months ago)
+- Grieving (husband died in January 2026)
 - Overwhelmed by financial decisions she's never made before
 - Frank handled everything — she doesn't know how to read a bank statement
 - Grateful for any help that explains things simply

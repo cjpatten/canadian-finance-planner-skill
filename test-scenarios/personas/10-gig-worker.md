@@ -30,12 +30,12 @@
 - Contributing to pension (mandatory)
 
 ### Other Income
-- Provincial benefit / tax credit income (BC): ~$504/year
-- GST/HST Credit: ~$300/year (combined income borderline)
+- Provincial benefit / tax credit income (BC): none (the BC climate action tax credit has ended)
+- Canada Groceries and Essentials Benefit (formerly GST/HST credit): $0 (family net income too high)
 - No rental, investment, or other income
 
 ## Monthly Expenses
-### Fixed ($3,650)
+### Fixed ($3,600)
 - Rent: $2,100 (1-bedroom, Victoria — expensive market)
 - Renter's insurance: $40
 - Sam's phone: $70
@@ -46,11 +46,12 @@
 - Gas: $160
 - Sam's software subs (Adobe, Figma, etc.): $200
 - Streaming: $45 (Spotify, Netflix, Crave)
-- Alex's pension contribution: included in payroll (not a separate expense)
+- Alex's pension contribution: included in payroll (not a separate expense) [not in total]
 - Sam's professional insurance: $75/month ($900/year — errors & omissions)
+- Sam's student loan: $150
 - Gym: $50 (Sam — climbing gym)
 
-### Variable ($2,200)
+### Variable ($2,120)
 - Groceries: $750
 - Dining out / coffee shops (Sam works from coffee shops sometimes): $350
 - Clothing: $100
@@ -63,19 +64,19 @@
 - Ferry to Vancouver (monthly average): $60
 - Misc: $180
 
-### Annual/Irregular (monthly average: $400)
+### Annual/Irregular (monthly average: $525)
 - Vacation: $3,000
 - Christmas: $800
 - Equipment upgrade (computer/monitor): $1,000 (every 2-3 years, averaged)
 - Professional development: $1,200
 - Emergency vet (cat — Mochi): $300 average
-- Sam's estimated tax installments: currently NOT paying (files once/year and owes)
+- Sam's estimated tax installments: currently NOT paying (files once/year and owes) [not in total]
 
 ## Debts
 | Debt | Balance | Rate | Monthly Payment |
 |------|---------|------|-----------------|
 | Alex's car loan | $14,000 | 4.49% | $380 |
-| Sam's student loan (BC, provincial portion) | $12,000 | 5.45% floating | $150 |
+| Sam's student loan (BC, provincial portion) | $12,000 | 0% (B.C. student loans have been interest-free since August 1, 2019) | $150 |
 | Sam's CRA balance owing (2025 taxes) | $3,200 | prescribed rate | $0 (hasn't set up plan) |
 
 No credit card debt (but Sam sometimes floats expenses on CC during slow months, pays off when client pays).
@@ -86,8 +87,8 @@ No credit card debt (but Sam sometimes floats expenses on CC during slow months,
 - Alex's savings: $6,000 (Coast Capital)
 - Alex's RRSP: $22,000 (group through pension — actually this is the pension, not separate RRSP). Room: $18,000
 - Sam's RRSP: $0. Room: $28,000
-- Alex's TFSA: $18,000 (Wealthsimple robo-advisor). Room: $91,000
-- Sam's TFSA: $6,000 (EQ Bank HISA). Room: $103,000
+- Alex's TFSA: $18,000 (Wealthsimple robo-advisor). Room: $76,000
+- Sam's TFSA: $6,000 (EQ Bank HISA). Room: $98,000
 - RESP: N/A (no kids yet)
 - FHSA: Neither has opened one (both eligible — first-time buyers)
 - No property

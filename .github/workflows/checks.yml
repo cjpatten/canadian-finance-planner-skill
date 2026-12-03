@@ -1,0 +1,33 @@
+name: checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install LibreOffice and pdftotext
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libreoffice-writer libreoffice-calc poppler-utils
+      - name: Persona fixtures and evaluator answer key
+        run: python3 tools/check_fixtures.py
+      - name: Demo is current and consistent
+        run: |
+          python3 tools/build_demo.py
+          git diff --exit-code -- demo-sample-plan ':(exclude)demo-sample-plan/shareable/*.pdf' ':(exclude)demo-sample-plan/shareable/*.xlsx'
+          python3 tools/check_demo.py
+      - name: Package and release checks
+        run: |
+          python3 tools/build_skill_package.py
+          git diff --exit-code -- financial-planner.skill
+          python3 tools/check_release.py

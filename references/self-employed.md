@@ -146,24 +146,21 @@ answer — it depends on their specific situation.
   figure in references/current-figures.md)
 - Builds CPP credits (employee 5.95% + employer 5.95% = 11.9% on earnings up to the YMPE, plus
   CPP2 on earnings between the YMPE and YAMPE; current ceilings in references/current-figures.md)
-- Qualifies for EI (current employee/employer rates in references/current-figures.md) — useful
-  for parental leave
+- Check whether the employment is insurable. A controlling shareholder can be excluded even when paid a salary. Self-employed EI special benefits have distinct advance registration and eligibility rules; Quebec has its own parental insurance plan. [Service Canada eligibility](https://www.canada.ca/en/services/benefits/ei/ei-self-employed-workers/eligibility.html).
 - **Mortgage qualification:** Lenders strongly prefer T4 income. Salary makes qualifying easier.
 - Corporate deduction is immediate (reduces corporate taxable income)
 - Childcare expense deduction based on earned income (salary counts, dividends don't)
 
 ### Dividend Advantages
-- No CPP contributions (saves ~$4,200 employee portion, but lose pension credits)
-- No EI premiums (saves the max employee premium — ~$1,123 in 2026; current EI figures in references/current-figures.md — but no EI benefits). Note: owner-managers who control **more than 40% of the voting shares are generally EI-ineligible anyway**, so this "saving" is often moot.
+- Dividends are not pensionable earnings. Compare future CPP or QPP entitlement as well as both employer and employee contributions.
+- Dividends do not create insurable employment earnings. Check which insurance regime and rules apply to the shareholder.
 - Simpler admin (no payroll, no T4, no source deductions)
 - Dividend tax credit makes effective tax rate roughly equivalent to salary (integration)
 - Flexible timing (declare dividends when beneficial, not on a payroll schedule)
 - Can pay dividends to family shareholders (within TOSI rules — see below)
 
-### The Blend Strategy (Most Common Recommendation)
-Pay yourself a **salary up to the RRSP limit threshold** (~$187,800 salary generates the max
-RRSP room; current dollar limit in references/current-figures.md — 2026 = $33,810), then take
-additional income as **dividends.**
+### Comparing a salary and dividend mix
+Build two after-tax household and corporate cash-flow scenarios. Salary earned this year generally creates RRSP room **next year**, subject to the next year's dollar limit and pension adjustments. For example, $90,000 of qualifying 2026 salary could generate $16,200 of 2027 room before adjustments. Dividends alone create no earned-income room. Use the CRA notice and account for contributions already made. [CRA RRSP limits](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html).
 
 **Example (Ontario, 2025 — verify):**
 - Corp earns $200K net profit
@@ -186,7 +183,7 @@ contribute to the business is heavily penalized — dividends are taxed at the t
 **Bottom line:** You can still pay your spouse a reasonable salary for actual work. You can't
 just sprinkle dividends to family members who don't contribute.
 
-(Source: canada.ca/TOSI, taxtips.ca)
+(Source: https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/income-sprinkling/guidance-split-income-rules-adults.html, taxtips.ca)
 
 ---
 
@@ -289,7 +286,7 @@ years (save the deduction for high-income years).
 - Vehicle mileage log is **mandatory** if claiming vehicle expenses
 - Home office usage records (square footage, hours of use)
 
-(Source: canada.ca/business-expenses, T4002 guide)
+(Source: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002.html, T4002 guide)
 
 ---
 
@@ -335,7 +332,7 @@ Apply this percentage to eligible expenses:
   your home, that portion loses the principal residence exemption. **Most accountants recommend
   NOT claiming CCA on a home office for this reason.**
 
-(Source: canada.ca/home-office, T2125)
+(Source: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/completing-form-t2125/calculating-business-use-home-expenses.html, T2125)
 
 ---
 
@@ -374,7 +371,7 @@ CRA requires a **vehicle mileage log** showing:
 - **Corporation-owned vehicle:** Corporation deducts all costs. Personal use is a taxable
   benefit (standby charge + operating cost benefit). Complex — consult CPA.
 
-(Source: canada.ca/vehicle-expenses, T4002)
+(Source: https://www.canada.ca/en/revenue-agency/services/tax/businesses/small-businesses-self-employed-income/business-income-tax-reporting/business-expenses/motor-vehicle-expenses.html, T4002)
 
 ---
 
@@ -453,9 +450,9 @@ two prior years. (Quebec threshold: $1,800 to Revenu Québec.)
   (no employer withholding tax). This means your tax bill at filing time can be large.
 - Quarterly installments prevent the year-end shock.
 - File by **June 15** (self-employed filing deadline) but taxes owing are still due **April 30.**
-  Interest starts April 30, not June 15.
+  Interest on an unpaid balance starts the day after the payment deadline. [CRA business deadlines](https://www.canada.ca/en/services/taxes/resources-for-small-and-medium-businesses/2026-tax-deadlines-canadian-businesses-self-employed-individuals.html).
 
-(Source: canada.ca/installments)
+(Source: https://www.canada.ca/en/revenue-agency/services/payments/payments-cra/individual-payments/income-tax-instalments.html)
 
 ---
 
@@ -512,7 +509,7 @@ Fixed costs per month ÷ (hourly rate × billable hours per month) = months to b
 - Get a business number from CRA (required if incorporating, hiring employees, or registering
   for HST)
 
-(Source: canada.ca/starting-business, BDC.ca)
+(Source: https://www.canada.ca/en/revenue-agency/services/tax/businesses/small-businesses-self-employed-income.html, BDC.ca)
 
 ---
 
@@ -577,7 +574,7 @@ If you have a business partner, document what happens if one of you:
 **Funded by insurance:** Each partner owns a life insurance policy on the other. Death triggers
 the buyout using insurance proceeds. Cost: depends on partner ages and coverage amount.
 
-(Source: canada.ca/LCGE, taxtips.ca, BDO corporate tax planning)
+(Source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/calculating-reporting-your-capital-gains-losses.html, taxtips.ca, BDO corporate tax planning)
 
 ---
 
@@ -619,7 +616,7 @@ If CRA determines a "contractor" is actually an employee:
 - Provide your own tools
 - Deduct your own business expenses
 
-(Source: canada.ca/employee-or-self-employed, RC4110)
+(Source: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/determine-relationship-employer-payer.html)
 
 ---
 
@@ -672,7 +669,7 @@ Many firms specialize in SRED claims. They typically charge 15-25% of the credit
 (contingency fee). Worth it if you're unfamiliar with the program — a well-prepared claim
 can be worth $50K-$500K+ per year for tech companies.
 
-(Source: canada.ca/sred, thinkaccounting.ca)
+(Source: https://www.canada.ca/en/revenue-agency/services/scientific-research-experimental-development-tax-incentive-program.html, thinkaccounting.ca)
 
 ---
 
@@ -721,7 +718,7 @@ Payback period: ~1 year. Over 15 years to age 65: ~$20,000+ in net benefit.
 - Past service contributions possible (can fund for years of service before the IPP existed)
 - Spousal benefits limited compared to RRSP flexibility
 
-(Source: canada.ca, taxtips.ca/ipp)
+(Source: canada.ca, https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-pension-plans-glossary.html)
 
 ---
 
@@ -821,7 +818,7 @@ Gig workers face **higher audit risk** because:
 - **Protect yourself:** Keep meticulous records, use accounting software (Wave, QuickBooks,
   FreshBooks), separate business and personal banking
 
-(Source: canada.ca/self-employed, T2125)
+(Source: https://www.canada.ca/en/revenue-agency/services/tax/businesses/small-businesses-self-employed-income.html, T2125)
 
 ---
 
@@ -832,26 +829,26 @@ Gig workers face **higher audit risk** because:
 - Business Expenses (T4002): https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002.html
 - GST/HST for Business: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses.html
 - Home Office Expenses: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/completing-form-t2125/business-use-home-expenses.html
-- Vehicle Expenses: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/completing-form-t2125/motor-vehicle-expenses.html
-- Employee vs Self-Employed: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4110.html
-- Installment Payments: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/making-payments-individuals/paying-your-income-tax-instalments.html
+- Vehicle Expenses: https://www.canada.ca/en/revenue-agency/services/tax/businesses/small-businesses-self-employed-income/business-income-tax-reporting/business-expenses/motor-vehicle-expenses.html
+- Employee vs Self-Employed: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/determine-relationship-employer-payer.html
+- Installment Payments: https://www.canada.ca/en/revenue-agency/services/payments/payments-cra/individual-payments/income-tax-instalments.html
 - SRED Program: https://www.canada.ca/en/revenue-agency/services/scientific-research-experimental-development-tax-incentive-program.html
 
 ### Corporate Tax Rates
-- KPMG Corporate Tax Rates: https://assets.kpmg.com/content/dam/kpmg/ca/pdf/2026/01/ca-federal-and-provincial-territorial-tax-rates-for-income-earned-by-a-ccpc-2025-and-2026.pdf
-- TaxTips.ca Corporate Rates: https://www.taxtips.ca/smallbusiness/corporatetax/corporate-tax-rates-small-business.htm
+- CRA corporation tax rates: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html
+- CRA corporation tax rates: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html
 - CRA Corporation Tax Rates: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html
 
 ### LCGE & Business Sale
 - LCGE: https://www.taxtips.ca/smallbusiness/lifetime-capital-gains-exemption.htm
-- QSBC Shares: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/completing-schedule-3/qualified-small-business-corporation-shares.html
+- QSBC Shares: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/calculating-reporting-your-capital-gains-losses.html
 
 ### Business Financing
 - BDC (Business Development Bank): https://www.bdc.ca/
 - Canada Small Business Financing Program: https://ised-isde.canada.ca/site/canada-small-business-financing-program/en
 
 ### IPP
-- TaxTips.ca IPP: https://www.taxtips.ca/rrsp/individual-pension-plans.htm
+- CRA registered pension plan glossary: https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-pension-plans-glossary.html
 
 ### TOSI Rules
-- CRA TOSI: https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/budget-2018-equality-growth-strong-middle-class/proposed-changes-taxation-private-corporations.html
+- CRA TOSI: https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/income-sprinkling/guidance-split-income-rules-adults.html

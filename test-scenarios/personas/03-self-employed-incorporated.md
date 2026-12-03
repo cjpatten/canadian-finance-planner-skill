@@ -15,43 +15,46 @@
 - Currently pays himself: $80,000 salary + $20,000 dividends (non-eligible)
 - Corporate retained earnings: $85,000 (sitting in corporate bank account)
 - Corporate fiscal year-end: December 31
-- HST/QST registered (mandatory — over $30K revenue)
+- GST/QST registered (mandatory — over $30K revenue)
 - Home office: dedicated room (~12% of house), claims CCA on equipment
 - Vehicle: 2022 Tesla Model 3, 60% business use, $650/month lease
 - No employees besides himself
-- Professional liability insurance: $2,400/year
+- Professional liability insurance: $2,400/year (paid by the corporation)
 
 ### Lisa — Employed
 - Employer: Desjardins — financial analyst (permanent, full-time)
 - Gross salary: $78,000/year
 - Net take-home: $4,100/month
 - Employer benefits: family health/dental, life 2x salary ($156K), STD/LTD, group RRSP with 4% match
-- Contributing $260/month to group RRSP (employer matches $260)
+- Contributing $260/month to group RRSP by payroll deduction (employer matches $260). Her $4,100 take-home is after this deduction
 
 ### Other Income
-- Quebec Family Allowance: ~$350/month (2 children)
-- Federal CCB: ~$480/month (income-tested at combined ~$158K)
+- Quebec Family Allowance: ~$200/month (2 children; amount from their Retraite Québec notice)
+- Federal CCB: ~$290/month (July 2026 notice; 2025 adjusted family net income ~$158K, children 14 and 11)
 - No rental income
 
 ## Monthly Expenses
-### Fixed ($7,250)
+### Fixed, household ($5,306)
 - Mortgage: $2,100 (3.89% fixed, renews 2028)
 - Property tax (municipal + school): $450
 - Home insurance: $165
-- Tesla lease: $650 (60% claimed through corp)
+- Lisa's car loan (Mazda CX-5): $380
 - Auto insurance (Tesla + Lisa's Mazda CX-5): $420
 - Gas/charging: $180 (mostly home charging for Tesla, gas for Mazda)
-- Quebec childcare (Sophie, after-school): $180 ($9/day subsidized × 20 days)
+- School daycare (Sophie, after-school): $180 (reduced daily contribution, about $9/day × 20 days)
 - Émile's hockey: $350 (elite league — travel hockey)
 - Phone (3 lines — Dave, Lisa, Émile): $200
 - Internet: $90
 - Streaming: $55 (Netflix, Disney+, Crave — Crave is a must for francophone content)
-- Lisa's group RRSP: $260
-- RESP (both kids): $416 ($208/child for full CESG)
-- Dave's professional insurance: $200
+- Lisa's group RRSP: $260 [not in total] (payroll deduction, already out of her take-home pay)
+- RESP (both kids): $416 ($208/child, $2,496/year each)
 - Cleaning service (biweekly): $320
-- Dave's QuickBooks/software: $65
 - Life/disability insurance: $0 personal (rely on Lisa's employer)
+
+### Paid by the corporation, not from household cash ($915)
+- Tesla lease: $650 (lease is in the corporation's name; 60% business use)
+- Dave's professional liability insurance: $200 ($2,400/year)
+- Dave's QuickBooks/software: $65
 
 ### Variable ($3,100)
 - Groceries: $1,100 (family of 4, Quebec prices)
@@ -65,19 +68,18 @@
 - Personal spending: $300 ($150 each)
 - Misc: $180
 
-### Annual/Irregular (monthly average: $850)
+### Annual/Irregular, household (monthly average: $1,208)
 - Hockey tournaments/travel: $3,000
 - Family vacation: $5,000
 - Christmas: $1,500
 - Home maintenance: $1,500
-- Accountant (corporate + personal returns): $3,500
-- Corporate insurance renewal: $2,400
+- Accountant (corporate + personal returns): $3,500 (one invoice; the split between corporate and personal work is not known)
 
 ## Debts
 | Debt | Balance | Rate | Monthly Payment | Type |
 |------|---------|------|-----------------|------|
 | Mortgage | $285,000 | 3.89% fixed | $2,100 | Joint, renews 2028 |
-| Tesla lease | N/A | lease | $650 | Dave's corp |
+| Tesla lease | N/A | lease | $650 | Dave's corp (paid by the corporation) |
 | Lisa's car loan (Mazda CX-5) | $12,000 | 4.99% | $380 | Lisa |
 
 No credit card debt (pay in full), no student loans (paid off), no CRA debt.

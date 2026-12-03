@@ -118,7 +118,7 @@ Even if you meet the substantial presence test, you can claim an **exception** i
 4. You are **not applying for US permanent residency**
 
 **Form 8840 (Closer Connection Exception Statement):**
-- Must be filed by **June 15** of the following year
+- File by the Form 1040-NR due date for the individual, including applicable extensions. If no return is required, send the standalone form according to the [IRS Form 8840 instructions](https://www.irs.gov/pub/irs-pdf/f8840.pdf).
 - **CRITICAL:** Failure to file = loss of the exception. File it every year you're near the limit.
 - Document your closer connection: Canadian home, bank accounts, driver's licence, health card,
   memberships, family, voting registration, church, etc.
@@ -137,20 +137,10 @@ Even if you meet the substantial presence test, you can claim an **exception** i
 ### Practical Snowbird Strategy
 1. **Track your days meticulously** — keep a log, passport stamps, flight records
 2. **Stay under 150 US days/year** to build a safety margin
-3. **File Form 8840 every year** if spending 100+ days in US
+3. **Check Form 8840 eligibility each tax year** using the actual three-year day count, tax home, ties and applicable deadline
 4. **Maintain strong Canadian ties** — keep your home, bank accounts, health card, memberships
-5. **Get travel medical insurance** — provincial health insurance typically covers 0 days or very
-   limited coverage outside Canada (varies by province: ON covers some, BC/AB/QC cover very little)
-6. **Notify your province** of planned absence duration — some provinces cancel health coverage
-   after 6-7 months away
-
-### Health Insurance Gap
-- Canadian provincial health care has **limited or zero coverage** outside Canada
-- Snowbird medical insurance: $1,500-$8,000+/year depending on age, health, and duration
-- Pre-existing condition clauses can void coverage if not disclosed
-- **Always buy travel medical insurance before leaving Canada**
-
-(Source: irs.gov — Substantial Presence Test, Publication 519, Form 8840 instructions)
+5. Check provincial coverage during the planned absence, and get travel medical quotes for the entire trip. Compare limits, pre-existing condition clauses, evacuation and the written policy before departure. [Government travel insurance guide](https://travel.gc.ca/travelling/documents/travel-insurance).
+6. Confirm the permitted absence with the health plan and contact it before travel if special approval is needed. Tax-residency, immigration and health-plan day counts serve different purposes.
 
 ---
 
@@ -175,7 +165,7 @@ Even if you meet the substantial presence test, you can claim an **exception** i
 ### US Estate Tax Exposure
 
 **For non-US citizens/non-residents:**
-- US estate tax applies if **US-situs assets exceed $60,000 USD**
+- More than US$60,000 in US-situs assets generally triggers a Form 706-NA filing requirement for a nonresident who was not a US citizen. Determine tax payable separately, including treaty relief and the worldwide estate. [IRS estate tax for nonresidents](https://www.irs.gov/businesses/small-businesses-self-employed/estate-tax-for-nonresidents-not-citizens-of-the-united-states).
 - US-situs assets include: US real estate, US stocks held directly, tangible property in US
 - **Tax rate:** Up to 40% on amounts above the exemption
 
@@ -229,7 +219,7 @@ If you rent out US property, you must report the income in **both countries**:
   (Service Canada office with immigration documents)
 - [ ] Open a **Canadian bank account** — major banks have newcomer packages with no-fee periods
   (TD, RBC, BMO, Scotiabank all offer newcomer accounts)
-- [ ] Apply for provincial **health card** — most provinces have a 1-3 month waiting period
+- [ ] Apply for provincial **health card** — confirm the effective date for your status and arrival province
 - [ ] Get a **Canadian phone number** — needed for credit building and SIN application
 - [ ] Apply for a **secured credit card** — start building Canadian credit immediately
 
@@ -389,7 +379,7 @@ Canada has **social security agreements** with 60+ countries. These allow:
 ### Who Must File
 
 **These obligations apply to US persons living in Canada:**
-- US citizens (even if born in Canada to US parent, even if never lived in US)
+- US citizens, including someone born abroad who acquired US citizenship. Check the parent’s status and physical presence at the relevant date. [US State Department guidance](https://travel.state.gov/en/international-travel/living-abroad/birth.html).
 - US permanent residents (green card holders)
 - **NOT regular Canadian citizens** without US status
 
@@ -397,7 +387,7 @@ Canada has **social security agreements** with 60+ countries. These allow:
 
 | Item | Details |
 |------|---------|
-| **Threshold** | Aggregate value of ALL foreign accounts ≥ $10,000 USD at any time during the year |
+| **Threshold** | Aggregate value of reportable foreign financial accounts **exceeded** US$10,000 at any time during the calendar year. [FinCEN FBAR guidance](https://www.fincen.gov/report-foreign-bank-and-financial-accounts) |
 | **What counts** | Bank accounts, investment accounts, mutual funds, RRSPs, TFSAs, RESPs — ALL foreign financial accounts |
 | **Filing** | Electronically via FinCEN BSA E-Filing (NOT with IRS) |
 | **Deadline** | April 15, automatic extension to October 15 |
@@ -461,14 +451,9 @@ If a US citizen in Canada has **not been filing** US returns:
 - CRA evaluates the same ties as initial residency (Section 2 above)
 - File **NR74** if you want a CRA opinion on your return date
 
-### TFSA on Return
-- **No room accumulates** for years you were a non-resident
-- **Withdrawal room:** Amounts withdrawn while non-resident are added back as contribution room
-  on January 1 of the year **after** you re-establish residency
-- **Contributions while non-resident are penalized** at 1% per month — do NOT contribute until
-  you're officially a resident again
-- Example: Left Canada in 2023 with $80K TFSA. Became resident again March 2026.
-  Your TFSA room for 2026 = $7,000 (current year only, since no room accumulated 2024-2025)
+### TFSA on return
+
+Establish the date Canadian tax residency resumes. The annual limit applies in a year of partial residency; a full calendar year of non-residency earns no new annual limit. Reconcile carry-forward room, qualifying withdrawals from prior years and contributions across accounts. Contributions made before resuming residency can attract the non-resident tax. [CRA rules for non-resident TFSA holders](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/non-resident.html).
 
 ### RRSP on Return
 - RRSP deduction room **continues accumulating** based on Canadian-source earned income (if any) while away
@@ -476,13 +461,7 @@ If a US citizen in Canada has **not been filing** US returns:
 - Verify your current limit via CRA My Account or NOA after filing your return year
 
 ### Provincial Health Insurance
-- **Waiting period:** Most provinces impose a waiting period before coverage resumes:
-  - Ontario: 3 months
-  - BC: up to 3 months
-  - Alberta: first day of 3rd month
-  - Quebec: up to 3 months
-- **Get travel medical insurance** to cover the gap
-- Re-apply with proof of residency (lease, utility bill, employment letter)
+Apply with the province as soon as eligible. Ask where the family lived immediately before the move, their status and arrival date. Ontario has no waiting period for eligible applicants. Alberta's effective date depends in part on whether the move was from another country or another Canadian province. Check the applicable province's written decision before budgeting for interim coverage. [Ontario OHIP](https://www.ontario.ca/page/apply-ohip-and-get-health-card), [Alberta AHCIP](https://www.alberta.ca/ahcip-moving-to-alberta) and [Quebec RAMQ](https://www.ramq.gouv.qc.ca/en/citizens/health-insurance/registration-information).
 
 ### Restarting Benefits
 - **CCB:** Re-apply using Form RC66 once you're a resident with children under 18
@@ -515,7 +494,7 @@ Foreign tax credit = Lesser of:
   (b) Canadian tax otherwise payable on that income
 ```
 
-You always end up paying the **higher** of the two countries' tax rates on that income.
+Estimate each country's tax separately, then apply its eligible credit limits. Income sourcing, different tax years, treaty treatment and separate categories can leave unrelieved tax. [IRS Publication 514](https://www.irs.gov/publications/p514).
 
 ### Common Scenarios
 
@@ -588,7 +567,7 @@ Contact CRA's Treaty and International Relations Division.
 - T1135 Foreign Income Verification: https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t1135.html
 - Form T2209 (Foreign Tax Credit): https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2209.html
 - CPP International: https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-international.html
-- Social Security Agreements: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/international-social-security-agreements.html
+- Social Security Agreements: https://www.canada.ca/en/services/benefits/publicpensions/international/agreements.html
 
 ### IRS — US Tax for Non-Residents & Expats
 - Substantial Presence Test: https://www.irs.gov/individuals/international-taxpayers/substantial-presence-test
@@ -613,5 +592,5 @@ Contact CRA's Treaty and International Relations Division.
 ### Provincial Health Insurance (Re-Entry Waiting Periods)
 - Ontario (OHIP): https://www.ontario.ca/page/apply-ohip-and-get-health-card
 - BC (MSP): https://www2.gov.bc.ca/gov/content/health/health-drug-coverage/msp
-- Alberta (AHCIP): https://www.alberta.ca/ahcip-coverage
-- Quebec (RAMQ): https://www.ramq.gouv.qc.ca/en/citizens/health-insurance/registration
+- Alberta (AHCIP): https://www.alberta.ca/ahcip-what-is-covered
+- Quebec (RAMQ): https://www.ramq.gouv.qc.ca/en/citizens/health-insurance/registration-information

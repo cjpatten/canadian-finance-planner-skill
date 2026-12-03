@@ -28,19 +28,14 @@ numbers, MERs, ratings, and rates. Markets change daily. Present only verified, 
 
 Present these in order from simplest/safest to more growth-oriented:
 
-| Option | Risk Level | Expected Return | Liquidity | Best For |
-|--------|-----------|----------------|-----------|----------|
-| High-Interest Savings Account | Very Low | 2–3% | Instant | Emergency fund, short-term savings |
-| GICs (Guaranteed Investment Certificates) | Very Low | 3–4% | Locked (1–5 years) | Money you won't need for a set period |
-| HISA ETFs (e.g., CASH.TO, PSA.TO) | Very Low | 2–3% | Daily (sell on TSX) | Parking cash in a brokerage account |
-| Conservative All-in-One ETF (40/60) | Low-Medium | 5–7% long-term | Daily | Near-retirees, cautious investors |
-| Balanced All-in-One ETF (60/40) | Medium | 6–8% long-term | Daily | Mid-career, moderate risk tolerance |
-| Growth All-in-One ETF (80/20) | Medium-High | 7–10% long-term | Daily | Long time horizon (10+ years), comfortable with dips |
-| All-Equity ETF (100/0) | High | 8–12% long-term | Daily | Very long horizon (15+ years), high risk tolerance |
+| Option | Access and risk | Rate to use |
+|---|---|---|
+| Savings deposit | Check withdrawal access and deposit insurance | Current posted rate and promotion end date |
+| Guaranteed investment certificate (GIC) | Check early redemption and the issuer | Contract rate for the guaranteed term |
+| High-interest savings ETF | Trades on an exchange. ETF units do not carry CDIC insurance | Published yield, fees and settlement terms |
+| Diversified stock and bond ETFs | Value fluctuates. More equity increases exposure to market losses | Dated forward assumptions for the allocation, less fees |
 
-> The "Expected Return" figures for HISAs, GICs, and HISA ETFs track current interest rates and
-> shift as the Bank of Canada moves — **verify these live before quoting.** The ETF ranges are
-> long-term historical averages, not a forecast.
+Use the household's time horizon and ability to absorb losses. Show both an adverse and a base scenario where market risk affects the goal.
 
 **Key message to users:** "You don't need to pick stocks. You don't need to watch markets.
 A single all-in-one ETF gives you instant diversification across thousands of companies
@@ -91,19 +86,7 @@ period). Pull current annual and multi-year returns from the provider/Morningsta
 - **MER:** iShares X-series ~0.20% — use the current figure in `references/current-figures.md`.
 - **AUM, Morningstar rating, annual & 5-year returns:** verify current returns live; do not quote from memory.
 
-**Why these and not others?**
-- Both Vanguard and iShares are the two largest, most trusted ETF providers in Canada
-- Low MERs (roughly 0.17–0.20%) mean you pay about $2/year per $1,000 invested (vs. $20+/year for mutual funds)
-- Strong Morningstar ratings indicate analyst confidence (verify the current rating before citing it)
-- Combined AUM in the tens of billions — these are not niche products
-- One purchase gives you exposure to thousands of stocks and bonds worldwide
-- Automatic rebalancing — the fund maintains the target equity/bond split for you
-
-**What about 2022?** Be upfront: "In 2022, even VCNS (the most conservative option) lost about
-11.6%. That's the worst year in these funds' history. But investors who stayed in recovered
-fully by mid-2023 and went on to see 20%+ gains. The lesson: don't sell during dips."
-
----
+Compare diversified funds on holdings, asset allocation, fees, trading costs and risk. Product names illustrate categories. Read current ETF Facts from the issuer before quoting costs or performance.
 
 ## 3. High-Interest Savings Options
 
@@ -132,9 +115,7 @@ Rates change constantly — **verify current rates live before quoting** (see So
 | Neo Financial | verify live | Higher rate on larger balances |
 | Big 5 Banks | verify live (typically far lower) | Avoid for savings — rates are terrible |
 
-**Key message:** "If your emergency fund is sitting in a Big 5 savings account earning 0.5%,
-moving it to EQ Bank or Saven Financial earns you an extra $200+/year on a $10K balance.
-Same CDIC insurance protection. Takes 15 minutes to set up."
+Compare deposit rates after introductory offers, account fees and withdrawal restrictions. Confirm which legal institution holds the deposit and which insurer covers it.
 
 ---
 
@@ -142,16 +123,7 @@ Same CDIC insurance protection. Takes 15 minutes to set up."
 
 ### Best GIC Rates (verify live before quoting — GIC rates change constantly)
 
-**Do NOT quote specific GIC rates from memory.** Pull current 1/2/3/5-year rates live (see Source
-URLs below). The durable point to teach: shop online banks and credit unions (e.g., WealthONE,
-Achieva Financial, First Ontario, EQ Bank) — they consistently pay roughly 1%+ more than the Big 5
-for the exact same CDIC protection.
-
-**Key message:** "GICs are guaranteed — your money is protected by CDIC insurance up to
-$100,000 per depositor, per insured category (RRSP, TFSA, joint, etc.), per member institution.
-The trade-off is your money is locked for the term. Always shop
-online banks and credit unions — they pay 1%+ more than the Big 5 for the exact same
-CDIC protection."
+Compare current issuer quotes for the same term and redemption conditions. CDIC insures eligible deposits up to $100,000 per insured category per member institution, including principal and interest. Provincial credit unions may use a provincial insurer with different coverage. ETF units are outside CDIC coverage. [CDIC coverage](https://www.cdic.ca/depositors/whats-covered/).
 
 **GIC Ladder Strategy:** For larger amounts, suggest splitting across 1–5 year terms.
 This averages out rate risk and gives partial access each year.
@@ -193,116 +165,42 @@ move them one step more conservative regardless of timeline.
 This powers the "Investment Growth Comparison" chart in the dashboard. The chart shows how
 a fixed monthly investment grows over time across different vehicles.
 
-### Chart Specification
+### Build the comparison
 
-**Title:** "How Your Money Grows: Investment Comparison"
+Use the actual starting balance, monthly contribution and horizon. Cite a dated deposit quote or current asset-class planning assumptions. Weight the stock and bond components and deduct fees once. Separate nominal and inflation-adjusted results. [FP Canada projection assumptions](https://www.fpcanada.ca/projection-assumption-guidelines).
 
-**Type:** Line chart (Chart.js) with multiple datasets
+For an effective annual return r, use i = (1 + r)^(1/12) - 1. For n end-of-month deposits of P and opening balance B, the final value is B(1+i)^n + P((1+i)^n-1)/i. At zero return it is B + nP. Negative returns are possible. Check the zero-return case before presenting the chart.
 
-**X-Axis:** Years (1 to 30)
-
-**Y-Axis:** Portfolio value ($)
-
-**Inputs from user's plan:**
-- Monthly investment amount (from their suggested budget allocation)
-- Current age and target retirement age (determines time horizon)
-
-**Datasets (lines on the chart):**
-
-| Line | Label | Annual Return | Colour | Style |
-|------|-------|--------------|--------|-------|
-| 1 | Big 5 Savings Account | 0.75% | Grey | Dashed |
-| 2 | Online HISA | 2.75% | Light Blue | Dashed |
-| 3 | GIC Ladder | 3.50% | Blue | Dashed |
-| 4 | Balanced ETF (VBAL/XBAL) | 6.5% | Green | Solid |
-| 5 | Growth ETF (VGRO/XGRO) | 8.5% | Orange | Solid |
-| 6 | All-Equity ETF (VEQT/XEQT) | 10.5% | Red | Solid |
-
-The savings/HISA/GIC return assumptions (lines 1–3) track current interest rates — verify them live
-(see Source URLs and `references/current-figures.md`) before generating. The ETF assumptions (lines
-4–6) are long-term historical averages and are intentionally held steady.
-
-**Growth formula (compound monthly):**
-```
-FV = PMT × [((1 + r/12)^(n×12) - 1) / (r/12)]
-```
-Where PMT = monthly contribution, r = annual return, n = years.
-
-**Example callout on chart (annotation):**
-For $500/month over 25 years:
-- Big 5 Savings: $165K (you contributed $150K — only $15K in growth)
-- Online HISA: $215K
-- GIC Ladder: $239K
-- Balanced ETF: $374K
-- Growth ETF: $516K
-- All-Equity ETF: $723K
-
-**Key insight to display below chart:**
-"The difference between a Big 5 savings account and a balanced ETF over 25 years is
-about $209,000 — on the same $500/month. That's the cost of not investing."
-
-### Important Notes for Chart Generation
-
-- Use the user's ACTUAL monthly investment amount from their plan, not examples
-- Highlight the line that matches their risk profile (from the decision tree above)
-- ETF return assumptions should use long-term historical averages, not recent years
-- Always include disclaimer: "Returns shown are historical averages. Actual returns will vary
-  year to year. ETF values can go down as well as up."
-- The savings/GIC lines are guaranteed; the ETF lines are projections based on historical data
-
----
+Show contributions separately from gains or losses. Savings rates can change. A fixed GIC rate applies only through maturity. Label renewal rates and market returns as assumptions. Give the user accessible table values alongside the chart.
 
 ## 7. Where to Buy These
 
 Don't recommend specific platforms by name, but describe the categories:
 
-| Type | Cost | Best For | Examples (mention generically) |
-|------|------|----------|-------------------------------|
-| Online discount brokerage | $0 per trade | DIY investors, all-in-one ETFs | "Most major banks and several independent platforms offer commission-free ETF purchases" |
-| Robo-advisor / managed platform | 0.25–0.50% + MER | "Set and forget" investors | "Several Canadian platforms will invest for you automatically based on your risk profile" |
-| Bank financial advisor | 1–2% MER (mutual funds) | People who want hand-holding | "Convenient but costs 5–10x more than DIY — show the math" |
+Compare the firm's dated schedule for commissions, spreads, currency conversion, administration, advice and fund expenses. Ask which services the household expects to use. Include a zero-fee benchmark only to illustrate the effect of fees.
 
-**Key message:** "If you're comfortable buying something online, you can buy an all-in-one
-ETF yourself for $0 commission. It takes about 15 minutes once your account is set up.
-If you'd rather not think about it, a managed investing platform charges about 0.25–0.50%
-on top of the ETF fee — still much cheaper than a bank mutual fund."
+**Fee illustration.** With $100,000, no further contributions and a hypothetical 8% annual gross return for 25 years, subtracting an assumed annual fee from the return gives these end balances. The difference includes foregone growth. It is distinct from fees billed to the account.
 
-**The fee math (always show this):**
-On a $100,000 portfolio over 25 years at 8% gross return:
-- DIY ETF (0.20% MER, net 7.8%): ~$654K final value — ~$31K in fees
-- Managed platform (0.70% total, net 7.3%): ~$582K — ~$103K in fees
-- Bank mutual fund (2.00% total, net 6.0%): ~$429K — ~$256K in fees
+| Assumed annual fee | Illustrative final balance |
+| --- | ---: |
+| 0.00% | $684,848 |
+| 0.20% | $653,836 |
+| 0.70% | $582,094 |
+| 2.00% | $429,187 |
 
-"The difference between 0.20% and 2.00% in fees is about $225,000 on $100K over 25 years."
+## 8. Common questions
 
----
+**Could an ETF lose value?** Yes. Explain what the fund holds, how its market value can change, currency and liquidity risks, and what the brokerage's investor protection covers. CDIC insures eligible deposits at member institutions under its rules. An ETF is an investment. [CDIC coverage](https://www.cdic.ca/depositors/whats-covered/).
 
-## 8. Common Questions
+**RRSP or TFSA first?** Compare today's tax deduction and the likely effective tax rate when funds will be withdrawn, including effects on income-tested benefits. Ask about cash needs, debt, available room, employer matching and vesting. A single salary cutoff cannot resolve these questions.
 
-**"Is my money safe in an ETF?"**
-"ETFs hold real stocks and bonds on your behalf. If the ETF provider went bankrupt, your
-assets are held separately by a custodian — you don't lose them. This is very different
-from a company going bankrupt. That said, the value of an ETF goes up and down with the
-market — there's no guarantee on the value like a GIC."
-
-**"Should I invest in my RRSP or TFSA first?"**
-Refer to the main plan — this depends on their income, tax bracket, and goals. Generally:
-- Income under ~$55K → TFSA first (low marginal tax rate, RRSP deduction less valuable)
-- Income over ~$55K → RRSP first (higher marginal rate, bigger tax refund)
-- If employer matches RRSP → always RRSP first (free money)
-
-**"What about individual stocks?"**
-"This skill doesn't recommend individual stocks. An all-in-one ETF already holds thousands
-of companies — Apple, Amazon, Royal Bank, Shopify, and thousands more. Picking individual
-stocks is gambling unless you're willing to do serious research. Most professionals can't
-beat the index long-term."
+**Individual stocks or a fund?** Compare the exposure to one issuer, costs and diversification with the household's goals, existing assets, capacity for loss and time horizon.
 
 **"What about crypto?"**
 Refer to `references/scenarios-and-coaching.md` for crypto guidance.
 
 **"I only have $50/month to invest — is it worth it?"**
-"Absolutely. $50/month in a growth ETF for 30 years at 8.5% becomes ~$82,000. That's
-$18,000 contributed and $64,000 in growth. Start small and increase as you can."
+At $50 per month for 30 years the deposits alone total $18,000. Show a growth range only after choosing a dated assumption and allowing for fees.
 
 ---
 
@@ -316,7 +214,6 @@ $18,000 contributed and $64,000 in growth. Start small and increase as you can."
 - BlackRock Canada — XEQT: https://www.blackrock.com/ca/investors/en/products/309480/ishares-core-equity-etf-portfolio
 - BlackRock Canada — XGRO: https://www.blackrock.com/ca/investors/en/products/239447/
 - BlackRock Canada — XBAL: https://www.blackrock.com/ca/investors/en/products/239449/
-- Morningstar Canada ETF Ratings: https://www.morningstar.ca/
 
 ### GIC Rates
 - WOWA.ca GIC Rates: https://wowa.ca/gic-rates
