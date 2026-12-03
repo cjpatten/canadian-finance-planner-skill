@@ -10,6 +10,12 @@ government benefits and registered accounts.
 This is financial education, not licensed financial, tax or legal advice. Read the
 [disclaimer](#disclaimer) before you rely on a plan.
 
+## Explore Northplan
+
+[Northplan.ca](https://northplan.ca/) hosts the free financial planner for Canadians. See how a fictional family closes a monthly shortfall, open its offline dashboard, or download the skill. The [interview page](https://northplan.ca/skill) shows whether the live AI pilot is available before you enter household details. It asks for no name or account. If you choose to save, an encrypted file stays on your device.
+
+Northplan is a project from [Headway](https://headwaydigital.ca/).
+
 ## What the skill does
 
 You start a conversation and say "Help me with my finances." Claude asks a few questions at a
@@ -88,8 +94,7 @@ In Claude Code, run:
 
 Run `/plugin` to confirm that `financial-planner` is installed and enabled, then start a new
 session and ask for help with your finances. To update later, run
-`/plugin marketplace update canadian-finance-planner`. This release confirmed the install, not
-the name the skill is listed under or that a session loads it; see the table below.
+`/plugin marketplace update canadian-finance-planner`. The release checks below cover installation and activation on Linux.
 
 ### Option 3: Claude Code personal skill (manual)
 
@@ -120,10 +125,10 @@ claude
 | Option 3: archive layout and the `unzip` command | Tested: unzipping into a skills folder produces `financial-planner/SKILL.md` |
 | Option 2: plugin and marketplace manifests | Tested: `claude plugin validate` passes on Claude Code 2.1.334 (Linux) |
 | Option 2: `/plugin marketplace add` and `/plugin install` from a local copy of this repository | Tested by the release reviewer in an isolated Claude Code configuration: the plugin installed and listed as 3.1.0, enabled, with `SKILL.md` in the installed plugin folder |
-| Option 2: a Claude Code session loading the skill after a plugin install | Not tested for this release |
-| Option 2: the same commands against GitHub | Not tested; repeat after publication |
+| Option 2: a Claude Code session loading the skill after a plugin install | Tested on Linux in a fresh session. The assistant invoked the installed planner and began a fictional household interview. |
+| Option 2: the same commands against GitHub | Tested from a fresh Claude Code configuration. The public marketplace installed version 3.1.0. |
 | Option 1: uploading to the Claude desktop or web app | Not tested for this release; steps follow Anthropic's help article |
-| A full interview run in any host | Not tested for this release |
+| Fictional household interviews in Claude Code | Tested with the revised release candidate, starting from one ordinary question. For the final package, all 12 supplied complete household cases ran separately. [Study methods and results](./test-scenarios/2026-12-03-results.md). |
 | macOS and Windows | Not tested for this release |
 
 If an install step fails for you, please [open an issue](#support) with the method, your
@@ -185,7 +190,7 @@ Read the date beside a figure, then open the issuing agency's source. A tax year
 
 ## Test scenarios
 
-[Read the 12-household comparison and its limitations](./test-scenarios/2026-12-03-results.md).
+The shipped skill scored 579/610, compared with 534/610 for Claude Opus 5.5 without the skill. It scored higher for 11 of 12 fictional households. Both assistants received a completed household profile and a list of topics. A separate small interview study started with one ordinary household question. [Read the final results and the case the skill missed](./test-scenarios/2026-12-03-results.md#shipped-package-final-source-check). [See how the interviews were tested](./test-scenarios/interviews/README.md).
 
 [`test-scenarios/`](./test-scenarios/) holds 12 fictional personas, from a newcomer and a
 snowbird to a debt crisis and a widow with an inheritance. Each includes interview answers
