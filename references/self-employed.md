@@ -70,7 +70,8 @@ Load this file when the user:
 - You're an employee/shareholder — take salary, dividends, or both.
 - Limited liability (personal assets generally protected from business debts).
 - More complex: separate tax return (T2), annual filings, legal/accounting costs ($2,000-$5,000/year).
-- Access to Small Business Deduction (9% federal on first $500K active income).
+- Access to the Small Business Deduction: a 9% federal rate on eligible active business income,
+  generally up to the $500,000 federal business limit, subject to eligibility (see section 5).
 - **Best for:** Businesses earning $70K+ net profit, need liability protection, want tax deferral.
 
 ### Professional Corporation
@@ -86,7 +87,7 @@ Load this file when the user:
 ```
 Net business income < $50K/year → Sole proprietorship (keep it simple)
 Net business income $50K-$70K → Consider incorporation (run the tax math)
-Net business income > $70K → Likely incorporate (SBD savings meaningful)
+Net business income > $70K → Likely incorporate (deferral can matter if profit stays in the corp)
 Need liability protection → Incorporate regardless of income
 Multiple business owners → Partnership or incorporated partnership
 Professional (doctor/lawyer/etc.) → Professional corporation
@@ -98,27 +99,35 @@ Professional (doctor/lawyer/etc.) → Professional corporation
 
 The key question: **does the corporate tax rate save enough to justify the cost of incorporation?**
 
-### The Math (Ontario Example, 2025 — verify)
+### The Math: corporate tax deferral only (Ontario example)
 
-**Sole proprietor earning $150K net profit:**
-- Personal tax (federal + Ontario): ~$38,000-$42,000
-- Net after tax: ~$108,000-$112,000
+The skill's deterministic calculator (`scripts/plan_checks.py`) does not compute a corporate T2
+return. Corporate tax figures below are manual arithmetic on the rates in section 5. Label them
+as estimates and have the corporation's accountant confirm them before any decision.
 
-**Incorporated CCPC earning $150K, paying $75K salary + retaining $75K:**
-- Corporate tax on $75K retained: ~$9,150 (12.2% combined)
-- Personal tax on $75K salary: ~$14,000-$16,000
-- Total tax: ~$23,000-$25,000
-- **Savings: ~$15,000-$19,000/year** (tax deferral — you'll pay personal tax when you eventually
-  take the retained earnings as dividends)
+**Incorporated CCPC earning $150K, paying $75K salary and retaining $75K**, with the retained
+$75K eligible for the small business rate at both the federal and Ontario levels:
 
-**But factor in costs:**
+| Tax year | Combined rate on eligible income | Corporate tax on $75K retained |
+|---|---|---|
+| 2025 tax year (historical, do not apply to 2026) | 12.2% (9% federal + 3.2% Ontario) | $9,150 |
+| Calendar 2026 tax year (straddles July 1, 2026) | 9% federal + Ontario prorated by days: 3.2% for 181 days, 2.2% for 184 days | about $8,772 |
+| Tax year starting on or after July 1, 2026 | 11.2% (9% federal + 2.2% Ontario) | $8,400 |
+
+The amount deferred is the gap between the personal tax the owner would have paid on that $75K
+and the corporate tax above. It is a **deferral, not a household saving**: personal tax is due
+when the retained earnings are paid out as dividends. Do not present the gap as money the
+household keeps.
+
+**Factor in costs:**
 - Accounting/tax prep: $2,000-$5,000/year
 - Legal/annual filings: $500-$1,000/year
 - Bookkeeping: $1,200-$3,600/year (if not DIY)
 - **Total overhead: $3,700-$9,600/year**
 
-**Net benefit of incorporation:** $5,000-$15,000/year at $150K income.
-At $70K income: marginal benefit after costs. Below $50K: costs exceed savings.
+Compare the overhead with the value of the deferral, which depends on how much profit stays in
+the corporation and for how long. Where little profit is retained, overhead can exceed any
+deferral benefit.
 
 ### Key Concept: Tax Deferral, Not Tax Elimination
 Corporate tax is lower than personal tax, so you **defer** tax on retained earnings. But when
@@ -127,10 +136,10 @@ system means total tax (corporate + personal) is designed to be roughly equal to
 pay as a sole proprietor. The advantage is **timing** — you control WHEN you pay the personal
 portion.
 
-**The real savings come from:**
+**Possible advantages, none guaranteed (each depends on the household's facts):**
 1. Leaving money in the corp to grow (tax-deferred investing)
 2. Taking money out in low-income years (lower marginal rate)
-3. Income splitting with family members (within TOSI rules)
+3. Amounts received by family members only where the TOSI conditions in section 4 exclude them
 4. Accessing IPP (higher pension contributions than RRSP)
 5. Using the LCGE on sale (2026 exemption $1,275,000 — current figure in references/current-figures.md)
 
@@ -169,10 +178,10 @@ answer — it depends on their specific situation.
 ### Comparing a salary and dividend mix
 Build two after-tax household and corporate cash-flow scenarios. Salary earned this year generally creates RRSP room **next year**, subject to the next year's dollar limit and pension adjustments. For example, $90,000 of qualifying 2026 salary could generate $16,200 of 2027 room before adjustments. Dividends alone create no earned-income room. Use the CRA notice and account for contributions already made. [CRA RRSP limits](https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html).
 
-**Example (Ontario, 2025 — verify):**
+**Example (Ontario, 2025 tax year, historical rates; do not apply to 2026):**
 - Corp earns $200K net profit
 - Pay $90K salary (deductible to the corp): creates $16,200 RRSP room, builds CPP, qualifies for mortgage
-- The remaining $110K ($200K − $90K salary) is taxed **in the corporation first** — at the SBD rate (~12.2% Ontario) = ~$13,400 corporate tax — leaving ~$96,600 of after-corporate-tax dollars
+- The remaining $110K ($200K − $90K salary) is taxed **in the corporation first** — at the 2025 combined small business rate (12.2% Ontario, historical) = ~$13,400 corporate tax — leaving ~$96,600 of after-corporate-tax dollars. For a tax year starting on or after July 1, 2026, the combined rate on income eligible at both levels is 11.2% (~$12,300); a tax year that straddles July 1, 2026 prorates the Ontario rate by days (section 5)
 - Dividends are paid from those after-tax dollars. Because the income was taxed at the SBD rate, they are **non-eligible (ordinary) dividends**, NOT eligible dividends (eligible dividends come only from general-rate / GRIP income): declare ~$46,600 in non-eligible dividends, lowering effective personal tax via the dividend tax credit
 - Retain the other ~$50,000 in the corporation, available for future use
 - **Total personal income: ~$136,600** ($90K salary + ~$46,600 non-eligible dividends). Integration means the corporate tax already paid is recognized, so the same dollars aren't taxed twice.
@@ -181,14 +190,28 @@ Build two after-tax household and corporate cash-flow scenarios. Salary earned t
 Since 2018, paying dividends to family members (spouse, adult children) who don't meaningfully
 contribute to the business is heavily penalized — dividends are taxed at the top marginal rate.
 
-**Exceptions (dividends NOT subject to TOSI):**
-- Spouse age 65+ (pension income splitting equivalent)
-- Adult child who works 20+ hours/week in the business
-- Family member who contributed significant capital
-- Reasonable salary for actual work performed (salary is NOT subject to TOSI)
+**Statutory exclusions (each has conditions; none is a blanket exemption by age or relationship):**
+- **Excluded business:** the individual (18 or older) is actively engaged on a regular,
+  continuous and substantial basis in the business in the year or in any five prior years. The
+  CRA treats an average of at least 20 hours a week during the part of the year the business
+  operates as meeting this test.
+- **Excluded shares:** the individual is 25 or older and owns shares with at least 10% of the
+  votes and value, and the corporation is not a professional corporation, earns less than 90% of
+  its business income from services, and meets the other statutory conditions.
+- **Spouse of a source individual who is 65 or older:** an amount the spouse receives is
+  excluded only if it would have been excluded for the source individual (the family member who
+  contributed to the business). The test turns on that individual's age and their own exclusion,
+  not on the spouse's age.
+- **Reasonable return (25 or older)** or **safe-harbour capital return (18 to 24):** based on
+  work performed, property contributed, risks assumed and prior returns, or on arm's-length
+  capital contributed under the conditions in the guidance. Contributed capital alone does not
+  exclude every amount.
+- Salary is employment income, not split income, so TOSI does not apply to it. It must still be
+  reasonable for the work performed to be deductible.
 
-**Bottom line:** You can still pay your spouse a reasonable salary for actual work. You can't
-just sprinkle dividends to family members who don't contribute.
+Present these as conditions to check against the family's facts, not as a recommendation to pay
+dividends to family members. Whether an amount is excluded is a question for the corporation's
+accountant.
 
 (Source: https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/income-sprinkling/guidance-split-income-rules-adults.html, taxtips.ca)
 
@@ -196,32 +219,49 @@ just sprinkle dividends to family members who don't contribute.
 
 ## 5. Small Business Deduction by Province
 
-The SBD reduces the corporate tax rate on the first $500K of active business income for CCPCs.
-(Some provinces have increased this limit — see below.)
+The federal small business deduction gives a CCPC a **9% federal rate** on eligible active
+business income, generally up to the **$500,000 federal business limit**. Eligibility, checked
+against the corporation's facts:
+- The corporation is a Canadian-controlled private corporation throughout the tax year.
+- The income is active business income earned in Canada, not investment income.
+- Associated corporations share one business limit.
+- The federal business limit is reduced when the associated group's taxable capital or its
+  passive investment income is high (see Passive Income Grind below).
 
-### Combined Federal + Provincial Rates on SBD Income (2025 — verify)
+A province can set its own limit. A larger provincial limit does **not** expand the federal 9%
+band: income above the federal limit is taxed at the federal general rate even where the
+provincial lower rate still applies.
 
-| Province | SBD Rate | General Corporate Rate | SBD Limit |
-|----------|---------|----------------------|-----------|
-| Ontario | 12.2% | 26.5% | $500,000 |
-| Quebec | 12.2% | 26.5% | $500,000 |
-| BC | 11.0% | 27.0% | $500,000 |
-| Alberta | 11.0% | 23.0% | $500,000 |
-| Manitoba | 9.0% | 27.0% | $500,000 |
-| Saskatchewan | 9.0% | 27.0% | $600,000 |
-| Nova Scotia | 10.5% | 29.0% | $700,000 |
-| New Brunswick | 11.5% | 29.0% | $500,000 |
-| Newfoundland | 12.0% | 30.0% | $500,000 |
-| PEI | 10.0% | 31.0% | $600,000 |
-| Yukon | 9.0% | 27.0% | $500,000 |
-| NWT | 11.0% | 26.5% | $500,000 |
-| Nunavut | 12.0% | 27.0% | $500,000 |
+### Current rates: look them up, do not use a stored table
 
-(Source: KPMG corporate tax rates, taxtips.ca — verify all)
+The earlier combined-rate table for every province was removed: it was dated 2025, came from
+secondary sources, and several rows could not be verified. Look up the current rate for the
+corporation's tax year at the official source:
+
+| Jurisdiction | Official source |
+|---|---|
+| Federal, and the lower and higher rates of provinces and territories the CRA administers | [CRA corporation tax rates](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html) |
+| Ontario | [CRA Ontario provincial corporation tax](https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/provincial-territorial-corporation-tax/ontario-provincial-corporation-tax.html) and the [Ontario statute that changed the rate](https://www.ontario.ca/laws/statute/s26002) |
+| Alberta (administers its own corporate tax) | [Alberta corporate income tax](https://www.alberta.ca/corporate-income-tax) |
+| Quebec (administers its own corporate tax; its small business rate changed in 2026) | [Revenu Québec: increase in the small business deduction rate](https://www.revenuquebec.ca/en/press-room/tax-news/details/2026-05-04/increase-in-the-small-business-deduction-rate/) |
+
+Sources checked December 3, 2026.
+
+### Ontario from July 1, 2026
+Ontario's small business rate fell from **3.2% to 2.2% effective July 1, 2026**. On income that
+qualifies at both the federal and Ontario levels, the combined rate falls from **12.2% to
+11.2%**.
+- Tax year starting on or after July 1, 2026: 2.2% Ontario, 11.2% combined.
+- Tax year that straddles July 1, 2026: prorate the Ontario rate by the number of days in the
+  tax year before and after July 1, 2026. A December 31, 2026 year-end has 181 days at 3.2% and
+  184 days at 2.2%, an Ontario rate of about 2.70% and a combined rate of about 11.70%.
+- Days before July 1, 2026, including the whole 2025 tax year: 3.2% Ontario, 12.2% combined.
+  Use these only for historical periods.
 
 ### The SBD Cliff
-Above the SBD limit, income is taxed at the **general corporate rate** (23-31% depending on
-province). This is a sharp increase — going from 12% to 27% on the next dollar.
+Above the federal business limit (or a lower provincial limit), income is taxed at the
+**general corporate rate** for that level, which is much higher than the small business rate.
+Look up both general rates at the sources above.
 
 **Planning:** If your business is approaching $500K, consider:
 - Accelerating expenses to reduce income below the limit
@@ -843,8 +883,10 @@ Gig workers face **higher audit risk** because:
 
 ### Corporate Tax Rates
 - CRA corporation tax rates: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html
-- CRA corporation tax rates: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html
-- CRA Corporation Tax Rates: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html
+- CRA Ontario provincial corporation tax: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/provincial-territorial-corporation-tax/ontario-provincial-corporation-tax.html
+- Ontario statute changing the small business rate: https://www.ontario.ca/laws/statute/s26002
+- Alberta corporate income tax: https://www.alberta.ca/corporate-income-tax
+- Revenu Québec small business deduction rate change: https://www.revenuquebec.ca/en/press-room/tax-news/details/2026-05-04/increase-in-the-small-business-deduction-rate/
 
 ### LCGE & Business Sale
 - LCGE: https://www.taxtips.ca/smallbusiness/lifetime-capital-gains-exemption.htm

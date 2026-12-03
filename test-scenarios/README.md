@@ -22,7 +22,7 @@ differ only in whether the skill is installed.
 - **Host and tools:** the same app or CLI, the same settings, and the same tools (web search on in
   both or off in both; file creation on in both or off in both).
 - **Input:** `prompt-template.md` with the persona file pasted in place of
-  `[PASTE PERSONA DATA HERE]`, unchanged. Nothing else: no system prompt, no extra files, no hints.
+  `[PASTE PERSONA DATA HERE]`, unchanged. Both arms keep the same host defaults. Do not add a custom system prompt, evaluator files or extra hints.
 - **One turn:** send the prompt once in a new conversation. Score the first complete response
   only. Do not answer follow-up questions or ask for more. If the model asks a question instead of
   answering, score that response as it stands.
@@ -46,7 +46,7 @@ differ only in whether the skill is installed.
 
 - Score both outputs with the rubric below. It is unchanged: 28 criteria, each 0, 1 or 2, and
   criteria that do not apply to a persona are left blank.
-- Score blind where possible: remove anything that reveals which run produced an output.
+- Before grading, remove condition labels from local file paths and include the complete text of each generated document. Record any unsupported format or unreadable output. Silently clipping long documents can bias the result toward the assistant that splits its plan into smaller files.
 - Use `expected-results.md` for the reference figures (income, line-item subtotals, net worth,
   the main judgment for each case, and known limitations). **Never give that file to the model.**
 
