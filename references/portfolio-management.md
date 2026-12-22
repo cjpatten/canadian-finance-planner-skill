@@ -236,6 +236,7 @@ Total ACB of all shares / Total number of shares = ACB per share
 
 ### Tools for Tracking
 - **AdjustedCostBase.ca:** Free Canadian ACB tracking tool
+- [Canadian ACB recordkeeping checklist (myCostBase)](https://mycostbase.ca/guides/canadian-adjusted-cost-base-checklist/) — Practical steps for reconciling investment records across brokers before filing Schedule 3.
 - **Your brokerage statements:** May show ACB but often incorrect for complex situations
 - **Spreadsheet:** Simple for a few holdings, complex for many
 - **Tax software:** TurboTax, Wealthsimple Tax, StudioTax can help calculate
